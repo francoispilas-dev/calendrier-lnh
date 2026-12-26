@@ -2,9 +2,8 @@ name: Mettre à jour le calendrier
 
 on:
   schedule:
-    # Deux passages par jour : la LNH ajuste parfois ses diffuseurs le jour même.
-    - cron: "17 9 * * *"
-    - cron: "17 19 * * *"
+    # Toutes les heures : diffuseurs ajustés le jour même et matchs terminés retirés du direct.
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
