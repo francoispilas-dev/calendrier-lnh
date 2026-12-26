@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Fabrique lnh.json : matchs de la LNH et chaînes qui les diffusent, pour StreamVault.
+"""Fabrique lnh.json et sports.json : matchs de la LNH et chaînes qui les diffusent, pour StreamVault.
+autres_sports.py y ajoute les grandes ligues et le hockey de l'IIHF.
 
 Source : calendrier public de la LNH. chaines.json traduit les codes de diffuseurs
 de la LNH (TVAS, RDS...) vers les noms de chaînes des listes IPTV.
@@ -10,6 +11,8 @@ import sys
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+
+from autres_sports import matchs_espn, matchs_iihf
 
 DOSSIER = Path(__file__).resolve().parent
 API = "https://api-web.nhle.com/v1/schedule/"
@@ -81,11 +84,11 @@ def main():
                 visiteur = fiche_equipe(m["awayTeam"], "away")
                 matchs[m["id"]] = {
                     "id": str(m["id"]),
+                    "sport": "Ice hockey",
+                    "league": "NHL",
                     "title": f"{visiteur['name']} vs {domicile['name']}",
                     "start": m["startTimeUTC"],
                     "status": REPORTES.get(m.get("gameScheduleState"), "scheduled"),
-                    "home": domicile,
-                    "away": visiteur,
                     "teams": [domicile, visiteur],
                     "broadcasters": chaines_du_match(m, table, inconnus),
                 }
@@ -94,14 +97,20 @@ def main():
             break
     if not matchs:
         sys.exit("Aucun match reçu : l'ancien fichier est gardé.")
-    sortie = {
-        "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "events": sorted(matchs.values(), key=lambda e: (e["start"], e["id"])),
-    }
+    autres = []
+    for source in (matchs_espn, lambda: matchs_iihf(table)):
+        try:
+            autres += source()
+        except Exception as err:  # une source secondaire ne bloque jamais la LNH
+            print(f"Source ignorée : {err!r}")
+    maintenant = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     (DOSSIER / "public").mkdir(exist_ok=True)
-    (DOSSIER / "public" / "lnh.json").write_text(
-        json.dumps(sortie, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"{len(matchs)} matchs écrits")
+    # lnh.json : la LNH seulement. sports.json : tout, c'est celui que lit StreamVault.
+    for nom, liste in (("lnh", [*matchs.values()]), ("sports", [*matchs.values(), *autres])):
+        sortie = {"updatedAt": maintenant, "events": sorted(liste, key=lambda e: (e["start"], e["id"]))}
+        (DOSSIER / "public" / f"{nom}.json").write_text(
+            json.dumps(sortie, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"{len(matchs)} matchs de la LNH et {len(autres)} autres écrits")
     if inconnus:
         print("Diffuseurs sans chaîne associée :", ", ".join(sorted(inconnus)))
 

@@ -4,12 +4,12 @@
     "mode": "none"
   },
   "events": {
-    "endpoint": "/lnh.json",
+    "endpoint": "/sports.json",
     "items": "events",
     "id": "id",
-    "sportValue": "Ice hockey",
-    "leagueNameValue": "NHL",
-    "leagueIdValue": "NHL",
+    "sport": "sport",
+    "leagueName": "league",
+    "leagueId": "league",
     "title": "title",
     "start": "start",
     "startFormat": "ISO_OFFSET",
