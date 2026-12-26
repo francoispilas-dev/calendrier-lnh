@@ -17,6 +17,9 @@ SEMAINES = 3
 # StreamVault montre au plus 8 chaînes par match, mais il ignore les noms absents
 # des abonnements : on en envoie donc un peu plus.
 MAX_CHAINES = 14
+LOGOS = "https://a.espncdn.com/i/teamlogos/nhl/500/"
+# ESPN abrège ces équipes autrement que la LNH.
+ABREGES_ESPN = {"TBL": "tb", "NJD": "nj", "SJS": "sj", "LAK": "la", "UTA": "utah"}
 REPORTES = {"PPD": "postponed", "SUSP": "postponed", "CNCL": "cancelled"}
 
 
@@ -31,6 +34,16 @@ def nom_equipe(equipe):
     surnom = equipe["commonName"]["default"]
     # « Montréal » devient « Montreal » : les listes IPTV écrivent sans accent.
     return f"{ville} {surnom}".replace("é", "e")
+
+
+def fiche_equipe(equipe, role):
+    code = equipe["abbrev"]
+    return {
+        "name": nom_equipe(equipe),
+        "id": code,
+        "role": role,
+        "logo": f"{LOGOS}{ABREGES_ESPN.get(code, code.lower())}.png",
+    }
 
 
 def chaines_du_match(match, table, inconnus):
@@ -64,14 +77,16 @@ def main():
         semaine = lire_semaine(jour)
         for journee in semaine["gameWeek"]:
             for m in journee["games"]:
-                domicile, visiteur = nom_equipe(m["homeTeam"]), nom_equipe(m["awayTeam"])
+                domicile = fiche_equipe(m["homeTeam"], "home")
+                visiteur = fiche_equipe(m["awayTeam"], "away")
                 matchs[m["id"]] = {
                     "id": str(m["id"]),
-                    "title": f"{visiteur} vs {domicile}",
+                    "title": f"{visiteur['name']} vs {domicile['name']}",
                     "start": m["startTimeUTC"],
                     "status": REPORTES.get(m.get("gameScheduleState"), "scheduled"),
-                    "home": {"name": domicile, "id": m["homeTeam"]["abbrev"]},
-                    "away": {"name": visiteur, "id": m["awayTeam"]["abbrev"]},
+                    "home": domicile,
+                    "away": visiteur,
+                    "teams": [domicile, visiteur],
                     "broadcasters": chaines_du_match(m, table, inconnus),
                 }
         jour = semaine.get("nextStartDate")

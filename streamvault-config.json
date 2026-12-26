@@ -1,6 +1,8 @@
 {
   "name": "LNH",
-  "auth": { "mode": "none" },
+  "auth": {
+    "mode": "none"
+  },
   "events": {
     "endpoint": "/lnh.json",
     "items": "events",
@@ -11,11 +13,18 @@
     "title": "title",
     "start": "start",
     "startFormat": "ISO_OFFSET",
-    "homeName": "home.name",
-    "homeId": "home.id",
-    "awayName": "away.name",
-    "awayId": "away.id",
     "status": "status",
-    "broadcasters": { "items": "broadcasters", "name": "name", "typeValue": "LINEAR_TV" }
+    "competitors": {
+      "items": "teams",
+      "name": "name",
+      "id": "id",
+      "role": "role",
+      "logo": "logo"
+    },
+    "broadcasters": {
+      "items": "broadcasters",
+      "name": "name",
+      "typeValue": "LINEAR_TV"
+    }
   }
 }
