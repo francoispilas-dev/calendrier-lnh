@@ -1,0 +1,21 @@
+{
+  "name": "LNH",
+  "auth": { "mode": "none" },
+  "events": {
+    "endpoint": "/lnh.json",
+    "items": "events",
+    "id": "id",
+    "sportValue": "Ice hockey",
+    "leagueNameValue": "NHL",
+    "leagueIdValue": "NHL",
+    "title": "title",
+    "start": "start",
+    "startFormat": "ISO_OFFSET",
+    "homeName": "home.name",
+    "homeId": "home.id",
+    "awayName": "away.name",
+    "awayId": "away.id",
+    "status": "status",
+    "broadcasters": { "items": "broadcasters", "name": "name", "typeValue": "LINEAR_TV" }
+  }
+}

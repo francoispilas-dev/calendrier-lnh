@@ -1,0 +1,95 @@
+#!/usr/bin/env python3
+"""Fabrique lnh.json : matchs de la LNH et chaînes qui les diffusent, pour StreamVault.
+
+Source : calendrier public de la LNH. chaines.json traduit les codes de diffuseurs
+de la LNH (TVAS, RDS...) vers les noms de chaînes des listes IPTV.
+Aucun mot de passe ni lien IPTV n'entre dans ce fichier.
+"""
+import json
+import sys
+import urllib.request
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+DOSSIER = Path(__file__).resolve().parent
+API = "https://api-web.nhle.com/v1/schedule/"
+SEMAINES = 3
+# StreamVault montre au plus 8 chaînes par match, mais il ignore les noms absents
+# des abonnements : on en envoie donc un peu plus.
+MAX_CHAINES = 14
+REPORTES = {"PPD": "postponed", "SUSP": "postponed", "CNCL": "cancelled"}
+
+
+def lire_semaine(jour):
+    req = urllib.request.Request(API + jour, headers={"User-Agent": "lnh-json/1.0"})
+    with urllib.request.urlopen(req, timeout=20) as rep:
+        return json.load(rep)
+
+
+def nom_equipe(equipe):
+    ville = equipe["placeName"]["default"]
+    surnom = equipe["commonName"]["default"]
+    # « Montréal » devient « Montreal » : les listes IPTV écrivent sans accent.
+    return f"{ville} {surnom}".replace("é", "e")
+
+
+def chaines_du_match(match, table, inconnus):
+    noms = []
+    # Français d'abord, puis Canada, puis les chaînes locales américaines.
+    def rang(tv):
+        code = tv["network"].strip()
+        return (code not in table["francais"], tv["countryCode"] != "CA", tv.get("sequenceNumber", 999))
+
+    listes = []
+    for tv in sorted(match.get("tvBroadcasts", []), key=rang):
+        code = tv["network"].strip()
+        if code in table["chaines"]:
+            listes.append(table["chaines"][code])
+        else:
+            inconnus.add(code)
+    # Une chaîne de chaque diffuseur à tour de rôle : la limite ne doit pas
+    # faire disparaître l'anglais ou la chaîne locale de l'adversaire.
+    for tour in range(max(map(len, listes), default=0)):
+        for liste in listes:
+            if tour < len(liste) and liste[tour] not in noms:
+                noms.append(liste[tour])
+    return [{"name": nom} for nom in noms[:MAX_CHAINES]]
+
+
+def main():
+    table = json.loads((DOSSIER / "chaines.json").read_text(encoding="utf-8"))
+    matchs, inconnus = {}, set()
+    jour = (date.today() - timedelta(days=1)).isoformat()
+    for _ in range(SEMAINES):
+        semaine = lire_semaine(jour)
+        for journee in semaine["gameWeek"]:
+            for m in journee["games"]:
+                domicile, visiteur = nom_equipe(m["homeTeam"]), nom_equipe(m["awayTeam"])
+                matchs[m["id"]] = {
+                    "id": str(m["id"]),
+                    "title": f"{visiteur} vs {domicile}",
+                    "start": m["startTimeUTC"],
+                    "status": REPORTES.get(m.get("gameScheduleState"), "scheduled"),
+                    "home": {"name": domicile, "id": m["homeTeam"]["abbrev"]},
+                    "away": {"name": visiteur, "id": m["awayTeam"]["abbrev"]},
+                    "broadcasters": chaines_du_match(m, table, inconnus),
+                }
+        jour = semaine.get("nextStartDate")
+        if not jour:
+            break
+    if not matchs:
+        sys.exit("Aucun match reçu : l'ancien fichier est gardé.")
+    sortie = {
+        "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "events": sorted(matchs.values(), key=lambda e: (e["start"], e["id"])),
+    }
+    (DOSSIER / "public").mkdir(exist_ok=True)
+    (DOSSIER / "public" / "lnh.json").write_text(
+        json.dumps(sortie, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"{len(matchs)} matchs écrits")
+    if inconnus:
+        print("Diffuseurs sans chaîne associée :", ", ".join(sorted(inconnus)))
+
+
+if __name__ == "__main__":
+    main()
