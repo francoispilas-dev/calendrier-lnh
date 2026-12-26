@@ -1,23 +1,13 @@
 {
- "updatedAt": "2026-12-26T21:16:14Z",
+ "updatedAt": "2026-12-26T22:37:33Z",
  "events": [
   {
    "id": "2026020601",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Tampa Bay Lightning vs Florida Panthers",
    "start": "2026-12-26T23:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Florida Panthers",
-    "id": "FLA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
-   },
-   "away": {
-    "name": "Tampa Bay Lightning",
-    "id": "TBL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
-   },
    "teams": [
     {
      "name": "Florida Panthers",
@@ -36,21 +26,11 @@
   },
   {
    "id": "2026020602",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "New York Islanders vs Boston Bruins",
    "start": "2026-12-27T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Boston Bruins",
-    "id": "BOS",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
-   },
-   "away": {
-    "name": "New York Islanders",
-    "id": "NYI",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
-   },
    "teams": [
     {
      "name": "Boston Bruins",
@@ -88,21 +68,11 @@
   },
   {
    "id": "2026020603",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "New Jersey Devils vs Buffalo Sabres",
    "start": "2026-12-27T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Buffalo Sabres",
-    "id": "BUF",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
-   },
-   "away": {
-    "name": "New Jersey Devils",
-    "id": "NJD",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
-   },
    "teams": [
     {
      "name": "Buffalo Sabres",
@@ -131,21 +101,11 @@
   },
   {
    "id": "2026020604",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Toronto Maple Leafs vs Montreal Canadiens",
    "start": "2026-12-27T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Montreal Canadiens",
-    "id": "MTL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
-   },
-   "away": {
-    "name": "Toronto Maple Leafs",
-    "id": "TOR",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
-   },
    "teams": [
     {
      "name": "Montreal Canadiens",
@@ -186,21 +146,11 @@
   },
   {
    "id": "2026020606",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Pittsburgh Penguins vs Carolina Hurricanes",
    "start": "2026-12-27T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Carolina Hurricanes",
-    "id": "CAR",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
-   },
-   "away": {
-    "name": "Pittsburgh Penguins",
-    "id": "PIT",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
-   },
    "teams": [
     {
      "name": "Carolina Hurricanes",
@@ -219,21 +169,11 @@
   },
   {
    "id": "2026020607",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Detroit Red Wings vs Nashville Predators",
    "start": "2026-12-27T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Nashville Predators",
-    "id": "NSH",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
-   },
-   "away": {
-    "name": "Detroit Red Wings",
-    "id": "DET",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
-   },
    "teams": [
     {
      "name": "Nashville Predators",
@@ -252,21 +192,11 @@
   },
   {
    "id": "2026020608",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Winnipeg Jets vs Minnesota Wild",
    "start": "2026-12-27T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Minnesota Wild",
-    "id": "MIN",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
-   },
-   "away": {
-    "name": "Winnipeg Jets",
-    "id": "WPG",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
-   },
    "teams": [
     {
      "name": "Minnesota Wild",
@@ -295,21 +225,11 @@
   },
   {
    "id": "2026020605",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Columbus Blue Jackets vs Washington Capitals",
    "start": "2026-12-27T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Washington Capitals",
-    "id": "WSH",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
-   },
-   "away": {
-    "name": "Columbus Blue Jackets",
-    "id": "CBJ",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
-   },
    "teams": [
     {
      "name": "Washington Capitals",
@@ -328,21 +248,11 @@
   },
   {
    "id": "2026020609",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Vancouver Canucks vs Calgary Flames",
    "start": "2026-12-27T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Calgary Flames",
-    "id": "CGY",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
-   },
-   "away": {
-    "name": "Vancouver Canucks",
-    "id": "VAN",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
-   },
    "teams": [
     {
      "name": "Calgary Flames",
@@ -374,21 +284,11 @@
   },
   {
    "id": "2026020610",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Utah Mammoth vs Los Angeles Kings",
    "start": "2026-12-27T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Los Angeles Kings",
-    "id": "LAK",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
-   },
-   "away": {
-    "name": "Utah Mammoth",
-    "id": "UTA",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
-   },
    "teams": [
     {
      "name": "Los Angeles Kings",
@@ -407,21 +307,11 @@
   },
   {
    "id": "2026020611",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Vegas Golden Knights vs San Jose Sharks",
    "start": "2026-12-27T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "San Jose Sharks",
-    "id": "SJS",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
-   },
-   "away": {
-    "name": "Vegas Golden Knights",
-    "id": "VGK",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
-   },
    "teams": [
     {
      "name": "San Jose Sharks",
@@ -450,21 +340,11 @@
   },
   {
    "id": "2026020612",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Philadelphia Flyers vs Chicago Blackhawks",
    "start": "2026-12-27T20:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Chicago Blackhawks",
-    "id": "CHI",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
-   },
-   "away": {
-    "name": "Philadelphia Flyers",
-    "id": "PHI",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
-   },
    "teams": [
     {
      "name": "Chicago Blackhawks",
@@ -505,21 +385,11 @@
   },
   {
    "id": "2026020614",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "New York Rangers vs St. Louis Blues",
    "start": "2026-12-27T22:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "St. Louis Blues",
-    "id": "STL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
-   },
-   "away": {
-    "name": "New York Rangers",
-    "id": "NYR",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
-   },
    "teams": [
     {
      "name": "St. Louis Blues",
@@ -548,21 +418,11 @@
   },
   {
    "id": "2026020613",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Edmonton Oilers vs Columbus Blue Jackets",
    "start": "2026-12-27T23:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Columbus Blue Jackets",
-    "id": "CBJ",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
-   },
-   "away": {
-    "name": "Edmonton Oilers",
-    "id": "EDM",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
-   },
    "teams": [
     {
      "name": "Columbus Blue Jackets",
@@ -594,21 +454,11 @@
   },
   {
    "id": "2026020615",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Dallas Stars vs Montreal Canadiens",
    "start": "2026-12-28T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Montreal Canadiens",
-    "id": "MTL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
-   },
-   "away": {
-    "name": "Dallas Stars",
-    "id": "DAL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
-   },
    "teams": [
     {
      "name": "Montreal Canadiens",
@@ -652,21 +502,11 @@
   },
   {
    "id": "2026020616",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Boston Bruins vs New Jersey Devils",
    "start": "2026-12-28T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "New Jersey Devils",
-    "id": "NJD",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
-   },
-   "away": {
-    "name": "Boston Bruins",
-    "id": "BOS",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
-   },
    "teams": [
     {
      "name": "New Jersey Devils",
@@ -704,21 +544,11 @@
   },
   {
    "id": "2026020617",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Ottawa Senators vs New York Islanders",
    "start": "2026-12-28T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "New York Islanders",
-    "id": "NYI",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
-   },
-   "away": {
-    "name": "Ottawa Senators",
-    "id": "OTT",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
-   },
    "teams": [
     {
      "name": "New York Islanders",
@@ -750,21 +580,11 @@
   },
   {
    "id": "2026020618",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Colorado Avalanche vs Anaheim Ducks",
    "start": "2026-12-28T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Anaheim Ducks",
-    "id": "ANA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
-   },
-   "away": {
-    "name": "Colorado Avalanche",
-    "id": "COL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
-   },
    "teams": [
     {
      "name": "Anaheim Ducks",
@@ -793,21 +613,11 @@
   },
   {
    "id": "2026020619",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Vegas Golden Knights vs Minnesota Wild",
    "start": "2026-12-28T19:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Minnesota Wild",
-    "id": "MIN",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
-   },
-   "away": {
-    "name": "Vegas Golden Knights",
-    "id": "VGK",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
-   },
    "teams": [
     {
      "name": "Minnesota Wild",
@@ -848,21 +658,11 @@
   },
   {
    "id": "2026020620",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Detroit Red Wings vs Buffalo Sabres",
    "start": "2026-12-29T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Buffalo Sabres",
-    "id": "BUF",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
-   },
-   "away": {
-    "name": "Detroit Red Wings",
-    "id": "DET",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
-   },
    "teams": [
     {
      "name": "Buffalo Sabres",
@@ -888,21 +688,11 @@
   },
   {
    "id": "2026020621",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Nashville Predators vs Florida Panthers",
    "start": "2026-12-29T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Florida Panthers",
-    "id": "FLA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
-   },
-   "away": {
-    "name": "Nashville Predators",
-    "id": "NSH",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
-   },
    "teams": [
     {
      "name": "Florida Panthers",
@@ -921,21 +711,11 @@
   },
   {
    "id": "2026020622",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Edmonton Oilers vs Washington Capitals",
    "start": "2026-12-29T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Washington Capitals",
-    "id": "WSH",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
-   },
-   "away": {
-    "name": "Edmonton Oilers",
-    "id": "EDM",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
-   },
    "teams": [
     {
      "name": "Washington Capitals",
@@ -964,21 +744,11 @@
   },
   {
    "id": "2026020623",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Tampa Bay Lightning vs Carolina Hurricanes",
    "start": "2026-12-29T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Carolina Hurricanes",
-    "id": "CAR",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
-   },
-   "away": {
-    "name": "Tampa Bay Lightning",
-    "id": "TBL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
-   },
    "teams": [
     {
      "name": "Carolina Hurricanes",
@@ -997,21 +767,11 @@
   },
   {
    "id": "2026020624",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "San Jose Sharks vs Winnipeg Jets",
    "start": "2026-12-29T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Winnipeg Jets",
-    "id": "WPG",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
-   },
-   "away": {
-    "name": "San Jose Sharks",
-    "id": "SJS",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
-   },
    "teams": [
     {
      "name": "Winnipeg Jets",
@@ -1030,21 +790,11 @@
   },
   {
    "id": "2026020625",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Los Angeles Kings vs Vancouver Canucks",
    "start": "2026-12-29T02:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Vancouver Canucks",
-    "id": "VAN",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
-   },
-   "away": {
-    "name": "Los Angeles Kings",
-    "id": "LAK",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
-   },
    "teams": [
     {
      "name": "Vancouver Canucks",
@@ -1063,21 +813,11 @@
   },
   {
    "id": "2026020626",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Columbus Blue Jackets vs Montreal Canadiens",
    "start": "2026-12-30T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Montreal Canadiens",
-    "id": "MTL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
-   },
-   "away": {
-    "name": "Columbus Blue Jackets",
-    "id": "CBJ",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
-   },
    "teams": [
     {
      "name": "Montreal Canadiens",
@@ -1121,21 +861,11 @@
   },
   {
    "id": "2026020627",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Dallas Stars vs Ottawa Senators",
    "start": "2026-12-30T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Ottawa Senators",
-    "id": "OTT",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
-   },
-   "away": {
-    "name": "Dallas Stars",
-    "id": "DAL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
-   },
    "teams": [
     {
      "name": "Ottawa Senators",
@@ -1176,21 +906,11 @@
   },
   {
    "id": "2026020628",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Nashville Predators vs Tampa Bay Lightning",
    "start": "2026-12-30T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Tampa Bay Lightning",
-    "id": "TBL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
-   },
-   "away": {
-    "name": "Nashville Predators",
-    "id": "NSH",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
-   },
    "teams": [
     {
      "name": "Tampa Bay Lightning",
@@ -1209,21 +929,11 @@
   },
   {
    "id": "2026020629",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Detroit Red Wings vs New York Rangers",
    "start": "2026-12-30T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "New York Rangers",
-    "id": "NYR",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
-   },
-   "away": {
-    "name": "Detroit Red Wings",
-    "id": "DET",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
-   },
    "teams": [
     {
      "name": "New York Rangers",
@@ -1252,21 +962,11 @@
   },
   {
    "id": "2026020630",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Carolina Hurricanes vs Pittsburgh Penguins",
    "start": "2026-12-30T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Pittsburgh Penguins",
-    "id": "PIT",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
-   },
-   "away": {
-    "name": "Carolina Hurricanes",
-    "id": "CAR",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
-   },
    "teams": [
     {
      "name": "Pittsburgh Penguins",
@@ -1298,21 +998,11 @@
   },
   {
    "id": "2026020631",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Vegas Golden Knights vs Chicago Blackhawks",
    "start": "2026-12-30T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Chicago Blackhawks",
-    "id": "CHI",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
-   },
-   "away": {
-    "name": "Vegas Golden Knights",
-    "id": "VGK",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
-   },
    "teams": [
     {
      "name": "Chicago Blackhawks",
@@ -1331,21 +1021,11 @@
   },
   {
    "id": "2026020632",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "San Jose Sharks vs Calgary Flames",
    "start": "2026-12-30T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Calgary Flames",
-    "id": "CGY",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
-   },
-   "away": {
-    "name": "San Jose Sharks",
-    "id": "SJS",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
-   },
    "teams": [
     {
      "name": "Calgary Flames",
@@ -1374,21 +1054,11 @@
   },
   {
    "id": "2026020633",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "St. Louis Blues vs Colorado Avalanche",
    "start": "2026-12-30T02:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Colorado Avalanche",
-    "id": "COL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
-   },
-   "away": {
-    "name": "St. Louis Blues",
-    "id": "STL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
-   },
    "teams": [
     {
      "name": "Colorado Avalanche",
@@ -1407,21 +1077,11 @@
   },
   {
    "id": "2026020634",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "New Jersey Devils vs Utah Mammoth",
    "start": "2026-12-30T02:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Utah Mammoth",
-    "id": "UTA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
-   },
-   "away": {
-    "name": "New Jersey Devils",
-    "id": "NJD",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
-   },
    "teams": [
     {
      "name": "Utah Mammoth",
@@ -1450,21 +1110,11 @@
   },
   {
    "id": "2026020635",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Philadelphia Flyers vs Seattle Kraken",
    "start": "2026-12-30T02:40:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Seattle Kraken",
-    "id": "SEA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
-   },
-   "away": {
-    "name": "Philadelphia Flyers",
-    "id": "PHI",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
-   },
    "teams": [
     {
      "name": "Seattle Kraken",
@@ -1483,21 +1133,11 @@
   },
   {
    "id": "2026020636",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Toronto Maple Leafs vs Anaheim Ducks",
    "start": "2026-12-30T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Anaheim Ducks",
-    "id": "ANA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
-   },
-   "away": {
-    "name": "Toronto Maple Leafs",
-    "id": "TOR",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
-   },
    "teams": [
     {
      "name": "Anaheim Ducks",
@@ -1538,21 +1178,11 @@
   },
   {
    "id": "2026020637",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Washington Capitals vs New York Islanders",
    "start": "2026-12-30T21:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "New York Islanders",
-    "id": "NYI",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
-   },
-   "away": {
-    "name": "Washington Capitals",
-    "id": "WSH",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
-   },
    "teams": [
     {
      "name": "New York Islanders",
@@ -1581,21 +1211,11 @@
   },
   {
    "id": "2026020638",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Buffalo Sabres vs Florida Panthers",
    "start": "2026-12-31T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Florida Panthers",
-    "id": "FLA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
-   },
-   "away": {
-    "name": "Buffalo Sabres",
-    "id": "BUF",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
-   },
    "teams": [
     {
      "name": "Florida Panthers",
@@ -1621,21 +1241,11 @@
   },
   {
    "id": "2026020639",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Edmonton Oilers vs Boston Bruins",
    "start": "2026-12-31T00:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Boston Bruins",
-    "id": "BOS",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
-   },
-   "away": {
-    "name": "Edmonton Oilers",
-    "id": "EDM",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
-   },
    "teams": [
     {
      "name": "Boston Bruins",
@@ -1664,21 +1274,11 @@
   },
   {
    "id": "2026020640",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Seattle Kraken vs Vancouver Canucks",
    "start": "2026-12-31T02:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Vancouver Canucks",
-    "id": "VAN",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
-   },
-   "away": {
-    "name": "Seattle Kraken",
-    "id": "SEA",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
-   },
    "teams": [
     {
      "name": "Vancouver Canucks",
@@ -1707,21 +1307,11 @@
   },
   {
    "id": "2026020641",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Toronto Maple Leafs vs Los Angeles Kings",
    "start": "2026-12-31T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Los Angeles Kings",
-    "id": "LAK",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
-   },
-   "away": {
-    "name": "Toronto Maple Leafs",
-    "id": "TOR",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
-   },
    "teams": [
     {
      "name": "Los Angeles Kings",
@@ -1750,21 +1340,11 @@
   },
   {
    "id": "2026020642",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Pittsburgh Penguins vs Ottawa Senators",
    "start": "2026-12-31T19:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Ottawa Senators",
-    "id": "OTT",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
-   },
-   "away": {
-    "name": "Pittsburgh Penguins",
-    "id": "PIT",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
-   },
    "teams": [
     {
      "name": "Ottawa Senators",
@@ -1808,21 +1388,11 @@
   },
   {
    "id": "2026020643",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Carolina Hurricanes vs Detroit Red Wings",
    "start": "2026-12-31T19:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Detroit Red Wings",
-    "id": "DET",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
-   },
-   "away": {
-    "name": "Carolina Hurricanes",
-    "id": "CAR",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
-   },
    "teams": [
     {
      "name": "Detroit Red Wings",
@@ -1841,21 +1411,11 @@
   },
   {
    "id": "2026020644",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Montreal Canadiens vs Tampa Bay Lightning",
    "start": "2026-12-31T19:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Tampa Bay Lightning",
-    "id": "TBL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
-   },
-   "away": {
-    "name": "Montreal Canadiens",
-    "id": "MTL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
-   },
    "teams": [
     {
      "name": "Tampa Bay Lightning",
@@ -1899,21 +1459,11 @@
   },
   {
    "id": "2026020645",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Washington Capitals vs Columbus Blue Jackets",
    "start": "2026-12-31T19:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Columbus Blue Jackets",
-    "id": "CBJ",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
-   },
-   "away": {
-    "name": "Washington Capitals",
-    "id": "WSH",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
-   },
    "teams": [
     {
      "name": "Columbus Blue Jackets",
@@ -1932,21 +1482,11 @@
   },
   {
    "id": "2026020646",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "St. Louis Blues vs Vegas Golden Knights",
    "start": "2026-12-31T20:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Vegas Golden Knights",
-    "id": "VGK",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
-   },
-   "away": {
-    "name": "St. Louis Blues",
-    "id": "STL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
-   },
    "teams": [
     {
      "name": "Vegas Golden Knights",
@@ -1978,21 +1518,11 @@
   },
   {
    "id": "2026020647",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Colorado Avalanche vs Utah Mammoth",
    "start": "2026-12-31T23:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Utah Mammoth",
-    "id": "UTA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
-   },
-   "away": {
-    "name": "Colorado Avalanche",
-    "id": "COL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
-   },
    "teams": [
     {
      "name": "Utah Mammoth",
@@ -2033,21 +1563,11 @@
   },
   {
    "id": "2026020648",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Winnipeg Jets vs Calgary Flames",
    "start": "2027-01-01T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Calgary Flames",
-    "id": "CGY",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
-   },
-   "away": {
-    "name": "Winnipeg Jets",
-    "id": "WPG",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
-   },
    "teams": [
     {
      "name": "Calgary Flames",
@@ -2088,21 +1608,11 @@
   },
   {
    "id": "2026020649",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "New York Rangers vs Dallas Stars",
    "start": "2027-01-01T02:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Dallas Stars",
-    "id": "DAL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
-   },
-   "away": {
-    "name": "New York Rangers",
-    "id": "NYR",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
-   },
    "teams": [
     {
      "name": "Dallas Stars",
@@ -2143,21 +1653,11 @@
   },
   {
    "id": "2026020650",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Florida Panthers vs Nashville Predators",
    "start": "2027-01-01T19:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Nashville Predators",
-    "id": "NSH",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
-   },
-   "away": {
-    "name": "Florida Panthers",
-    "id": "FLA",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
-   },
    "teams": [
     {
      "name": "Nashville Predators",
@@ -2176,21 +1676,11 @@
   },
   {
    "id": "2026020651",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Boston Bruins vs Chicago Blackhawks",
    "start": "2027-01-01T20:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Chicago Blackhawks",
-    "id": "CHI",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
-   },
-   "away": {
-    "name": "Boston Bruins",
-    "id": "BOS",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
-   },
    "teams": [
     {
      "name": "Chicago Blackhawks",
@@ -2240,21 +1730,11 @@
   },
   {
    "id": "2026020652",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "New Jersey Devils vs Anaheim Ducks",
    "start": "2027-01-01T21:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Anaheim Ducks",
-    "id": "ANA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
-   },
-   "away": {
-    "name": "New Jersey Devils",
-    "id": "NJD",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
-   },
    "teams": [
     {
      "name": "Anaheim Ducks",
@@ -2283,21 +1763,11 @@
   },
   {
    "id": "2026020653",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Philadelphia Flyers vs San Jose Sharks",
    "start": "2027-01-01T21:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "San Jose Sharks",
-    "id": "SJS",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
-   },
-   "away": {
-    "name": "Philadelphia Flyers",
-    "id": "PHI",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
-   },
    "teams": [
     {
      "name": "San Jose Sharks",
@@ -2316,21 +1786,11 @@
   },
   {
    "id": "2026020654",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Minnesota Wild vs Pittsburgh Penguins",
    "start": "2027-01-01T23:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Pittsburgh Penguins",
-    "id": "PIT",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
-   },
-   "away": {
-    "name": "Minnesota Wild",
-    "id": "MIN",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
-   },
    "teams": [
     {
      "name": "Pittsburgh Penguins",
@@ -2380,21 +1840,11 @@
   },
   {
    "id": "2026020656",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Montreal Canadiens vs Florida Panthers",
    "start": "2027-01-02T18:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Florida Panthers",
-    "id": "FLA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
-   },
-   "away": {
-    "name": "Montreal Canadiens",
-    "id": "MTL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
-   },
    "teams": [
     {
      "name": "Florida Panthers",
@@ -2435,21 +1885,11 @@
   },
   {
    "id": "2026020655",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Edmonton Oilers vs Detroit Red Wings",
    "start": "2027-01-02T20:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Detroit Red Wings",
-    "id": "DET",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
-   },
-   "away": {
-    "name": "Edmonton Oilers",
-    "id": "EDM",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
-   },
    "teams": [
     {
      "name": "Detroit Red Wings",
@@ -2481,21 +1921,11 @@
   },
   {
    "id": "2026020657",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Buffalo Sabres vs Tampa Bay Lightning",
    "start": "2027-01-03T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Tampa Bay Lightning",
-    "id": "TBL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
-   },
-   "away": {
-    "name": "Buffalo Sabres",
-    "id": "BUF",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
-   },
    "teams": [
     {
      "name": "Tampa Bay Lightning",
@@ -2521,21 +1951,11 @@
   },
   {
    "id": "2026020658",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Ottawa Senators vs Washington Capitals",
    "start": "2027-01-03T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Washington Capitals",
-    "id": "WSH",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
-   },
-   "away": {
-    "name": "Ottawa Senators",
-    "id": "OTT",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
-   },
    "teams": [
     {
      "name": "Washington Capitals",
@@ -2573,21 +1993,11 @@
   },
   {
    "id": "2026020659",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Nashville Predators vs Carolina Hurricanes",
    "start": "2027-01-03T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Carolina Hurricanes",
-    "id": "CAR",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
-   },
-   "away": {
-    "name": "Nashville Predators",
-    "id": "NSH",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
-   },
    "teams": [
     {
      "name": "Carolina Hurricanes",
@@ -2606,21 +2016,11 @@
   },
   {
    "id": "2026020660",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Boston Bruins vs Columbus Blue Jackets",
    "start": "2027-01-03T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Columbus Blue Jackets",
-    "id": "CBJ",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
-   },
-   "away": {
-    "name": "Boston Bruins",
-    "id": "BOS",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
-   },
    "teams": [
     {
      "name": "Columbus Blue Jackets",
@@ -2649,21 +2049,11 @@
   },
   {
    "id": "2026020661",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "St. Louis Blues vs Minnesota Wild",
    "start": "2027-01-03T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Minnesota Wild",
-    "id": "MIN",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
-   },
-   "away": {
-    "name": "St. Louis Blues",
-    "id": "STL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
-   },
    "teams": [
     {
      "name": "Minnesota Wild",
@@ -2682,21 +2072,11 @@
   },
   {
    "id": "2026020662",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Calgary Flames vs Winnipeg Jets",
    "start": "2027-01-03T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Winnipeg Jets",
-    "id": "WPG",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
-   },
-   "away": {
-    "name": "Calgary Flames",
-    "id": "CGY",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
-   },
    "teams": [
     {
      "name": "Winnipeg Jets",
@@ -2725,21 +2105,11 @@
   },
   {
    "id": "2026020663",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Toronto Maple Leafs vs San Jose Sharks",
    "start": "2027-01-03T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "San Jose Sharks",
-    "id": "SJS",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
-   },
-   "away": {
-    "name": "Toronto Maple Leafs",
-    "id": "TOR",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
-   },
    "teams": [
     {
      "name": "San Jose Sharks",
@@ -2771,21 +2141,11 @@
   },
   {
    "id": "2026020664",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Chicago Blackhawks vs Dallas Stars",
    "start": "2027-01-03T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Dallas Stars",
-    "id": "DAL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
-   },
-   "away": {
-    "name": "Chicago Blackhawks",
-    "id": "CHI",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
-   },
    "teams": [
     {
      "name": "Dallas Stars",
@@ -2804,21 +2164,11 @@
   },
   {
    "id": "2026020665",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "New Jersey Devils vs Los Angeles Kings",
    "start": "2027-01-03T02:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Los Angeles Kings",
-    "id": "LAK",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
-   },
-   "away": {
-    "name": "New Jersey Devils",
-    "id": "NJD",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
-   },
    "teams": [
     {
      "name": "Los Angeles Kings",
@@ -2847,21 +2197,11 @@
   },
   {
    "id": "2026020666",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Vancouver Canucks vs Utah Mammoth",
    "start": "2027-01-03T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Utah Mammoth",
-    "id": "UTA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
-   },
-   "away": {
-    "name": "Vancouver Canucks",
-    "id": "VAN",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
-   },
    "teams": [
     {
      "name": "Utah Mammoth",
@@ -2893,21 +2233,11 @@
   },
   {
    "id": "2026020667",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Colorado Avalanche vs Vegas Golden Knights",
    "start": "2027-01-03T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Vegas Golden Knights",
-    "id": "VGK",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
-   },
-   "away": {
-    "name": "Colorado Avalanche",
-    "id": "COL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
-   },
    "teams": [
     {
      "name": "Vegas Golden Knights",
@@ -2936,21 +2266,11 @@
   },
   {
    "id": "2026020668",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "New York Islanders vs Seattle Kraken",
    "start": "2027-01-03T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Seattle Kraken",
-    "id": "SEA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
-   },
-   "away": {
-    "name": "New York Islanders",
-    "id": "NYI",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
-   },
    "teams": [
     {
      "name": "Seattle Kraken",
@@ -2979,21 +2299,11 @@
   },
   {
    "id": "2026020669",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Edmonton Oilers vs Pittsburgh Penguins",
    "start": "2027-01-03T20:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Pittsburgh Penguins",
-    "id": "PIT",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
-   },
-   "away": {
-    "name": "Edmonton Oilers",
-    "id": "EDM",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
-   },
    "teams": [
     {
      "name": "Pittsburgh Penguins",
@@ -3034,21 +2344,11 @@
   },
   {
    "id": "2026020670",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Columbus Blue Jackets vs New York Rangers",
    "start": "2027-01-03T23:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "New York Rangers",
-    "id": "NYR",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
-   },
-   "away": {
-    "name": "Columbus Blue Jackets",
-    "id": "CBJ",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
-   },
    "teams": [
     {
      "name": "New York Rangers",
@@ -3086,21 +2386,11 @@
   },
   {
    "id": "2026020671",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Calgary Flames vs St. Louis Blues",
    "start": "2027-01-04T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "St. Louis Blues",
-    "id": "STL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
-   },
-   "away": {
-    "name": "Calgary Flames",
-    "id": "CGY",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
-   },
    "teams": [
     {
      "name": "St. Louis Blues",
@@ -3129,21 +2419,11 @@
   },
   {
    "id": "2026020672",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Philadelphia Flyers vs Anaheim Ducks",
    "start": "2027-01-04T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Anaheim Ducks",
-    "id": "ANA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
-   },
-   "away": {
-    "name": "Philadelphia Flyers",
-    "id": "PHI",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
-   },
    "teams": [
     {
      "name": "Anaheim Ducks",
@@ -3162,21 +2442,11 @@
   },
   {
    "id": "2026020673",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Vancouver Canucks vs Seattle Kraken",
    "start": "2027-01-04T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Seattle Kraken",
-    "id": "SEA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
-   },
-   "away": {
-    "name": "Vancouver Canucks",
-    "id": "VAN",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
-   },
    "teams": [
     {
      "name": "Seattle Kraken",
@@ -3208,21 +2478,11 @@
   },
   {
    "id": "2026020674",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Winnipeg Jets vs Buffalo Sabres",
    "start": "2027-01-05T00:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Buffalo Sabres",
-    "id": "BUF",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
-   },
-   "away": {
-    "name": "Winnipeg Jets",
-    "id": "WPG",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
-   },
    "teams": [
     {
      "name": "Buffalo Sabres",
@@ -3248,21 +2508,11 @@
   },
   {
    "id": "2026020675",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Chicago Blackhawks vs Montreal Canadiens",
    "start": "2027-01-05T00:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Montreal Canadiens",
-    "id": "MTL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
-   },
-   "away": {
-    "name": "Chicago Blackhawks",
-    "id": "CHI",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
-   },
    "teams": [
     {
      "name": "Montreal Canadiens",
@@ -3291,21 +2541,11 @@
   },
   {
    "id": "2026020676",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Toronto Maple Leafs vs Washington Capitals",
    "start": "2027-01-05T00:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Washington Capitals",
-    "id": "WSH",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
-   },
-   "away": {
-    "name": "Toronto Maple Leafs",
-    "id": "TOR",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
-   },
    "teams": [
     {
      "name": "Washington Capitals",
@@ -3324,21 +2564,11 @@
   },
   {
    "id": "2026020677",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Detroit Red Wings vs Dallas Stars",
    "start": "2027-01-05T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Dallas Stars",
-    "id": "DAL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
-   },
-   "away": {
-    "name": "Detroit Red Wings",
-    "id": "DET",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
-   },
    "teams": [
     {
      "name": "Dallas Stars",
@@ -3357,21 +2587,11 @@
   },
   {
    "id": "2026020678",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Vegas Golden Knights vs Colorado Avalanche",
    "start": "2027-01-05T02:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Colorado Avalanche",
-    "id": "COL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
-   },
-   "away": {
-    "name": "Vegas Golden Knights",
-    "id": "VGK",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
-   },
    "teams": [
     {
      "name": "Colorado Avalanche",
@@ -3390,21 +2610,11 @@
   },
   {
    "id": "2026020679",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Philadelphia Flyers vs Los Angeles Kings",
    "start": "2027-01-05T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Los Angeles Kings",
-    "id": "LAK",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
-   },
-   "away": {
-    "name": "Philadelphia Flyers",
-    "id": "PHI",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
-   },
    "teams": [
     {
      "name": "Los Angeles Kings",
@@ -3423,21 +2633,11 @@
   },
   {
    "id": "2026020680",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "New Jersey Devils vs San Jose Sharks",
    "start": "2027-01-05T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "San Jose Sharks",
-    "id": "SJS",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
-   },
-   "away": {
-    "name": "New Jersey Devils",
-    "id": "NJD",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
-   },
    "teams": [
     {
      "name": "San Jose Sharks",
@@ -3466,21 +2666,11 @@
   },
   {
    "id": "2026020681",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "St. Louis Blues vs Carolina Hurricanes",
    "start": "2027-01-06T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Carolina Hurricanes",
-    "id": "CAR",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
-   },
-   "away": {
-    "name": "St. Louis Blues",
-    "id": "STL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
-   },
    "teams": [
     {
      "name": "Carolina Hurricanes",
@@ -3499,21 +2689,11 @@
   },
   {
    "id": "2026020682",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "New York Rangers vs Columbus Blue Jackets",
    "start": "2027-01-06T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Columbus Blue Jackets",
-    "id": "CBJ",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
-   },
-   "away": {
-    "name": "New York Rangers",
-    "id": "NYR",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
-   },
    "teams": [
     {
      "name": "Columbus Blue Jackets",
@@ -3542,21 +2722,11 @@
   },
   {
    "id": "2026020683",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Buffalo Sabres vs Boston Bruins",
    "start": "2027-01-06T00:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Boston Bruins",
-    "id": "BOS",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
-   },
-   "away": {
-    "name": "Buffalo Sabres",
-    "id": "BUF",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
-   },
    "teams": [
     {
      "name": "Boston Bruins",
@@ -3597,21 +2767,11 @@
   },
   {
    "id": "2026020684",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Edmonton Oilers vs Nashville Predators",
    "start": "2027-01-06T00:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Nashville Predators",
-    "id": "NSH",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
-   },
-   "away": {
-    "name": "Edmonton Oilers",
-    "id": "EDM",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
-   },
    "teams": [
     {
      "name": "Nashville Predators",
@@ -3640,21 +2800,11 @@
   },
   {
    "id": "2026020685",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Florida Panthers vs Calgary Flames",
    "start": "2027-01-06T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Calgary Flames",
-    "id": "CGY",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
-   },
-   "away": {
-    "name": "Florida Panthers",
-    "id": "FLA",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
-   },
    "teams": [
     {
      "name": "Calgary Flames",
@@ -3683,21 +2833,11 @@
   },
   {
    "id": "2026020686",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Ottawa Senators vs Utah Mammoth",
    "start": "2027-01-06T02:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Utah Mammoth",
-    "id": "UTA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
-   },
-   "away": {
-    "name": "Ottawa Senators",
-    "id": "OTT",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
-   },
    "teams": [
     {
      "name": "Utah Mammoth",
@@ -3741,21 +2881,11 @@
   },
   {
    "id": "2026020687",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "New York Islanders vs Vancouver Canucks",
    "start": "2027-01-06T02:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Vancouver Canucks",
-    "id": "VAN",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
-   },
-   "away": {
-    "name": "New York Islanders",
-    "id": "NYI",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
-   },
    "teams": [
     {
      "name": "Vancouver Canucks",
@@ -3793,21 +2923,11 @@
   },
   {
    "id": "2026020688",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Tampa Bay Lightning vs Seattle Kraken",
    "start": "2027-01-06T02:40:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Seattle Kraken",
-    "id": "SEA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
-   },
-   "away": {
-    "name": "Tampa Bay Lightning",
-    "id": "TBL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
-   },
    "teams": [
     {
      "name": "Seattle Kraken",
@@ -3836,21 +2956,11 @@
   },
   {
    "id": "2026020689",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Minnesota Wild vs Anaheim Ducks",
    "start": "2027-01-06T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Anaheim Ducks",
-    "id": "ANA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
-   },
-   "away": {
-    "name": "Minnesota Wild",
-    "id": "MIN",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
-   },
    "teams": [
     {
      "name": "Anaheim Ducks",
@@ -3879,21 +2989,11 @@
   },
   {
    "id": "2026020690",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Boston Bruins vs Montreal Canadiens",
    "start": "2027-01-07T00:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Montreal Canadiens",
-    "id": "MTL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
-   },
-   "away": {
-    "name": "Boston Bruins",
-    "id": "BOS",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
-   },
    "teams": [
     {
      "name": "Montreal Canadiens",
@@ -3912,21 +3012,11 @@
   },
   {
    "id": "2026020691",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Ottawa Senators vs Colorado Avalanche",
    "start": "2027-01-07T02:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Colorado Avalanche",
-    "id": "COL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
-   },
-   "away": {
-    "name": "Ottawa Senators",
-    "id": "OTT",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
-   },
    "teams": [
     {
      "name": "Colorado Avalanche",
@@ -3970,21 +3060,11 @@
   },
   {
    "id": "2026020692",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Washington Capitals vs Los Angeles Kings",
    "start": "2027-01-07T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Los Angeles Kings",
-    "id": "LAK",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
-   },
-   "away": {
-    "name": "Washington Capitals",
-    "id": "WSH",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
-   },
    "teams": [
     {
      "name": "Los Angeles Kings",
@@ -4003,21 +3083,11 @@
   },
   {
    "id": "2026020693",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Dallas Stars vs San Jose Sharks",
    "start": "2027-01-07T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "San Jose Sharks",
-    "id": "SJS",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
-   },
-   "away": {
-    "name": "Dallas Stars",
-    "id": "DAL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
-   },
    "teams": [
     {
      "name": "San Jose Sharks",
@@ -4036,21 +3106,11 @@
   },
   {
    "id": "2026020694",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Utah Mammoth vs Detroit Red Wings",
    "start": "2027-01-08T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Detroit Red Wings",
-    "id": "DET",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
-   },
-   "away": {
-    "name": "Utah Mammoth",
-    "id": "UTA",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
-   },
    "teams": [
     {
      "name": "Detroit Red Wings",
@@ -4069,21 +3129,11 @@
   },
   {
    "id": "2026020695",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Columbus Blue Jackets vs New Jersey Devils",
    "start": "2027-01-08T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "New Jersey Devils",
-    "id": "NJD",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
-   },
-   "away": {
-    "name": "Columbus Blue Jackets",
-    "id": "CBJ",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
-   },
    "teams": [
     {
      "name": "New Jersey Devils",
@@ -4112,21 +3162,11 @@
   },
   {
    "id": "2026020696",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Chicago Blackhawks vs New York Rangers",
    "start": "2027-01-08T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "New York Rangers",
-    "id": "NYR",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
-   },
-   "away": {
-    "name": "Chicago Blackhawks",
-    "id": "CHI",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
-   },
    "teams": [
     {
      "name": "New York Rangers",
@@ -4145,21 +3185,11 @@
   },
   {
    "id": "2026020697",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Toronto Maple Leafs vs Philadelphia Flyers",
    "start": "2027-01-08T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Philadelphia Flyers",
-    "id": "PHI",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
-   },
-   "away": {
-    "name": "Toronto Maple Leafs",
-    "id": "TOR",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
-   },
    "teams": [
     {
      "name": "Philadelphia Flyers",
@@ -4191,21 +3221,11 @@
   },
   {
    "id": "2026020698",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Pittsburgh Penguins vs Carolina Hurricanes",
    "start": "2027-01-08T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Carolina Hurricanes",
-    "id": "CAR",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
-   },
-   "away": {
-    "name": "Pittsburgh Penguins",
-    "id": "PIT",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
-   },
    "teams": [
     {
      "name": "Carolina Hurricanes",
@@ -4234,21 +3254,11 @@
   },
   {
    "id": "2026020699",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Nashville Predators vs Winnipeg Jets",
    "start": "2027-01-08T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Winnipeg Jets",
-    "id": "WPG",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
-   },
-   "away": {
-    "name": "Nashville Predators",
-    "id": "NSH",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
-   },
    "teams": [
     {
      "name": "Winnipeg Jets",
@@ -4280,21 +3290,11 @@
   },
   {
    "id": "2026020700",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "New York Islanders vs Calgary Flames",
    "start": "2027-01-08T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Calgary Flames",
-    "id": "CGY",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
-   },
-   "away": {
-    "name": "New York Islanders",
-    "id": "NYI",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
-   },
    "teams": [
     {
      "name": "Calgary Flames",
@@ -4332,21 +3332,11 @@
   },
   {
    "id": "2026020701",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Florida Panthers vs Edmonton Oilers",
    "start": "2027-01-08T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Edmonton Oilers",
-    "id": "EDM",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
-   },
-   "away": {
-    "name": "Florida Panthers",
-    "id": "FLA",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
-   },
    "teams": [
     {
      "name": "Edmonton Oilers",
@@ -4384,21 +3374,11 @@
   },
   {
    "id": "2026020702",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Tampa Bay Lightning vs Vancouver Canucks",
    "start": "2027-01-08T02:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Vancouver Canucks",
-    "id": "VAN",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
-   },
-   "away": {
-    "name": "Tampa Bay Lightning",
-    "id": "TBL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
-   },
    "teams": [
     {
      "name": "Vancouver Canucks",
@@ -4427,21 +3407,11 @@
   },
   {
    "id": "2026020703",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Minnesota Wild vs Vegas Golden Knights",
    "start": "2027-01-08T02:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Vegas Golden Knights",
-    "id": "VGK",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
-   },
-   "away": {
-    "name": "Minnesota Wild",
-    "id": "MIN",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
-   },
    "teams": [
     {
      "name": "Vegas Golden Knights",
@@ -4470,21 +3440,11 @@
   },
   {
    "id": "2026020704",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Buffalo Sabres vs Columbus Blue Jackets",
    "start": "2027-01-09T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Columbus Blue Jackets",
-    "id": "CBJ",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
-   },
-   "away": {
-    "name": "Buffalo Sabres",
-    "id": "BUF",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
-   },
    "teams": [
     {
      "name": "Columbus Blue Jackets",
@@ -4528,21 +3488,11 @@
   },
   {
    "id": "2026020705",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Ottawa Senators vs St. Louis Blues",
    "start": "2027-01-09T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "St. Louis Blues",
-    "id": "STL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
-   },
-   "away": {
-    "name": "Ottawa Senators",
-    "id": "OTT",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
-   },
    "teams": [
     {
      "name": "St. Louis Blues",
@@ -4586,21 +3536,11 @@
   },
   {
    "id": "2026020706",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Seattle Kraken vs Colorado Avalanche",
    "start": "2027-01-09T02:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Colorado Avalanche",
-    "id": "COL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
-   },
-   "away": {
-    "name": "Seattle Kraken",
-    "id": "SEA",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
-   },
    "teams": [
     {
      "name": "Colorado Avalanche",
@@ -4619,21 +3559,11 @@
   },
   {
    "id": "2026020707",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Dallas Stars vs Anaheim Ducks",
    "start": "2027-01-09T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Anaheim Ducks",
-    "id": "ANA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
-   },
-   "away": {
-    "name": "Dallas Stars",
-    "id": "DAL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
-   },
    "teams": [
     {
      "name": "Anaheim Ducks",
@@ -4652,21 +3582,11 @@
   },
   {
    "id": "2026020708",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Washington Capitals vs San Jose Sharks",
    "start": "2027-01-09T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "San Jose Sharks",
-    "id": "SJS",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
-   },
-   "away": {
-    "name": "Washington Capitals",
-    "id": "WSH",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
-   },
    "teams": [
     {
      "name": "San Jose Sharks",
@@ -4704,21 +3624,11 @@
   },
   {
    "id": "2026020709",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Chicago Blackhawks vs New Jersey Devils",
    "start": "2027-01-09T17:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "New Jersey Devils",
-    "id": "NJD",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
-   },
-   "away": {
-    "name": "Chicago Blackhawks",
-    "id": "CHI",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
-   },
    "teams": [
     {
      "name": "New Jersey Devils",
@@ -4777,21 +3687,11 @@
   },
   {
    "id": "2026020710",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Tampa Bay Lightning vs Calgary Flames",
    "start": "2027-01-09T20:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Calgary Flames",
-    "id": "CGY",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
-   },
-   "away": {
-    "name": "Tampa Bay Lightning",
-    "id": "TBL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
-   },
    "teams": [
     {
      "name": "Calgary Flames",
@@ -4820,21 +3720,11 @@
   },
   {
    "id": "2026020711",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "New York Islanders vs Edmonton Oilers",
    "start": "2027-01-09T20:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Edmonton Oilers",
-    "id": "EDM",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
-   },
-   "away": {
-    "name": "New York Islanders",
-    "id": "NYI",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
-   },
    "teams": [
     {
      "name": "Edmonton Oilers",
@@ -4884,21 +3774,11 @@
   },
   {
    "id": "2026020712",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Carolina Hurricanes vs Buffalo Sabres",
    "start": "2027-01-10T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Buffalo Sabres",
-    "id": "BUF",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
-   },
-   "away": {
-    "name": "Carolina Hurricanes",
-    "id": "CAR",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
-   },
    "teams": [
     {
      "name": "Buffalo Sabres",
@@ -4924,21 +3804,11 @@
   },
   {
    "id": "2026020713",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Philadelphia Flyers vs Toronto Maple Leafs",
    "start": "2027-01-10T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Toronto Maple Leafs",
-    "id": "TOR",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
-   },
-   "away": {
-    "name": "Philadelphia Flyers",
-    "id": "PHI",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
-   },
    "teams": [
     {
      "name": "Toronto Maple Leafs",
@@ -4970,21 +3840,11 @@
   },
   {
    "id": "2026020714",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Pittsburgh Penguins vs Montreal Canadiens",
    "start": "2027-01-10T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Montreal Canadiens",
-    "id": "MTL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
-   },
-   "away": {
-    "name": "Pittsburgh Penguins",
-    "id": "PIT",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
-   },
    "teams": [
     {
      "name": "Montreal Canadiens",
@@ -5031,21 +3891,11 @@
   },
   {
    "id": "2026020715",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Boston Bruins vs Detroit Red Wings",
    "start": "2027-01-10T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Detroit Red Wings",
-    "id": "DET",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
-   },
-   "away": {
-    "name": "Boston Bruins",
-    "id": "BOS",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
-   },
    "teams": [
     {
      "name": "Detroit Red Wings",
@@ -5074,21 +3924,11 @@
   },
   {
    "id": "2026020716",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Utah Mammoth vs Winnipeg Jets",
    "start": "2027-01-10T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Winnipeg Jets",
-    "id": "WPG",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
-   },
-   "away": {
-    "name": "Utah Mammoth",
-    "id": "UTA",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
-   },
    "teams": [
     {
      "name": "Winnipeg Jets",
@@ -5117,21 +3957,11 @@
   },
   {
    "id": "2026020717",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Nashville Predators vs Minnesota Wild",
    "start": "2027-01-10T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Minnesota Wild",
-    "id": "MIN",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
-   },
-   "away": {
-    "name": "Nashville Predators",
-    "id": "NSH",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
-   },
    "teams": [
     {
      "name": "Minnesota Wild",
@@ -5150,21 +3980,11 @@
   },
   {
    "id": "2026020718",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Dallas Stars vs Los Angeles Kings",
    "start": "2027-01-10T02:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Los Angeles Kings",
-    "id": "LAK",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
-   },
-   "away": {
-    "name": "Dallas Stars",
-    "id": "DAL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
-   },
    "teams": [
     {
      "name": "Los Angeles Kings",
@@ -5183,21 +4003,11 @@
   },
   {
    "id": "2026020719",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Florida Panthers vs Vancouver Canucks",
    "start": "2027-01-10T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Vancouver Canucks",
-    "id": "VAN",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
-   },
-   "away": {
-    "name": "Florida Panthers",
-    "id": "FLA",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
-   },
    "teams": [
     {
      "name": "Vancouver Canucks",
@@ -5229,21 +4039,11 @@
   },
   {
    "id": "2026020720",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Seattle Kraken vs Vegas Golden Knights",
    "start": "2027-01-10T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Vegas Golden Knights",
-    "id": "VGK",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
-   },
-   "away": {
-    "name": "Seattle Kraken",
-    "id": "SEA",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
-   },
    "teams": [
     {
      "name": "Vegas Golden Knights",
@@ -5262,21 +4062,11 @@
   },
   {
    "id": "2026020721",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "New York Rangers vs San Jose Sharks",
    "start": "2027-01-10T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "San Jose Sharks",
-    "id": "SJS",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
-   },
-   "away": {
-    "name": "New York Rangers",
-    "id": "NYR",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
-   },
    "teams": [
     {
      "name": "San Jose Sharks",
@@ -5305,21 +4095,11 @@
   },
   {
    "id": "2026020724",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Washington Capitals vs Anaheim Ducks",
    "start": "2027-01-10T20:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Anaheim Ducks",
-    "id": "ANA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
-   },
-   "away": {
-    "name": "Washington Capitals",
-    "id": "WSH",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
-   },
    "teams": [
     {
      "name": "Anaheim Ducks",
@@ -5348,21 +4128,11 @@
   },
   {
    "id": "2026020722",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Chicago Blackhawks vs Philadelphia Flyers",
    "start": "2027-01-11T00:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Philadelphia Flyers",
-    "id": "PHI",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
-   },
-   "away": {
-    "name": "Chicago Blackhawks",
-    "id": "CHI",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
-   },
    "teams": [
     {
      "name": "Philadelphia Flyers",
@@ -5391,21 +4161,11 @@
   },
   {
    "id": "2026020723",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Nashville Predators vs Colorado Avalanche",
    "start": "2027-01-11T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Colorado Avalanche",
-    "id": "COL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
-   },
-   "away": {
-    "name": "Nashville Predators",
-    "id": "NSH",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
-   },
    "teams": [
     {
      "name": "Colorado Avalanche",
@@ -5443,21 +4203,11 @@
   },
   {
    "id": "2026020725",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Winnipeg Jets vs Toronto Maple Leafs",
    "start": "2027-01-12T00:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Toronto Maple Leafs",
-    "id": "TOR",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
-   },
-   "away": {
-    "name": "Winnipeg Jets",
-    "id": "WPG",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
-   },
    "teams": [
     {
      "name": "Toronto Maple Leafs",
@@ -5495,21 +4245,11 @@
   },
   {
    "id": "2026020726",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Tampa Bay Lightning vs Edmonton Oilers",
    "start": "2027-01-12T01:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Edmonton Oilers",
-    "id": "EDM",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
-   },
-   "away": {
-    "name": "Tampa Bay Lightning",
-    "id": "TBL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
-   },
    "teams": [
     {
      "name": "Edmonton Oilers",
@@ -5538,21 +4278,11 @@
   },
   {
    "id": "2026020727",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "New York Rangers vs Los Angeles Kings",
    "start": "2027-01-12T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Los Angeles Kings",
-    "id": "LAK",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
-   },
-   "away": {
-    "name": "New York Rangers",
-    "id": "NYR",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
-   },
    "teams": [
     {
      "name": "Los Angeles Kings",
@@ -5590,21 +4320,11 @@
   },
   {
    "id": "2026020728",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Carolina Hurricanes vs Boston Bruins",
    "start": "2027-01-13T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Boston Bruins",
-    "id": "BOS",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
-   },
-   "away": {
-    "name": "Carolina Hurricanes",
-    "id": "CAR",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
-   },
    "teams": [
     {
      "name": "Boston Bruins",
@@ -5633,21 +4353,11 @@
   },
   {
    "id": "2026020729",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "New Jersey Devils vs Buffalo Sabres",
    "start": "2027-01-13T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Buffalo Sabres",
-    "id": "BUF",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
-   },
-   "away": {
-    "name": "New Jersey Devils",
-    "id": "NJD",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
-   },
    "teams": [
     {
      "name": "Buffalo Sabres",
@@ -5682,21 +4392,11 @@
   },
   {
    "id": "2026020730",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Colorado Avalanche vs Pittsburgh Penguins",
    "start": "2027-01-13T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Pittsburgh Penguins",
-    "id": "PIT",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
-   },
-   "away": {
-    "name": "Colorado Avalanche",
-    "id": "COL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
-   },
    "teams": [
     {
      "name": "Pittsburgh Penguins",
@@ -5737,21 +4437,11 @@
   },
   {
    "id": "2026020731",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Vegas Golden Knights vs Washington Capitals",
    "start": "2027-01-13T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Washington Capitals",
-    "id": "WSH",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
-   },
-   "away": {
-    "name": "Vegas Golden Knights",
-    "id": "VGK",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
-   },
    "teams": [
     {
      "name": "Washington Capitals",
@@ -5770,21 +4460,11 @@
   },
   {
    "id": "2026020732",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Utah Mammoth vs Chicago Blackhawks",
    "start": "2027-01-13T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Chicago Blackhawks",
-    "id": "CHI",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
-   },
-   "away": {
-    "name": "Utah Mammoth",
-    "id": "UTA",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
-   },
    "teams": [
     {
      "name": "Chicago Blackhawks",
@@ -5803,21 +4483,11 @@
   },
   {
    "id": "2026020733",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Philadelphia Flyers vs Nashville Predators",
    "start": "2027-01-13T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Nashville Predators",
-    "id": "NSH",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
-   },
-   "away": {
-    "name": "Philadelphia Flyers",
-    "id": "PHI",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
-   },
    "teams": [
     {
      "name": "Nashville Predators",
@@ -5836,21 +4506,11 @@
   },
   {
    "id": "2026020734",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Ottawa Senators vs Dallas Stars",
    "start": "2027-01-13T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Dallas Stars",
-    "id": "DAL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
-   },
-   "away": {
-    "name": "Ottawa Senators",
-    "id": "OTT",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
-   },
    "teams": [
     {
      "name": "Dallas Stars",
@@ -5894,21 +4554,11 @@
   },
   {
    "id": "2026020735",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Columbus Blue Jackets vs Calgary Flames",
    "start": "2027-01-13T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Calgary Flames",
-    "id": "CGY",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
-   },
-   "away": {
-    "name": "Columbus Blue Jackets",
-    "id": "CBJ",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
-   },
    "teams": [
     {
      "name": "Calgary Flames",
@@ -5937,21 +4587,11 @@
   },
   {
    "id": "2026020736",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Florida Panthers vs Seattle Kraken",
    "start": "2027-01-13T02:40:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Seattle Kraken",
-    "id": "SEA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
-   },
-   "away": {
-    "name": "Florida Panthers",
-    "id": "FLA",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
-   },
    "teams": [
     {
      "name": "Seattle Kraken",
@@ -5989,21 +4629,11 @@
   },
   {
    "id": "2026020737",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "New York Rangers vs Anaheim Ducks",
    "start": "2027-01-13T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Anaheim Ducks",
-    "id": "ANA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
-   },
-   "away": {
-    "name": "New York Rangers",
-    "id": "NYR",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
-   },
    "teams": [
     {
      "name": "Anaheim Ducks",
@@ -6032,21 +4662,11 @@
   },
   {
    "id": "2026020738",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "New Jersey Devils vs Montreal Canadiens",
    "start": "2027-01-14T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Montreal Canadiens",
-    "id": "MTL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
-   },
-   "away": {
-    "name": "New Jersey Devils",
-    "id": "NJD",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
-   },
    "teams": [
     {
      "name": "Montreal Canadiens",
@@ -6075,21 +4695,11 @@
   },
   {
    "id": "2026020739",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Pittsburgh Penguins vs New York Islanders",
    "start": "2027-01-14T00:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "New York Islanders",
-    "id": "NYI",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
-   },
-   "away": {
-    "name": "Pittsburgh Penguins",
-    "id": "PIT",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
-   },
    "teams": [
     {
      "name": "New York Islanders",
@@ -6108,21 +4718,11 @@
   },
   {
    "id": "2026020740",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Detroit Red Wings vs Utah Mammoth",
    "start": "2027-01-14T02:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Utah Mammoth",
-    "id": "UTA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
-   },
-   "away": {
-    "name": "Detroit Red Wings",
-    "id": "DET",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
-   },
    "teams": [
     {
      "name": "Utah Mammoth",
@@ -6141,21 +4741,11 @@
   },
   {
    "id": "2026020741",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "San Jose Sharks vs Edmonton Oilers",
    "start": "2027-01-14T02:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Edmonton Oilers",
-    "id": "EDM",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
-   },
-   "away": {
-    "name": "San Jose Sharks",
-    "id": "SJS",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
-   },
    "teams": [
     {
      "name": "Edmonton Oilers",
@@ -6184,21 +4774,11 @@
   },
   {
    "id": "2026020742",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "St. Louis Blues vs Los Angeles Kings",
    "start": "2027-01-14T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Los Angeles Kings",
-    "id": "LAK",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
-   },
-   "away": {
-    "name": "St. Louis Blues",
-    "id": "STL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
-   },
    "teams": [
     {
      "name": "Los Angeles Kings",
@@ -6217,21 +4797,11 @@
   },
   {
    "id": "2026020743",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Dallas Stars vs Boston Bruins",
    "start": "2027-01-15T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Boston Bruins",
-    "id": "BOS",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
-   },
-   "away": {
-    "name": "Dallas Stars",
-    "id": "DAL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
-   },
    "teams": [
     {
      "name": "Boston Bruins",
@@ -6281,21 +4851,11 @@
   },
   {
    "id": "2026020745",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Chicago Blackhawks vs Toronto Maple Leafs",
    "start": "2027-01-15T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Toronto Maple Leafs",
-    "id": "TOR",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
-   },
-   "away": {
-    "name": "Chicago Blackhawks",
-    "id": "CHI",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
-   },
    "teams": [
     {
      "name": "Toronto Maple Leafs",
@@ -6327,21 +4887,11 @@
   },
   {
    "id": "2026020746",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Winnipeg Jets vs Ottawa Senators",
    "start": "2027-01-15T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Ottawa Senators",
-    "id": "OTT",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
-   },
-   "away": {
-    "name": "Winnipeg Jets",
-    "id": "WPG",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
-   },
    "teams": [
     {
      "name": "Ottawa Senators",
@@ -6397,21 +4947,11 @@
   },
   {
    "id": "2026020747",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Vegas Golden Knights vs Tampa Bay Lightning",
    "start": "2027-01-15T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Tampa Bay Lightning",
-    "id": "TBL",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
-   },
-   "away": {
-    "name": "Vegas Golden Knights",
-    "id": "VGK",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
-   },
    "teams": [
     {
      "name": "Tampa Bay Lightning",
@@ -6430,21 +4970,11 @@
   },
   {
    "id": "2026020748",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Carolina Hurricanes vs Washington Capitals",
    "start": "2027-01-15T00:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Washington Capitals",
-    "id": "WSH",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
-   },
-   "away": {
-    "name": "Carolina Hurricanes",
-    "id": "CAR",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
-   },
    "teams": [
     {
      "name": "Washington Capitals",
@@ -6463,21 +4993,11 @@
   },
   {
    "id": "2026020744",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Colorado Avalanche vs Buffalo Sabres",
    "start": "2027-01-15T00:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Buffalo Sabres",
-    "id": "BUF",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
-   },
-   "away": {
-    "name": "Colorado Avalanche",
-    "id": "COL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
-   },
    "teams": [
     {
      "name": "Buffalo Sabres",
@@ -6503,21 +5023,11 @@
   },
   {
    "id": "2026020749",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Montreal Canadiens vs Nashville Predators",
    "start": "2027-01-15T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Nashville Predators",
-    "id": "NSH",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
-   },
-   "away": {
-    "name": "Montreal Canadiens",
-    "id": "MTL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
-   },
    "teams": [
     {
      "name": "Nashville Predators",
@@ -6561,21 +5071,11 @@
   },
   {
    "id": "2026020750",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "San Jose Sharks vs Calgary Flames",
    "start": "2027-01-15T01:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Calgary Flames",
-    "id": "CGY",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
-   },
-   "away": {
-    "name": "San Jose Sharks",
-    "id": "SJS",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
-   },
    "teams": [
     {
      "name": "Calgary Flames",
@@ -6604,21 +5104,11 @@
   },
   {
    "id": "2026020752",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Seattle Kraken vs Vancouver Canucks",
    "start": "2027-01-15T02:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Vancouver Canucks",
-    "id": "VAN",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
-   },
-   "away": {
-    "name": "Seattle Kraken",
-    "id": "SEA",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
-   },
    "teams": [
     {
      "name": "Vancouver Canucks",
@@ -6647,21 +5137,11 @@
   },
   {
    "id": "2026020751",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "Florida Panthers vs Minnesota Wild",
    "start": "2027-01-15T02:30:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Minnesota Wild",
-    "id": "MIN",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
-   },
-   "away": {
-    "name": "Florida Panthers",
-    "id": "FLA",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
-   },
    "teams": [
     {
      "name": "Minnesota Wild",
@@ -6690,21 +5170,11 @@
   },
   {
    "id": "2026020753",
+   "sport": "Ice hockey",
+   "league": "NHL",
    "title": "St. Louis Blues vs Anaheim Ducks",
    "start": "2027-01-15T03:00:00Z",
    "status": "scheduled",
-   "home": {
-    "name": "Anaheim Ducks",
-    "id": "ANA",
-    "role": "home",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
-   },
-   "away": {
-    "name": "St. Louis Blues",
-    "id": "STL",
-    "role": "away",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
-   },
    "teams": [
     {
      "name": "Anaheim Ducks",
