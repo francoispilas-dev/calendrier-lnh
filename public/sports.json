@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T22:37:33Z",
+ "updatedAt": "2026-12-26T23:14:12Z",
  "events": [
   {
    "id": "espn-401909097",
@@ -7,7 +7,7 @@
    "league": "NBA",
    "title": "San Antonio Spurs vs New York Knicks",
    "start": "2026-12-25T17:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "New York Knicks",
@@ -30,7 +30,7 @@
    "league": "NFL",
    "title": "Green Bay Packers vs Chicago Bears",
    "start": "2026-12-25T18:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Chicago Bears",
@@ -53,7 +53,7 @@
    "league": "NBA",
    "title": "Miami Heat vs Boston Celtics",
    "start": "2026-12-25T19:30:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Boston Celtics",
@@ -76,7 +76,7 @@
    "league": "NFL",
    "title": "Buffalo Bills vs Denver Broncos",
    "start": "2026-12-25T21:30:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -99,7 +99,7 @@
    "league": "NBA",
    "title": "Philadelphia 76ers vs Los Angeles Lakers",
    "start": "2026-12-25T22:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Los Angeles Lakers",
@@ -122,7 +122,7 @@
    "league": "NBA",
    "title": "Oklahoma City Thunder vs Minnesota Timberwolves",
    "start": "2026-12-26T01:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
@@ -145,7 +145,7 @@
    "league": "NFL",
    "title": "Los Angeles Rams vs Seattle Seahawks",
    "start": "2026-12-26T01:15:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -168,7 +168,7 @@
    "league": "NBA",
    "title": "Denver Nuggets vs Golden State Warriors",
    "start": "2026-12-26T03:30:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Golden State Warriors",
@@ -191,7 +191,7 @@
    "league": "Premier League",
    "title": "Leeds United vs Aston Villa",
    "start": "2026-12-26T12:30:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Aston Villa",
@@ -214,7 +214,7 @@
    "league": "EFL Championship",
    "title": "Middlesbrough vs Sheffield United",
    "start": "2026-12-26T12:30:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Sheffield United",
@@ -237,7 +237,7 @@
    "league": "EFL Championship",
    "title": "Burnley vs Bolton Wanderers",
    "start": "2026-12-26T12:30:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Bolton Wanderers",
@@ -260,7 +260,7 @@
    "league": "Premier League",
    "title": "AFC Bournemouth vs Tottenham Hotspur",
    "start": "2026-12-26T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Tottenham Hotspur",
@@ -283,7 +283,7 @@
    "league": "Premier League",
    "title": "Brighton & Hove Albion vs Fulham",
    "start": "2026-12-26T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Fulham",
@@ -306,7 +306,7 @@
    "league": "Premier League",
    "title": "Brentford vs Ipswich Town",
    "start": "2026-12-26T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Ipswich Town",
@@ -329,7 +329,7 @@
    "league": "Premier League",
    "title": "Sunderland vs Everton",
    "start": "2026-12-26T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Everton",
@@ -352,7 +352,7 @@
    "league": "EFL Championship",
    "title": "Swansea City vs Wolverhampton Wanderers",
    "start": "2026-12-26T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Wolverhampton Wanderers",
@@ -375,7 +375,7 @@
    "league": "EFL Championship",
    "title": "Norwich City vs West Ham United",
    "start": "2026-12-26T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "West Ham United",
@@ -398,7 +398,7 @@
    "league": "EFL Championship",
    "title": "Wrexham vs Stoke City",
    "start": "2026-12-26T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Stoke City",
@@ -421,7 +421,7 @@
    "league": "EFL Championship",
    "title": "Bristol City vs Queens Park Rangers",
    "start": "2026-12-26T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Queens Park Rangers",
@@ -444,7 +444,7 @@
    "league": "EFL Championship",
    "title": "Derby County vs Preston North End",
    "start": "2026-12-26T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Preston North End",
@@ -467,7 +467,7 @@
    "league": "EFL Championship",
    "title": "Watford vs Portsmouth",
    "start": "2026-12-26T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Portsmouth",
@@ -490,7 +490,7 @@
    "league": "EFL Championship",
    "title": "West Bromwich Albion vs Lincoln City",
    "start": "2026-12-26T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Lincoln City",
@@ -513,7 +513,7 @@
    "league": "EFL Championship",
    "title": "Southampton vs Charlton Athletic",
    "start": "2026-12-26T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Charlton Athletic",
@@ -536,7 +536,7 @@
    "league": "EFL Championship",
    "title": "Millwall vs Cardiff City",
    "start": "2026-12-26T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Cardiff City",
@@ -559,7 +559,7 @@
    "league": "EFL Championship",
    "title": "Birmingham City vs Blackburn Rovers",
    "start": "2026-12-26T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Blackburn Rovers",
@@ -582,7 +582,7 @@
    "league": "Premier League",
    "title": "Liverpool vs Hull City",
    "start": "2026-12-26T17:30:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Hull City",
@@ -605,7 +605,7 @@
    "league": "NBA",
    "title": "Portland Trail Blazers vs Washington Wizards",
    "start": "2026-12-26T18:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Washington Wizards",
@@ -628,7 +628,7 @@
    "league": "Mondial junior",
    "title": "Czechia vs Norway",
    "start": "2026-12-26T18:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Czechia",
@@ -694,7 +694,7 @@
    "league": "Premier League",
    "title": "Manchester City vs Newcastle United",
    "start": "2026-12-26T20:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Newcastle United",
@@ -717,7 +717,7 @@
    "league": "NBA",
    "title": "Charlotte Hornets vs Atlanta Hawks",
    "start": "2026-12-26T20:30:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Atlanta Hawks",
