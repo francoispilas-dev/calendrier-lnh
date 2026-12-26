@@ -94,6 +94,7 @@ def matchs_espn():
                     continue
                 if any(re.search(r"\b(TBD|TBA)\b", e["name"]) for e in equipes):
                     continue
+                etat = ev.get("status", {}).get("type", {})
                 debut = datetime.strptime(ev["date"], "%Y-%m-%dT%H:%MZ")
                 matchs[ev["id"]] = {
                     "id": f"espn-{ev['id']}",
@@ -101,7 +102,7 @@ def matchs_espn():
                     "league": nom,
                     "title": f"{equipes[1]['name']} vs {equipes[0]['name']}",
                     "start": debut.strftime("%Y-%m-%dT%H:%M:%SZ"),
-                    "status": ETATS.get(ev.get("status", {}).get("type", {}).get("name"), "scheduled"),
+                    "status": ETATS.get(etat.get("name"), "final" if etat.get("completed") else "scheduled"),
                     "teams": equipes,
                     "broadcasters": [],
                 }

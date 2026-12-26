@@ -23,6 +23,8 @@ MAX_CHAINES = 14
 LOGOS = "https://a.espncdn.com/i/teamlogos/nhl/500/"
 # ESPN abrège ces équipes autrement que la LNH.
 ABREGES_ESPN = {"TBL": "tb", "NJD": "nj", "SJS": "sj", "LAK": "la", "UTA": "utah"}
+# Sans statut « final », StreamVault montre un match « En direct » pendant six heures.
+DUREE_MAX = timedelta(hours=3, minutes=30)
 REPORTES = {"PPD": "postponed", "SUSP": "postponed", "CNCL": "cancelled"}
 
 
@@ -88,7 +90,8 @@ def main():
                     "league": "NHL",
                     "title": f"{visiteur['name']} vs {domicile['name']}",
                     "start": m["startTimeUTC"],
-                    "status": REPORTES.get(m.get("gameScheduleState"), "scheduled"),
+                    "status": "final" if m.get("gameState") in ("FINAL", "OFF")
+                    else REPORTES.get(m.get("gameScheduleState"), "scheduled"),
                     "teams": [domicile, visiteur],
                     "broadcasters": chaines_du_match(m, table, inconnus),
                 }
@@ -103,6 +106,11 @@ def main():
             autres += source()
         except Exception as err:  # une source secondaire ne bloque jamais la LNH
             print(f"Source ignorée : {err!r}")
+    # Le Mondial junior vient des guides télé, qui ne disent pas quand un match finit.
+    limite = (datetime.now(timezone.utc) - DUREE_MAX).strftime("%Y-%m-%dT%H:%M:%SZ")
+    for m in autres:
+        if m["id"].startswith("iihf-") and m["start"] < limite:
+            m["status"] = "final"
     maintenant = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     (DOSSIER / "public").mkdir(exist_ok=True)
     # lnh.json : la LNH seulement. sports.json : tout, c'est celui que lit StreamVault.
