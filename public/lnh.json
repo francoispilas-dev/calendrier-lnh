@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T20:57:21Z",
+ "updatedAt": "2026-12-26T21:16:14Z",
  "events": [
   {
    "id": "2026020601",
@@ -8,12 +8,30 @@
    "status": "scheduled",
    "home": {
     "name": "Florida Panthers",
-    "id": "FLA"
+    "id": "FLA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
    },
    "away": {
     "name": "Tampa Bay Lightning",
-    "id": "TBL"
+    "id": "TBL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
    },
+   "teams": [
+    {
+     "name": "Florida Panthers",
+     "id": "FLA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
+    },
+    {
+     "name": "Tampa Bay Lightning",
+     "id": "TBL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -23,12 +41,30 @@
    "status": "scheduled",
    "home": {
     "name": "Boston Bruins",
-    "id": "BOS"
+    "id": "BOS",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
    },
    "away": {
     "name": "New York Islanders",
-    "id": "NYI"
+    "id": "NYI",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
    },
+   "teams": [
+    {
+     "name": "Boston Bruins",
+     "id": "BOS",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
+    },
+    {
+     "name": "New York Islanders",
+     "id": "NYI",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US NESN"
@@ -57,12 +93,30 @@
    "status": "scheduled",
    "home": {
     "name": "Buffalo Sabres",
-    "id": "BUF"
+    "id": "BUF",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
    },
    "away": {
     "name": "New Jersey Devils",
-    "id": "NJD"
+    "id": "NJD",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
    },
+   "teams": [
+    {
+     "name": "Buffalo Sabres",
+     "id": "BUF",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
+    },
+    {
+     "name": "New Jersey Devils",
+     "id": "NJD",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US MSG"
@@ -82,12 +136,30 @@
    "status": "scheduled",
    "home": {
     "name": "Montreal Canadiens",
-    "id": "MTL"
+    "id": "MTL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
    },
    "away": {
     "name": "Toronto Maple Leafs",
-    "id": "TOR"
+    "id": "TOR",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
    },
+   "teams": [
+    {
+     "name": "Montreal Canadiens",
+     "id": "MTL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
+    },
+    {
+     "name": "Toronto Maple Leafs",
+     "id": "TOR",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -119,12 +191,30 @@
    "status": "scheduled",
    "home": {
     "name": "Carolina Hurricanes",
-    "id": "CAR"
+    "id": "CAR",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
    },
    "away": {
     "name": "Pittsburgh Penguins",
-    "id": "PIT"
+    "id": "PIT",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
    },
+   "teams": [
+    {
+     "name": "Carolina Hurricanes",
+     "id": "CAR",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
+    },
+    {
+     "name": "Pittsburgh Penguins",
+     "id": "PIT",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -134,12 +224,30 @@
    "status": "scheduled",
    "home": {
     "name": "Nashville Predators",
-    "id": "NSH"
+    "id": "NSH",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
    },
    "away": {
     "name": "Detroit Red Wings",
-    "id": "DET"
+    "id": "DET",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
    },
+   "teams": [
+    {
+     "name": "Nashville Predators",
+     "id": "NSH",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
+    },
+    {
+     "name": "Detroit Red Wings",
+     "id": "DET",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -149,12 +257,30 @@
    "status": "scheduled",
    "home": {
     "name": "Minnesota Wild",
-    "id": "MIN"
+    "id": "MIN",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
    },
    "away": {
     "name": "Winnipeg Jets",
-    "id": "WPG"
+    "id": "WPG",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
    },
+   "teams": [
+    {
+     "name": "Minnesota Wild",
+     "id": "MIN",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
+    },
+    {
+     "name": "Winnipeg Jets",
+     "id": "WPG",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET WEST"
@@ -174,12 +300,30 @@
    "status": "scheduled",
    "home": {
     "name": "Washington Capitals",
-    "id": "WSH"
+    "id": "WSH",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
    },
    "away": {
     "name": "Columbus Blue Jackets",
-    "id": "CBJ"
+    "id": "CBJ",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
    },
+   "teams": [
+    {
+     "name": "Washington Capitals",
+     "id": "WSH",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
+    },
+    {
+     "name": "Columbus Blue Jackets",
+     "id": "CBJ",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -189,12 +333,30 @@
    "status": "scheduled",
    "home": {
     "name": "Calgary Flames",
-    "id": "CGY"
+    "id": "CGY",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
    },
    "away": {
     "name": "Vancouver Canucks",
-    "id": "VAN"
+    "id": "VAN",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
    },
+   "teams": [
+    {
+     "name": "Calgary Flames",
+     "id": "CGY",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
+    },
+    {
+     "name": "Vancouver Canucks",
+     "id": "VAN",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET EAST"
@@ -217,12 +379,30 @@
    "status": "scheduled",
    "home": {
     "name": "Los Angeles Kings",
-    "id": "LAK"
+    "id": "LAK",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
    },
    "away": {
     "name": "Utah Mammoth",
-    "id": "UTA"
+    "id": "UTA",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
    },
+   "teams": [
+    {
+     "name": "Los Angeles Kings",
+     "id": "LAK",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
+    },
+    {
+     "name": "Utah Mammoth",
+     "id": "UTA",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -232,12 +412,30 @@
    "status": "scheduled",
    "home": {
     "name": "San Jose Sharks",
-    "id": "SJS"
+    "id": "SJS",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
    },
    "away": {
     "name": "Vegas Golden Knights",
-    "id": "VGK"
+    "id": "VGK",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
    },
+   "teams": [
+    {
+     "name": "San Jose Sharks",
+     "id": "SJS",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
+    },
+    {
+     "name": "Vegas Golden Knights",
+     "id": "VGK",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS 2"
@@ -257,12 +455,30 @@
    "status": "scheduled",
    "home": {
     "name": "Chicago Blackhawks",
-    "id": "CHI"
+    "id": "CHI",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
    },
    "away": {
     "name": "Philadelphia Flyers",
-    "id": "PHI"
+    "id": "PHI",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
    },
+   "teams": [
+    {
+     "name": "Chicago Blackhawks",
+     "id": "CHI",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
+    },
+    {
+     "name": "Philadelphia Flyers",
+     "id": "PHI",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -294,12 +510,30 @@
    "status": "scheduled",
    "home": {
     "name": "St. Louis Blues",
-    "id": "STL"
+    "id": "STL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
    },
    "away": {
     "name": "New York Rangers",
-    "id": "NYR"
+    "id": "NYR",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
    },
+   "teams": [
+    {
+     "name": "St. Louis Blues",
+     "id": "STL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
+    },
+    {
+     "name": "New York Rangers",
+     "id": "NYR",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US MSG 2"
@@ -319,12 +553,30 @@
    "status": "scheduled",
    "home": {
     "name": "Columbus Blue Jackets",
-    "id": "CBJ"
+    "id": "CBJ",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
    },
    "away": {
     "name": "Edmonton Oilers",
-    "id": "EDM"
+    "id": "EDM",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
    },
+   "teams": [
+    {
+     "name": "Columbus Blue Jackets",
+     "id": "CBJ",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
+    },
+    {
+     "name": "Edmonton Oilers",
+     "id": "EDM",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET EAST"
@@ -347,12 +599,30 @@
    "status": "scheduled",
    "home": {
     "name": "Montreal Canadiens",
-    "id": "MTL"
+    "id": "MTL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
    },
    "away": {
     "name": "Dallas Stars",
-    "id": "DAL"
+    "id": "DAL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
    },
+   "teams": [
+    {
+     "name": "Montreal Canadiens",
+     "id": "MTL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
+    },
+    {
+     "name": "Dallas Stars",
+     "id": "DAL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA RDS"
@@ -387,12 +657,30 @@
    "status": "scheduled",
    "home": {
     "name": "New Jersey Devils",
-    "id": "NJD"
+    "id": "NJD",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
    },
    "away": {
     "name": "Boston Bruins",
-    "id": "BOS"
+    "id": "BOS",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
    },
+   "teams": [
+    {
+     "name": "New Jersey Devils",
+     "id": "NJD",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
+    },
+    {
+     "name": "Boston Bruins",
+     "id": "BOS",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US NESN"
@@ -421,12 +709,30 @@
    "status": "scheduled",
    "home": {
     "name": "New York Islanders",
-    "id": "NYI"
+    "id": "NYI",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
    },
    "away": {
     "name": "Ottawa Senators",
-    "id": "OTT"
+    "id": "OTT",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
    },
+   "teams": [
+    {
+     "name": "New York Islanders",
+     "id": "NYI",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
+    },
+    {
+     "name": "Ottawa Senators",
+     "id": "OTT",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA EN TSN 5"
@@ -449,12 +755,30 @@
    "status": "scheduled",
    "home": {
     "name": "Anaheim Ducks",
-    "id": "ANA"
+    "id": "ANA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
    },
    "away": {
     "name": "Colorado Avalanche",
-    "id": "COL"
+    "id": "COL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
    },
+   "teams": [
+    {
+     "name": "Anaheim Ducks",
+     "id": "ANA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
+    },
+    {
+     "name": "Colorado Avalanche",
+     "id": "COL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET ONE"
@@ -474,12 +798,30 @@
    "status": "scheduled",
    "home": {
     "name": "Minnesota Wild",
-    "id": "MIN"
+    "id": "MIN",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
    },
    "away": {
     "name": "Vegas Golden Knights",
-    "id": "VGK"
+    "id": "VGK",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
    },
+   "teams": [
+    {
+     "name": "Minnesota Wild",
+     "id": "MIN",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
+    },
+    {
+     "name": "Vegas Golden Knights",
+     "id": "VGK",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -511,12 +853,30 @@
    "status": "scheduled",
    "home": {
     "name": "Buffalo Sabres",
-    "id": "BUF"
+    "id": "BUF",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
    },
    "away": {
     "name": "Detroit Red Wings",
-    "id": "DET"
+    "id": "DET",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
    },
+   "teams": [
+    {
+     "name": "Buffalo Sabres",
+     "id": "BUF",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
+    },
+    {
+     "name": "Detroit Red Wings",
+     "id": "DET",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US MSG"
@@ -533,12 +893,30 @@
    "status": "scheduled",
    "home": {
     "name": "Florida Panthers",
-    "id": "FLA"
+    "id": "FLA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
    },
    "away": {
     "name": "Nashville Predators",
-    "id": "NSH"
+    "id": "NSH",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
    },
+   "teams": [
+    {
+     "name": "Florida Panthers",
+     "id": "FLA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
+    },
+    {
+     "name": "Nashville Predators",
+     "id": "NSH",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -548,12 +926,30 @@
    "status": "scheduled",
    "home": {
     "name": "Washington Capitals",
-    "id": "WSH"
+    "id": "WSH",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
    },
    "away": {
     "name": "Edmonton Oilers",
-    "id": "EDM"
+    "id": "EDM",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
    },
+   "teams": [
+    {
+     "name": "Washington Capitals",
+     "id": "WSH",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
+    },
+    {
+     "name": "Edmonton Oilers",
+     "id": "EDM",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -573,12 +969,30 @@
    "status": "scheduled",
    "home": {
     "name": "Carolina Hurricanes",
-    "id": "CAR"
+    "id": "CAR",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
    },
    "away": {
     "name": "Tampa Bay Lightning",
-    "id": "TBL"
+    "id": "TBL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
    },
+   "teams": [
+    {
+     "name": "Carolina Hurricanes",
+     "id": "CAR",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
+    },
+    {
+     "name": "Tampa Bay Lightning",
+     "id": "TBL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -588,12 +1002,30 @@
    "status": "scheduled",
    "home": {
     "name": "Winnipeg Jets",
-    "id": "WPG"
+    "id": "WPG",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
    },
    "away": {
     "name": "San Jose Sharks",
-    "id": "SJS"
+    "id": "SJS",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
    },
+   "teams": [
+    {
+     "name": "Winnipeg Jets",
+     "id": "WPG",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
+    },
+    {
+     "name": "San Jose Sharks",
+     "id": "SJS",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -603,12 +1035,30 @@
    "status": "scheduled",
    "home": {
     "name": "Vancouver Canucks",
-    "id": "VAN"
+    "id": "VAN",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
    },
    "away": {
     "name": "Los Angeles Kings",
-    "id": "LAK"
+    "id": "LAK",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
    },
+   "teams": [
+    {
+     "name": "Vancouver Canucks",
+     "id": "VAN",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
+    },
+    {
+     "name": "Los Angeles Kings",
+     "id": "LAK",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -618,12 +1068,30 @@
    "status": "scheduled",
    "home": {
     "name": "Montreal Canadiens",
-    "id": "MTL"
+    "id": "MTL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
    },
    "away": {
     "name": "Columbus Blue Jackets",
-    "id": "CBJ"
+    "id": "CBJ",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
    },
+   "teams": [
+    {
+     "name": "Montreal Canadiens",
+     "id": "MTL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
+    },
+    {
+     "name": "Columbus Blue Jackets",
+     "id": "CBJ",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA RDS"
@@ -658,12 +1126,30 @@
    "status": "scheduled",
    "home": {
     "name": "Ottawa Senators",
-    "id": "OTT"
+    "id": "OTT",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
    },
    "away": {
     "name": "Dallas Stars",
-    "id": "DAL"
+    "id": "DAL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
    },
+   "teams": [
+    {
+     "name": "Ottawa Senators",
+     "id": "OTT",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
+    },
+    {
+     "name": "Dallas Stars",
+     "id": "DAL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA RDS INFO"
@@ -695,12 +1181,30 @@
    "status": "scheduled",
    "home": {
     "name": "Tampa Bay Lightning",
-    "id": "TBL"
+    "id": "TBL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
    },
    "away": {
     "name": "Nashville Predators",
-    "id": "NSH"
+    "id": "NSH",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
    },
+   "teams": [
+    {
+     "name": "Tampa Bay Lightning",
+     "id": "TBL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
+    },
+    {
+     "name": "Nashville Predators",
+     "id": "NSH",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -710,12 +1214,30 @@
    "status": "scheduled",
    "home": {
     "name": "New York Rangers",
-    "id": "NYR"
+    "id": "NYR",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
    },
    "away": {
     "name": "Detroit Red Wings",
-    "id": "DET"
+    "id": "DET",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
    },
+   "teams": [
+    {
+     "name": "New York Rangers",
+     "id": "NYR",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
+    },
+    {
+     "name": "Detroit Red Wings",
+     "id": "DET",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US MSG"
@@ -735,12 +1257,30 @@
    "status": "scheduled",
    "home": {
     "name": "Pittsburgh Penguins",
-    "id": "PIT"
+    "id": "PIT",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
    },
    "away": {
     "name": "Carolina Hurricanes",
-    "id": "CAR"
+    "id": "CAR",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
    },
+   "teams": [
+    {
+     "name": "Pittsburgh Penguins",
+     "id": "PIT",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
+    },
+    {
+     "name": "Carolina Hurricanes",
+     "id": "CAR",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET EAST"
@@ -763,12 +1303,30 @@
    "status": "scheduled",
    "home": {
     "name": "Chicago Blackhawks",
-    "id": "CHI"
+    "id": "CHI",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
    },
    "away": {
     "name": "Vegas Golden Knights",
-    "id": "VGK"
+    "id": "VGK",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
    },
+   "teams": [
+    {
+     "name": "Chicago Blackhawks",
+     "id": "CHI",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
+    },
+    {
+     "name": "Vegas Golden Knights",
+     "id": "VGK",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -778,12 +1336,30 @@
    "status": "scheduled",
    "home": {
     "name": "Calgary Flames",
-    "id": "CGY"
+    "id": "CGY",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
    },
    "away": {
     "name": "San Jose Sharks",
-    "id": "SJS"
+    "id": "SJS",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
    },
+   "teams": [
+    {
+     "name": "Calgary Flames",
+     "id": "CGY",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
+    },
+    {
+     "name": "San Jose Sharks",
+     "id": "SJS",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET WEST"
@@ -803,12 +1379,30 @@
    "status": "scheduled",
    "home": {
     "name": "Colorado Avalanche",
-    "id": "COL"
+    "id": "COL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
    },
    "away": {
     "name": "St. Louis Blues",
-    "id": "STL"
+    "id": "STL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
    },
+   "teams": [
+    {
+     "name": "Colorado Avalanche",
+     "id": "COL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
+    },
+    {
+     "name": "St. Louis Blues",
+     "id": "STL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -818,12 +1412,30 @@
    "status": "scheduled",
    "home": {
     "name": "Utah Mammoth",
-    "id": "UTA"
+    "id": "UTA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
    },
    "away": {
     "name": "New Jersey Devils",
-    "id": "NJD"
+    "id": "NJD",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
    },
+   "teams": [
+    {
+     "name": "Utah Mammoth",
+     "id": "UTA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
+    },
+    {
+     "name": "New Jersey Devils",
+     "id": "NJD",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "MSGSN ᴴᴰ"
@@ -843,12 +1455,30 @@
    "status": "scheduled",
    "home": {
     "name": "Seattle Kraken",
-    "id": "SEA"
+    "id": "SEA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
    },
    "away": {
     "name": "Philadelphia Flyers",
-    "id": "PHI"
+    "id": "PHI",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
    },
+   "teams": [
+    {
+     "name": "Seattle Kraken",
+     "id": "SEA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
+    },
+    {
+     "name": "Philadelphia Flyers",
+     "id": "PHI",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -858,12 +1488,30 @@
    "status": "scheduled",
    "home": {
     "name": "Anaheim Ducks",
-    "id": "ANA"
+    "id": "ANA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
    },
    "away": {
     "name": "Toronto Maple Leafs",
-    "id": "TOR"
+    "id": "TOR",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
    },
+   "teams": [
+    {
+     "name": "Anaheim Ducks",
+     "id": "ANA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
+    },
+    {
+     "name": "Toronto Maple Leafs",
+     "id": "TOR",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -895,12 +1543,30 @@
    "status": "scheduled",
    "home": {
     "name": "New York Islanders",
-    "id": "NYI"
+    "id": "NYI",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
    },
    "away": {
     "name": "Washington Capitals",
-    "id": "WSH"
+    "id": "WSH",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
    },
+   "teams": [
+    {
+     "name": "New York Islanders",
+     "id": "NYI",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
+    },
+    {
+     "name": "Washington Capitals",
+     "id": "WSH",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "MSGSN ᴴᴰ"
@@ -920,12 +1586,30 @@
    "status": "scheduled",
    "home": {
     "name": "Florida Panthers",
-    "id": "FLA"
+    "id": "FLA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
    },
    "away": {
     "name": "Buffalo Sabres",
-    "id": "BUF"
+    "id": "BUF",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
    },
+   "teams": [
+    {
+     "name": "Florida Panthers",
+     "id": "FLA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
+    },
+    {
+     "name": "Buffalo Sabres",
+     "id": "BUF",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US MSG"
@@ -942,12 +1626,30 @@
    "status": "scheduled",
    "home": {
     "name": "Boston Bruins",
-    "id": "BOS"
+    "id": "BOS",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
    },
    "away": {
     "name": "Edmonton Oilers",
-    "id": "EDM"
+    "id": "EDM",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
    },
+   "teams": [
+    {
+     "name": "Boston Bruins",
+     "id": "BOS",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
+    },
+    {
+     "name": "Edmonton Oilers",
+     "id": "EDM",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US NESN"
@@ -967,12 +1669,30 @@
    "status": "scheduled",
    "home": {
     "name": "Vancouver Canucks",
-    "id": "VAN"
+    "id": "VAN",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
    },
    "away": {
     "name": "Seattle Kraken",
-    "id": "SEA"
+    "id": "SEA",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
    },
+   "teams": [
+    {
+     "name": "Vancouver Canucks",
+     "id": "VAN",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
+    },
+    {
+     "name": "Seattle Kraken",
+     "id": "SEA",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET PACIFIC"
@@ -992,12 +1712,30 @@
    "status": "scheduled",
    "home": {
     "name": "Los Angeles Kings",
-    "id": "LAK"
+    "id": "LAK",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
    },
    "away": {
     "name": "Toronto Maple Leafs",
-    "id": "TOR"
+    "id": "TOR",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
    },
+   "teams": [
+    {
+     "name": "Los Angeles Kings",
+     "id": "LAK",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
+    },
+    {
+     "name": "Toronto Maple Leafs",
+     "id": "TOR",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET ONTARIO"
@@ -1017,12 +1755,30 @@
    "status": "scheduled",
    "home": {
     "name": "Ottawa Senators",
-    "id": "OTT"
+    "id": "OTT",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
    },
    "away": {
     "name": "Pittsburgh Penguins",
-    "id": "PIT"
+    "id": "PIT",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
    },
+   "teams": [
+    {
+     "name": "Ottawa Senators",
+     "id": "OTT",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
+    },
+    {
+     "name": "Pittsburgh Penguins",
+     "id": "PIT",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA RDS 2"
@@ -1057,12 +1813,30 @@
    "status": "scheduled",
    "home": {
     "name": "Detroit Red Wings",
-    "id": "DET"
+    "id": "DET",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
    },
    "away": {
     "name": "Carolina Hurricanes",
-    "id": "CAR"
+    "id": "CAR",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
    },
+   "teams": [
+    {
+     "name": "Detroit Red Wings",
+     "id": "DET",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
+    },
+    {
+     "name": "Carolina Hurricanes",
+     "id": "CAR",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -1072,12 +1846,30 @@
    "status": "scheduled",
    "home": {
     "name": "Tampa Bay Lightning",
-    "id": "TBL"
+    "id": "TBL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
    },
    "away": {
     "name": "Montreal Canadiens",
-    "id": "MTL"
+    "id": "MTL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
    },
+   "teams": [
+    {
+     "name": "Tampa Bay Lightning",
+     "id": "TBL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
+    },
+    {
+     "name": "Montreal Canadiens",
+     "id": "MTL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA RDS"
@@ -1112,12 +1904,30 @@
    "status": "scheduled",
    "home": {
     "name": "Columbus Blue Jackets",
-    "id": "CBJ"
+    "id": "CBJ",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
    },
    "away": {
     "name": "Washington Capitals",
-    "id": "WSH"
+    "id": "WSH",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
    },
+   "teams": [
+    {
+     "name": "Columbus Blue Jackets",
+     "id": "CBJ",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
+    },
+    {
+     "name": "Washington Capitals",
+     "id": "WSH",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -1127,12 +1937,30 @@
    "status": "scheduled",
    "home": {
     "name": "Vegas Golden Knights",
-    "id": "VGK"
+    "id": "VGK",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
    },
    "away": {
     "name": "St. Louis Blues",
-    "id": "STL"
+    "id": "STL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
    },
+   "teams": [
+    {
+     "name": "Vegas Golden Knights",
+     "id": "VGK",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
+    },
+    {
+     "name": "St. Louis Blues",
+     "id": "STL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET EAST"
@@ -1155,12 +1983,30 @@
    "status": "scheduled",
    "home": {
     "name": "Utah Mammoth",
-    "id": "UTA"
+    "id": "UTA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
    },
    "away": {
     "name": "Colorado Avalanche",
-    "id": "COL"
+    "id": "COL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
    },
+   "teams": [
+    {
+     "name": "Utah Mammoth",
+     "id": "UTA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
+    },
+    {
+     "name": "Colorado Avalanche",
+     "id": "COL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -1192,12 +2038,30 @@
    "status": "scheduled",
    "home": {
     "name": "Calgary Flames",
-    "id": "CGY"
+    "id": "CGY",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
    },
    "away": {
     "name": "Winnipeg Jets",
-    "id": "WPG"
+    "id": "WPG",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
    },
+   "teams": [
+    {
+     "name": "Calgary Flames",
+     "id": "CGY",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
+    },
+    {
+     "name": "Winnipeg Jets",
+     "id": "WPG",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET WEST"
@@ -1229,12 +2093,30 @@
    "status": "scheduled",
    "home": {
     "name": "Dallas Stars",
-    "id": "DAL"
+    "id": "DAL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
    },
    "away": {
     "name": "New York Rangers",
-    "id": "NYR"
+    "id": "NYR",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
    },
+   "teams": [
+    {
+     "name": "Dallas Stars",
+     "id": "DAL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
+    },
+    {
+     "name": "New York Rangers",
+     "id": "NYR",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET EAST"
@@ -1266,12 +2148,30 @@
    "status": "scheduled",
    "home": {
     "name": "Nashville Predators",
-    "id": "NSH"
+    "id": "NSH",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
    },
    "away": {
     "name": "Florida Panthers",
-    "id": "FLA"
+    "id": "FLA",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
    },
+   "teams": [
+    {
+     "name": "Nashville Predators",
+     "id": "NSH",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
+    },
+    {
+     "name": "Florida Panthers",
+     "id": "FLA",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -1281,12 +2181,30 @@
    "status": "scheduled",
    "home": {
     "name": "Chicago Blackhawks",
-    "id": "CHI"
+    "id": "CHI",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
    },
    "away": {
     "name": "Boston Bruins",
-    "id": "BOS"
+    "id": "BOS",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
    },
+   "teams": [
+    {
+     "name": "Chicago Blackhawks",
+     "id": "CHI",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
+    },
+    {
+     "name": "Boston Bruins",
+     "id": "BOS",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -1327,12 +2245,30 @@
    "status": "scheduled",
    "home": {
     "name": "Anaheim Ducks",
-    "id": "ANA"
+    "id": "ANA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
    },
    "away": {
     "name": "New Jersey Devils",
-    "id": "NJD"
+    "id": "NJD",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
    },
+   "teams": [
+    {
+     "name": "Anaheim Ducks",
+     "id": "ANA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
+    },
+    {
+     "name": "New Jersey Devils",
+     "id": "NJD",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "MSGSN ᴴᴰ"
@@ -1352,12 +2288,30 @@
    "status": "scheduled",
    "home": {
     "name": "San Jose Sharks",
-    "id": "SJS"
+    "id": "SJS",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
    },
    "away": {
     "name": "Philadelphia Flyers",
-    "id": "PHI"
+    "id": "PHI",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
    },
+   "teams": [
+    {
+     "name": "San Jose Sharks",
+     "id": "SJS",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
+    },
+    {
+     "name": "Philadelphia Flyers",
+     "id": "PHI",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -1367,12 +2321,30 @@
    "status": "scheduled",
    "home": {
     "name": "Pittsburgh Penguins",
-    "id": "PIT"
+    "id": "PIT",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
    },
    "away": {
     "name": "Minnesota Wild",
-    "id": "MIN"
+    "id": "MIN",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
    },
+   "teams": [
+    {
+     "name": "Pittsburgh Penguins",
+     "id": "PIT",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
+    },
+    {
+     "name": "Minnesota Wild",
+     "id": "MIN",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -1413,12 +2385,30 @@
    "status": "scheduled",
    "home": {
     "name": "Florida Panthers",
-    "id": "FLA"
+    "id": "FLA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
    },
    "away": {
     "name": "Montreal Canadiens",
-    "id": "MTL"
+    "id": "MTL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
    },
+   "teams": [
+    {
+     "name": "Florida Panthers",
+     "id": "FLA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
+    },
+    {
+     "name": "Montreal Canadiens",
+     "id": "MTL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -1450,12 +2440,30 @@
    "status": "scheduled",
    "home": {
     "name": "Detroit Red Wings",
-    "id": "DET"
+    "id": "DET",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
    },
    "away": {
     "name": "Edmonton Oilers",
-    "id": "EDM"
+    "id": "EDM",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
    },
+   "teams": [
+    {
+     "name": "Detroit Red Wings",
+     "id": "DET",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
+    },
+    {
+     "name": "Edmonton Oilers",
+     "id": "EDM",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET EAST"
@@ -1478,12 +2486,30 @@
    "status": "scheduled",
    "home": {
     "name": "Tampa Bay Lightning",
-    "id": "TBL"
+    "id": "TBL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
    },
    "away": {
     "name": "Buffalo Sabres",
-    "id": "BUF"
+    "id": "BUF",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
    },
+   "teams": [
+    {
+     "name": "Tampa Bay Lightning",
+     "id": "TBL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
+    },
+    {
+     "name": "Buffalo Sabres",
+     "id": "BUF",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US MSG"
@@ -1500,12 +2526,30 @@
    "status": "scheduled",
    "home": {
     "name": "Washington Capitals",
-    "id": "WSH"
+    "id": "WSH",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
    },
    "away": {
     "name": "Ottawa Senators",
-    "id": "OTT"
+    "id": "OTT",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
    },
+   "teams": [
+    {
+     "name": "Washington Capitals",
+     "id": "WSH",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
+    },
+    {
+     "name": "Ottawa Senators",
+     "id": "OTT",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -1534,12 +2578,30 @@
    "status": "scheduled",
    "home": {
     "name": "Carolina Hurricanes",
-    "id": "CAR"
+    "id": "CAR",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
    },
    "away": {
     "name": "Nashville Predators",
-    "id": "NSH"
+    "id": "NSH",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
    },
+   "teams": [
+    {
+     "name": "Carolina Hurricanes",
+     "id": "CAR",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
+    },
+    {
+     "name": "Nashville Predators",
+     "id": "NSH",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -1549,12 +2611,30 @@
    "status": "scheduled",
    "home": {
     "name": "Columbus Blue Jackets",
-    "id": "CBJ"
+    "id": "CBJ",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
    },
    "away": {
     "name": "Boston Bruins",
-    "id": "BOS"
+    "id": "BOS",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
    },
+   "teams": [
+    {
+     "name": "Columbus Blue Jackets",
+     "id": "CBJ",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
+    },
+    {
+     "name": "Boston Bruins",
+     "id": "BOS",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US NESN"
@@ -1574,12 +2654,30 @@
    "status": "scheduled",
    "home": {
     "name": "Minnesota Wild",
-    "id": "MIN"
+    "id": "MIN",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
    },
    "away": {
     "name": "St. Louis Blues",
-    "id": "STL"
+    "id": "STL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
    },
+   "teams": [
+    {
+     "name": "Minnesota Wild",
+     "id": "MIN",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
+    },
+    {
+     "name": "St. Louis Blues",
+     "id": "STL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -1589,12 +2687,30 @@
    "status": "scheduled",
    "home": {
     "name": "Winnipeg Jets",
-    "id": "WPG"
+    "id": "WPG",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
    },
    "away": {
     "name": "Calgary Flames",
-    "id": "CGY"
+    "id": "CGY",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
    },
+   "teams": [
+    {
+     "name": "Winnipeg Jets",
+     "id": "WPG",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
+    },
+    {
+     "name": "Calgary Flames",
+     "id": "CGY",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET WEST"
@@ -1614,12 +2730,30 @@
    "status": "scheduled",
    "home": {
     "name": "San Jose Sharks",
-    "id": "SJS"
+    "id": "SJS",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
    },
    "away": {
     "name": "Toronto Maple Leafs",
-    "id": "TOR"
+    "id": "TOR",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
    },
+   "teams": [
+    {
+     "name": "San Jose Sharks",
+     "id": "SJS",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
+    },
+    {
+     "name": "Toronto Maple Leafs",
+     "id": "TOR",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET EAST"
@@ -1642,12 +2776,30 @@
    "status": "scheduled",
    "home": {
     "name": "Dallas Stars",
-    "id": "DAL"
+    "id": "DAL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
    },
    "away": {
     "name": "Chicago Blackhawks",
-    "id": "CHI"
+    "id": "CHI",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
    },
+   "teams": [
+    {
+     "name": "Dallas Stars",
+     "id": "DAL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
+    },
+    {
+     "name": "Chicago Blackhawks",
+     "id": "CHI",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -1657,12 +2809,30 @@
    "status": "scheduled",
    "home": {
     "name": "Los Angeles Kings",
-    "id": "LAK"
+    "id": "LAK",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
    },
    "away": {
     "name": "New Jersey Devils",
-    "id": "NJD"
+    "id": "NJD",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
    },
+   "teams": [
+    {
+     "name": "Los Angeles Kings",
+     "id": "LAK",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
+    },
+    {
+     "name": "New Jersey Devils",
+     "id": "NJD",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US MSG"
@@ -1682,12 +2852,30 @@
    "status": "scheduled",
    "home": {
     "name": "Utah Mammoth",
-    "id": "UTA"
+    "id": "UTA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
    },
    "away": {
     "name": "Vancouver Canucks",
-    "id": "VAN"
+    "id": "VAN",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
    },
+   "teams": [
+    {
+     "name": "Utah Mammoth",
+     "id": "UTA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
+    },
+    {
+     "name": "Vancouver Canucks",
+     "id": "VAN",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET EAST"
@@ -1710,12 +2898,30 @@
    "status": "scheduled",
    "home": {
     "name": "Vegas Golden Knights",
-    "id": "VGK"
+    "id": "VGK",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
    },
    "away": {
     "name": "Colorado Avalanche",
-    "id": "COL"
+    "id": "COL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
    },
+   "teams": [
+    {
+     "name": "Vegas Golden Knights",
+     "id": "VGK",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
+    },
+    {
+     "name": "Colorado Avalanche",
+     "id": "COL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -1735,12 +2941,30 @@
    "status": "scheduled",
    "home": {
     "name": "Seattle Kraken",
-    "id": "SEA"
+    "id": "SEA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
    },
    "away": {
     "name": "New York Islanders",
-    "id": "NYI"
+    "id": "NYI",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
    },
+   "teams": [
+    {
+     "name": "Seattle Kraken",
+     "id": "SEA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
+    },
+    {
+     "name": "New York Islanders",
+     "id": "NYI",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "MSGSN ᴴᴰ"
@@ -1760,12 +2984,30 @@
    "status": "scheduled",
    "home": {
     "name": "Pittsburgh Penguins",
-    "id": "PIT"
+    "id": "PIT",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
    },
    "away": {
     "name": "Edmonton Oilers",
-    "id": "EDM"
+    "id": "EDM",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
    },
+   "teams": [
+    {
+     "name": "Pittsburgh Penguins",
+     "id": "PIT",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
+    },
+    {
+     "name": "Edmonton Oilers",
+     "id": "EDM",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -1797,12 +3039,30 @@
    "status": "scheduled",
    "home": {
     "name": "New York Rangers",
-    "id": "NYR"
+    "id": "NYR",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
    },
    "away": {
     "name": "Columbus Blue Jackets",
-    "id": "CBJ"
+    "id": "CBJ",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
    },
+   "teams": [
+    {
+     "name": "New York Rangers",
+     "id": "NYR",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
+    },
+    {
+     "name": "Columbus Blue Jackets",
+     "id": "CBJ",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -1831,12 +3091,30 @@
    "status": "scheduled",
    "home": {
     "name": "St. Louis Blues",
-    "id": "STL"
+    "id": "STL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
    },
    "away": {
     "name": "Calgary Flames",
-    "id": "CGY"
+    "id": "CGY",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
    },
+   "teams": [
+    {
+     "name": "St. Louis Blues",
+     "id": "STL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
+    },
+    {
+     "name": "Calgary Flames",
+     "id": "CGY",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET WEST"
@@ -1856,12 +3134,30 @@
    "status": "scheduled",
    "home": {
     "name": "Anaheim Ducks",
-    "id": "ANA"
+    "id": "ANA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
    },
    "away": {
     "name": "Philadelphia Flyers",
-    "id": "PHI"
+    "id": "PHI",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
    },
+   "teams": [
+    {
+     "name": "Anaheim Ducks",
+     "id": "ANA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
+    },
+    {
+     "name": "Philadelphia Flyers",
+     "id": "PHI",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -1871,12 +3167,30 @@
    "status": "scheduled",
    "home": {
     "name": "Seattle Kraken",
-    "id": "SEA"
+    "id": "SEA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
    },
    "away": {
     "name": "Vancouver Canucks",
-    "id": "VAN"
+    "id": "VAN",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
    },
+   "teams": [
+    {
+     "name": "Seattle Kraken",
+     "id": "SEA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
+    },
+    {
+     "name": "Vancouver Canucks",
+     "id": "VAN",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET EAST"
@@ -1899,12 +3213,30 @@
    "status": "scheduled",
    "home": {
     "name": "Buffalo Sabres",
-    "id": "BUF"
+    "id": "BUF",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
    },
    "away": {
     "name": "Winnipeg Jets",
-    "id": "WPG"
+    "id": "WPG",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
    },
+   "teams": [
+    {
+     "name": "Buffalo Sabres",
+     "id": "BUF",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
+    },
+    {
+     "name": "Winnipeg Jets",
+     "id": "WPG",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US MSG"
@@ -1921,12 +3253,30 @@
    "status": "scheduled",
    "home": {
     "name": "Montreal Canadiens",
-    "id": "MTL"
+    "id": "MTL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
    },
    "away": {
     "name": "Chicago Blackhawks",
-    "id": "CHI"
+    "id": "CHI",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
    },
+   "teams": [
+    {
+     "name": "Montreal Canadiens",
+     "id": "MTL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
+    },
+    {
+     "name": "Chicago Blackhawks",
+     "id": "CHI",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -1946,12 +3296,30 @@
    "status": "scheduled",
    "home": {
     "name": "Washington Capitals",
-    "id": "WSH"
+    "id": "WSH",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
    },
    "away": {
     "name": "Toronto Maple Leafs",
-    "id": "TOR"
+    "id": "TOR",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
    },
+   "teams": [
+    {
+     "name": "Washington Capitals",
+     "id": "WSH",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
+    },
+    {
+     "name": "Toronto Maple Leafs",
+     "id": "TOR",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -1961,12 +3329,30 @@
    "status": "scheduled",
    "home": {
     "name": "Dallas Stars",
-    "id": "DAL"
+    "id": "DAL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
    },
    "away": {
     "name": "Detroit Red Wings",
-    "id": "DET"
+    "id": "DET",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
    },
+   "teams": [
+    {
+     "name": "Dallas Stars",
+     "id": "DAL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
+    },
+    {
+     "name": "Detroit Red Wings",
+     "id": "DET",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -1976,12 +3362,30 @@
    "status": "scheduled",
    "home": {
     "name": "Colorado Avalanche",
-    "id": "COL"
+    "id": "COL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
    },
    "away": {
     "name": "Vegas Golden Knights",
-    "id": "VGK"
+    "id": "VGK",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
    },
+   "teams": [
+    {
+     "name": "Colorado Avalanche",
+     "id": "COL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
+    },
+    {
+     "name": "Vegas Golden Knights",
+     "id": "VGK",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -1991,12 +3395,30 @@
    "status": "scheduled",
    "home": {
     "name": "Los Angeles Kings",
-    "id": "LAK"
+    "id": "LAK",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
    },
    "away": {
     "name": "Philadelphia Flyers",
-    "id": "PHI"
+    "id": "PHI",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
    },
+   "teams": [
+    {
+     "name": "Los Angeles Kings",
+     "id": "LAK",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
+    },
+    {
+     "name": "Philadelphia Flyers",
+     "id": "PHI",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -2006,12 +3428,30 @@
    "status": "scheduled",
    "home": {
     "name": "San Jose Sharks",
-    "id": "SJS"
+    "id": "SJS",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
    },
    "away": {
     "name": "New Jersey Devils",
-    "id": "NJD"
+    "id": "NJD",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
    },
+   "teams": [
+    {
+     "name": "San Jose Sharks",
+     "id": "SJS",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
+    },
+    {
+     "name": "New Jersey Devils",
+     "id": "NJD",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "MSGSN ᴴᴰ"
@@ -2031,12 +3471,30 @@
    "status": "scheduled",
    "home": {
     "name": "Carolina Hurricanes",
-    "id": "CAR"
+    "id": "CAR",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
    },
    "away": {
     "name": "St. Louis Blues",
-    "id": "STL"
+    "id": "STL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
    },
+   "teams": [
+    {
+     "name": "Carolina Hurricanes",
+     "id": "CAR",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
+    },
+    {
+     "name": "St. Louis Blues",
+     "id": "STL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -2046,12 +3504,30 @@
    "status": "scheduled",
    "home": {
     "name": "Columbus Blue Jackets",
-    "id": "CBJ"
+    "id": "CBJ",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
    },
    "away": {
     "name": "New York Rangers",
-    "id": "NYR"
+    "id": "NYR",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
    },
+   "teams": [
+    {
+     "name": "Columbus Blue Jackets",
+     "id": "CBJ",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
+    },
+    {
+     "name": "New York Rangers",
+     "id": "NYR",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US MSG"
@@ -2071,12 +3547,30 @@
    "status": "scheduled",
    "home": {
     "name": "Boston Bruins",
-    "id": "BOS"
+    "id": "BOS",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
    },
    "away": {
     "name": "Buffalo Sabres",
-    "id": "BUF"
+    "id": "BUF",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
    },
+   "teams": [
+    {
+     "name": "Boston Bruins",
+     "id": "BOS",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
+    },
+    {
+     "name": "Buffalo Sabres",
+     "id": "BUF",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -2108,12 +3602,30 @@
    "status": "scheduled",
    "home": {
     "name": "Nashville Predators",
-    "id": "NSH"
+    "id": "NSH",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
    },
    "away": {
     "name": "Edmonton Oilers",
-    "id": "EDM"
+    "id": "EDM",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
    },
+   "teams": [
+    {
+     "name": "Nashville Predators",
+     "id": "NSH",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
+    },
+    {
+     "name": "Edmonton Oilers",
+     "id": "EDM",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET WEST"
@@ -2133,12 +3645,30 @@
    "status": "scheduled",
    "home": {
     "name": "Calgary Flames",
-    "id": "CGY"
+    "id": "CGY",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
    },
    "away": {
     "name": "Florida Panthers",
-    "id": "FLA"
+    "id": "FLA",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
    },
+   "teams": [
+    {
+     "name": "Calgary Flames",
+     "id": "CGY",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
+    },
+    {
+     "name": "Florida Panthers",
+     "id": "FLA",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET ONE"
@@ -2158,12 +3688,30 @@
    "status": "scheduled",
    "home": {
     "name": "Utah Mammoth",
-    "id": "UTA"
+    "id": "UTA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
    },
    "away": {
     "name": "Ottawa Senators",
-    "id": "OTT"
+    "id": "OTT",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
    },
+   "teams": [
+    {
+     "name": "Utah Mammoth",
+     "id": "UTA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
+    },
+    {
+     "name": "Ottawa Senators",
+     "id": "OTT",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA RDS 2"
@@ -2198,12 +3746,30 @@
    "status": "scheduled",
    "home": {
     "name": "Vancouver Canucks",
-    "id": "VAN"
+    "id": "VAN",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
    },
    "away": {
     "name": "New York Islanders",
-    "id": "NYI"
+    "id": "NYI",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
    },
+   "teams": [
+    {
+     "name": "Vancouver Canucks",
+     "id": "VAN",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
+    },
+    {
+     "name": "New York Islanders",
+     "id": "NYI",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET PACIFIC"
@@ -2232,12 +3798,30 @@
    "status": "scheduled",
    "home": {
     "name": "Seattle Kraken",
-    "id": "SEA"
+    "id": "SEA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
    },
    "away": {
     "name": "Tampa Bay Lightning",
-    "id": "TBL"
+    "id": "TBL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
    },
+   "teams": [
+    {
+     "name": "Seattle Kraken",
+     "id": "SEA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
+    },
+    {
+     "name": "Tampa Bay Lightning",
+     "id": "TBL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -2257,12 +3841,30 @@
    "status": "scheduled",
    "home": {
     "name": "Anaheim Ducks",
-    "id": "ANA"
+    "id": "ANA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
    },
    "away": {
     "name": "Minnesota Wild",
-    "id": "MIN"
+    "id": "MIN",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
    },
+   "teams": [
+    {
+     "name": "Anaheim Ducks",
+     "id": "ANA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
+    },
+    {
+     "name": "Minnesota Wild",
+     "id": "MIN",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET 360"
@@ -2282,12 +3884,30 @@
    "status": "scheduled",
    "home": {
     "name": "Montreal Canadiens",
-    "id": "MTL"
+    "id": "MTL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
    },
    "away": {
     "name": "Boston Bruins",
-    "id": "BOS"
+    "id": "BOS",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
    },
+   "teams": [
+    {
+     "name": "Montreal Canadiens",
+     "id": "MTL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
+    },
+    {
+     "name": "Boston Bruins",
+     "id": "BOS",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -2297,12 +3917,30 @@
    "status": "scheduled",
    "home": {
     "name": "Colorado Avalanche",
-    "id": "COL"
+    "id": "COL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
    },
    "away": {
     "name": "Ottawa Senators",
-    "id": "OTT"
+    "id": "OTT",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
    },
+   "teams": [
+    {
+     "name": "Colorado Avalanche",
+     "id": "COL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
+    },
+    {
+     "name": "Ottawa Senators",
+     "id": "OTT",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA RDS 2"
@@ -2337,12 +3975,30 @@
    "status": "scheduled",
    "home": {
     "name": "Los Angeles Kings",
-    "id": "LAK"
+    "id": "LAK",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
    },
    "away": {
     "name": "Washington Capitals",
-    "id": "WSH"
+    "id": "WSH",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
    },
+   "teams": [
+    {
+     "name": "Los Angeles Kings",
+     "id": "LAK",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
+    },
+    {
+     "name": "Washington Capitals",
+     "id": "WSH",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -2352,12 +4008,30 @@
    "status": "scheduled",
    "home": {
     "name": "San Jose Sharks",
-    "id": "SJS"
+    "id": "SJS",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
    },
    "away": {
     "name": "Dallas Stars",
-    "id": "DAL"
+    "id": "DAL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
    },
+   "teams": [
+    {
+     "name": "San Jose Sharks",
+     "id": "SJS",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
+    },
+    {
+     "name": "Dallas Stars",
+     "id": "DAL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -2367,12 +4041,30 @@
    "status": "scheduled",
    "home": {
     "name": "Detroit Red Wings",
-    "id": "DET"
+    "id": "DET",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
    },
    "away": {
     "name": "Utah Mammoth",
-    "id": "UTA"
+    "id": "UTA",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
    },
+   "teams": [
+    {
+     "name": "Detroit Red Wings",
+     "id": "DET",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
+    },
+    {
+     "name": "Utah Mammoth",
+     "id": "UTA",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -2382,12 +4074,30 @@
    "status": "scheduled",
    "home": {
     "name": "New Jersey Devils",
-    "id": "NJD"
+    "id": "NJD",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
    },
    "away": {
     "name": "Columbus Blue Jackets",
-    "id": "CBJ"
+    "id": "CBJ",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
    },
+   "teams": [
+    {
+     "name": "New Jersey Devils",
+     "id": "NJD",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
+    },
+    {
+     "name": "Columbus Blue Jackets",
+     "id": "CBJ",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US MSG"
@@ -2407,12 +4117,30 @@
    "status": "scheduled",
    "home": {
     "name": "New York Rangers",
-    "id": "NYR"
+    "id": "NYR",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
    },
    "away": {
     "name": "Chicago Blackhawks",
-    "id": "CHI"
+    "id": "CHI",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
    },
+   "teams": [
+    {
+     "name": "New York Rangers",
+     "id": "NYR",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
+    },
+    {
+     "name": "Chicago Blackhawks",
+     "id": "CHI",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -2422,12 +4150,30 @@
    "status": "scheduled",
    "home": {
     "name": "Philadelphia Flyers",
-    "id": "PHI"
+    "id": "PHI",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
    },
    "away": {
     "name": "Toronto Maple Leafs",
-    "id": "TOR"
+    "id": "TOR",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
    },
+   "teams": [
+    {
+     "name": "Philadelphia Flyers",
+     "id": "PHI",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
+    },
+    {
+     "name": "Toronto Maple Leafs",
+     "id": "TOR",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA EN TSN 4"
@@ -2450,12 +4196,30 @@
    "status": "scheduled",
    "home": {
     "name": "Carolina Hurricanes",
-    "id": "CAR"
+    "id": "CAR",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
    },
    "away": {
     "name": "Pittsburgh Penguins",
-    "id": "PIT"
+    "id": "PIT",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
    },
+   "teams": [
+    {
+     "name": "Carolina Hurricanes",
+     "id": "CAR",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
+    },
+    {
+     "name": "Pittsburgh Penguins",
+     "id": "PIT",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -2475,12 +4239,30 @@
    "status": "scheduled",
    "home": {
     "name": "Winnipeg Jets",
-    "id": "WPG"
+    "id": "WPG",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
    },
    "away": {
     "name": "Nashville Predators",
-    "id": "NSH"
+    "id": "NSH",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
    },
+   "teams": [
+    {
+     "name": "Winnipeg Jets",
+     "id": "WPG",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
+    },
+    {
+     "name": "Nashville Predators",
+     "id": "NSH",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA EN TSN 3"
@@ -2503,12 +4285,30 @@
    "status": "scheduled",
    "home": {
     "name": "Calgary Flames",
-    "id": "CGY"
+    "id": "CGY",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
    },
    "away": {
     "name": "New York Islanders",
-    "id": "NYI"
+    "id": "NYI",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
    },
+   "teams": [
+    {
+     "name": "Calgary Flames",
+     "id": "CGY",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
+    },
+    {
+     "name": "New York Islanders",
+     "id": "NYI",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET ONE"
@@ -2537,12 +4337,30 @@
    "status": "scheduled",
    "home": {
     "name": "Edmonton Oilers",
-    "id": "EDM"
+    "id": "EDM",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
    },
    "away": {
     "name": "Florida Panthers",
-    "id": "FLA"
+    "id": "FLA",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
    },
+   "teams": [
+    {
+     "name": "Edmonton Oilers",
+     "id": "EDM",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
+    },
+    {
+     "name": "Florida Panthers",
+     "id": "FLA",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS 2"
@@ -2571,12 +4389,30 @@
    "status": "scheduled",
    "home": {
     "name": "Vancouver Canucks",
-    "id": "VAN"
+    "id": "VAN",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
    },
    "away": {
     "name": "Tampa Bay Lightning",
-    "id": "TBL"
+    "id": "TBL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
    },
+   "teams": [
+    {
+     "name": "Vancouver Canucks",
+     "id": "VAN",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
+    },
+    {
+     "name": "Tampa Bay Lightning",
+     "id": "TBL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET PACIFIC"
@@ -2596,12 +4432,30 @@
    "status": "scheduled",
    "home": {
     "name": "Vegas Golden Knights",
-    "id": "VGK"
+    "id": "VGK",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
    },
    "away": {
     "name": "Minnesota Wild",
-    "id": "MIN"
+    "id": "MIN",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
    },
+   "teams": [
+    {
+     "name": "Vegas Golden Knights",
+     "id": "VGK",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
+    },
+    {
+     "name": "Minnesota Wild",
+     "id": "MIN",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -2621,12 +4475,30 @@
    "status": "scheduled",
    "home": {
     "name": "Columbus Blue Jackets",
-    "id": "CBJ"
+    "id": "CBJ",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
    },
    "away": {
     "name": "Buffalo Sabres",
-    "id": "BUF"
+    "id": "BUF",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
    },
+   "teams": [
+    {
+     "name": "Columbus Blue Jackets",
+     "id": "CBJ",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
+    },
+    {
+     "name": "Buffalo Sabres",
+     "id": "BUF",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -2661,12 +4533,30 @@
    "status": "scheduled",
    "home": {
     "name": "St. Louis Blues",
-    "id": "STL"
+    "id": "STL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
    },
    "away": {
     "name": "Ottawa Senators",
-    "id": "OTT"
+    "id": "OTT",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
    },
+   "teams": [
+    {
+     "name": "St. Louis Blues",
+     "id": "STL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
+    },
+    {
+     "name": "Ottawa Senators",
+     "id": "OTT",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA RDS"
@@ -2701,12 +4591,30 @@
    "status": "scheduled",
    "home": {
     "name": "Colorado Avalanche",
-    "id": "COL"
+    "id": "COL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
    },
    "away": {
     "name": "Seattle Kraken",
-    "id": "SEA"
+    "id": "SEA",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
    },
+   "teams": [
+    {
+     "name": "Colorado Avalanche",
+     "id": "COL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
+    },
+    {
+     "name": "Seattle Kraken",
+     "id": "SEA",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -2716,12 +4624,30 @@
    "status": "scheduled",
    "home": {
     "name": "Anaheim Ducks",
-    "id": "ANA"
+    "id": "ANA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
    },
    "away": {
     "name": "Dallas Stars",
-    "id": "DAL"
+    "id": "DAL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
    },
+   "teams": [
+    {
+     "name": "Anaheim Ducks",
+     "id": "ANA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
+    },
+    {
+     "name": "Dallas Stars",
+     "id": "DAL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -2731,12 +4657,30 @@
    "status": "scheduled",
    "home": {
     "name": "San Jose Sharks",
-    "id": "SJS"
+    "id": "SJS",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
    },
    "away": {
     "name": "Washington Capitals",
-    "id": "WSH"
+    "id": "WSH",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
    },
+   "teams": [
+    {
+     "name": "San Jose Sharks",
+     "id": "SJS",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
+    },
+    {
+     "name": "Washington Capitals",
+     "id": "WSH",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -2765,12 +4709,30 @@
    "status": "scheduled",
    "home": {
     "name": "New Jersey Devils",
-    "id": "NJD"
+    "id": "NJD",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
    },
    "away": {
     "name": "Chicago Blackhawks",
-    "id": "CHI"
+    "id": "CHI",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
    },
+   "teams": [
+    {
+     "name": "New Jersey Devils",
+     "id": "NJD",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
+    },
+    {
+     "name": "Chicago Blackhawks",
+     "id": "CHI",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -2820,12 +4782,30 @@
    "status": "scheduled",
    "home": {
     "name": "Calgary Flames",
-    "id": "CGY"
+    "id": "CGY",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
    },
    "away": {
     "name": "Tampa Bay Lightning",
-    "id": "TBL"
+    "id": "TBL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
    },
+   "teams": [
+    {
+     "name": "Calgary Flames",
+     "id": "CGY",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
+    },
+    {
+     "name": "Tampa Bay Lightning",
+     "id": "TBL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET ONE"
@@ -2845,12 +4825,30 @@
    "status": "scheduled",
    "home": {
     "name": "Edmonton Oilers",
-    "id": "EDM"
+    "id": "EDM",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
    },
    "away": {
     "name": "New York Islanders",
-    "id": "NYI"
+    "id": "NYI",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
    },
+   "teams": [
+    {
+     "name": "Edmonton Oilers",
+     "id": "EDM",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
+    },
+    {
+     "name": "New York Islanders",
+     "id": "NYI",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -2891,12 +4889,30 @@
    "status": "scheduled",
    "home": {
     "name": "Buffalo Sabres",
-    "id": "BUF"
+    "id": "BUF",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
    },
    "away": {
     "name": "Carolina Hurricanes",
-    "id": "CAR"
+    "id": "CAR",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
    },
+   "teams": [
+    {
+     "name": "Buffalo Sabres",
+     "id": "BUF",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
+    },
+    {
+     "name": "Carolina Hurricanes",
+     "id": "CAR",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US MSG"
@@ -2913,12 +4929,30 @@
    "status": "scheduled",
    "home": {
     "name": "Toronto Maple Leafs",
-    "id": "TOR"
+    "id": "TOR",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
    },
    "away": {
     "name": "Philadelphia Flyers",
-    "id": "PHI"
+    "id": "PHI",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
    },
+   "teams": [
+    {
+     "name": "Toronto Maple Leafs",
+     "id": "TOR",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
+    },
+    {
+     "name": "Philadelphia Flyers",
+     "id": "PHI",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET EAST"
@@ -2941,12 +4975,30 @@
    "status": "scheduled",
    "home": {
     "name": "Montreal Canadiens",
-    "id": "MTL"
+    "id": "MTL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
    },
    "away": {
     "name": "Pittsburgh Penguins",
-    "id": "PIT"
+    "id": "PIT",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
    },
+   "teams": [
+    {
+     "name": "Montreal Canadiens",
+     "id": "MTL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
+    },
+    {
+     "name": "Pittsburgh Penguins",
+     "id": "PIT",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -2984,12 +5036,30 @@
    "status": "scheduled",
    "home": {
     "name": "Detroit Red Wings",
-    "id": "DET"
+    "id": "DET",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
    },
    "away": {
     "name": "Boston Bruins",
-    "id": "BOS"
+    "id": "BOS",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
    },
+   "teams": [
+    {
+     "name": "Detroit Red Wings",
+     "id": "DET",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
+    },
+    {
+     "name": "Boston Bruins",
+     "id": "BOS",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US NESN"
@@ -3009,12 +5079,30 @@
    "status": "scheduled",
    "home": {
     "name": "Winnipeg Jets",
-    "id": "WPG"
+    "id": "WPG",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
    },
    "away": {
     "name": "Utah Mammoth",
-    "id": "UTA"
+    "id": "UTA",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
    },
+   "teams": [
+    {
+     "name": "Winnipeg Jets",
+     "id": "WPG",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
+    },
+    {
+     "name": "Utah Mammoth",
+     "id": "UTA",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET WEST"
@@ -3034,12 +5122,30 @@
    "status": "scheduled",
    "home": {
     "name": "Minnesota Wild",
-    "id": "MIN"
+    "id": "MIN",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
    },
    "away": {
     "name": "Nashville Predators",
-    "id": "NSH"
+    "id": "NSH",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
    },
+   "teams": [
+    {
+     "name": "Minnesota Wild",
+     "id": "MIN",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
+    },
+    {
+     "name": "Nashville Predators",
+     "id": "NSH",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -3049,12 +5155,30 @@
    "status": "scheduled",
    "home": {
     "name": "Los Angeles Kings",
-    "id": "LAK"
+    "id": "LAK",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
    },
    "away": {
     "name": "Dallas Stars",
-    "id": "DAL"
+    "id": "DAL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
    },
+   "teams": [
+    {
+     "name": "Los Angeles Kings",
+     "id": "LAK",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
+    },
+    {
+     "name": "Dallas Stars",
+     "id": "DAL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -3064,12 +5188,30 @@
    "status": "scheduled",
    "home": {
     "name": "Vancouver Canucks",
-    "id": "VAN"
+    "id": "VAN",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
    },
    "away": {
     "name": "Florida Panthers",
-    "id": "FLA"
+    "id": "FLA",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
    },
+   "teams": [
+    {
+     "name": "Vancouver Canucks",
+     "id": "VAN",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
+    },
+    {
+     "name": "Florida Panthers",
+     "id": "FLA",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET EAST"
@@ -3092,12 +5234,30 @@
    "status": "scheduled",
    "home": {
     "name": "Vegas Golden Knights",
-    "id": "VGK"
+    "id": "VGK",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
    },
    "away": {
     "name": "Seattle Kraken",
-    "id": "SEA"
+    "id": "SEA",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
    },
+   "teams": [
+    {
+     "name": "Vegas Golden Knights",
+     "id": "VGK",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
+    },
+    {
+     "name": "Seattle Kraken",
+     "id": "SEA",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -3107,12 +5267,30 @@
    "status": "scheduled",
    "home": {
     "name": "San Jose Sharks",
-    "id": "SJS"
+    "id": "SJS",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
    },
    "away": {
     "name": "New York Rangers",
-    "id": "NYR"
+    "id": "NYR",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
    },
+   "teams": [
+    {
+     "name": "San Jose Sharks",
+     "id": "SJS",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
+    },
+    {
+     "name": "New York Rangers",
+     "id": "NYR",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US MSG"
@@ -3132,12 +5310,30 @@
    "status": "scheduled",
    "home": {
     "name": "Anaheim Ducks",
-    "id": "ANA"
+    "id": "ANA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
    },
    "away": {
     "name": "Washington Capitals",
-    "id": "WSH"
+    "id": "WSH",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
    },
+   "teams": [
+    {
+     "name": "Anaheim Ducks",
+     "id": "ANA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
+    },
+    {
+     "name": "Washington Capitals",
+     "id": "WSH",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -3157,12 +5353,30 @@
    "status": "scheduled",
    "home": {
     "name": "Philadelphia Flyers",
-    "id": "PHI"
+    "id": "PHI",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
    },
    "away": {
     "name": "Chicago Blackhawks",
-    "id": "CHI"
+    "id": "CHI",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
    },
+   "teams": [
+    {
+     "name": "Philadelphia Flyers",
+     "id": "PHI",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
+    },
+    {
+     "name": "Chicago Blackhawks",
+     "id": "CHI",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US NHL NETWORK"
@@ -3182,12 +5396,30 @@
    "status": "scheduled",
    "home": {
     "name": "Colorado Avalanche",
-    "id": "COL"
+    "id": "COL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
    },
    "away": {
     "name": "Nashville Predators",
-    "id": "NSH"
+    "id": "NSH",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
    },
+   "teams": [
+    {
+     "name": "Colorado Avalanche",
+     "id": "COL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
+    },
+    {
+     "name": "Nashville Predators",
+     "id": "NSH",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -3216,12 +5448,30 @@
    "status": "scheduled",
    "home": {
     "name": "Toronto Maple Leafs",
-    "id": "TOR"
+    "id": "TOR",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
    },
    "away": {
     "name": "Winnipeg Jets",
-    "id": "WPG"
+    "id": "WPG",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
    },
+   "teams": [
+    {
+     "name": "Toronto Maple Leafs",
+     "id": "TOR",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
+    },
+    {
+     "name": "Winnipeg Jets",
+     "id": "WPG",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -3250,12 +5500,30 @@
    "status": "scheduled",
    "home": {
     "name": "Edmonton Oilers",
-    "id": "EDM"
+    "id": "EDM",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
    },
    "away": {
     "name": "Tampa Bay Lightning",
-    "id": "TBL"
+    "id": "TBL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
    },
+   "teams": [
+    {
+     "name": "Edmonton Oilers",
+     "id": "EDM",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
+    },
+    {
+     "name": "Tampa Bay Lightning",
+     "id": "TBL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS 2"
@@ -3275,12 +5543,30 @@
    "status": "scheduled",
    "home": {
     "name": "Los Angeles Kings",
-    "id": "LAK"
+    "id": "LAK",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
    },
    "away": {
     "name": "New York Rangers",
-    "id": "NYR"
+    "id": "NYR",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
    },
+   "teams": [
+    {
+     "name": "Los Angeles Kings",
+     "id": "LAK",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
+    },
+    {
+     "name": "New York Rangers",
+     "id": "NYR",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -3309,12 +5595,30 @@
    "status": "scheduled",
    "home": {
     "name": "Boston Bruins",
-    "id": "BOS"
+    "id": "BOS",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
    },
    "away": {
     "name": "Carolina Hurricanes",
-    "id": "CAR"
+    "id": "CAR",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
    },
+   "teams": [
+    {
+     "name": "Boston Bruins",
+     "id": "BOS",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
+    },
+    {
+     "name": "Carolina Hurricanes",
+     "id": "CAR",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US NESN"
@@ -3334,12 +5638,30 @@
    "status": "scheduled",
    "home": {
     "name": "Buffalo Sabres",
-    "id": "BUF"
+    "id": "BUF",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
    },
    "away": {
     "name": "New Jersey Devils",
-    "id": "NJD"
+    "id": "NJD",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
    },
+   "teams": [
+    {
+     "name": "Buffalo Sabres",
+     "id": "BUF",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
+    },
+    {
+     "name": "New Jersey Devils",
+     "id": "NJD",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US MSG"
@@ -3365,12 +5687,30 @@
    "status": "scheduled",
    "home": {
     "name": "Pittsburgh Penguins",
-    "id": "PIT"
+    "id": "PIT",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
    },
    "away": {
     "name": "Colorado Avalanche",
-    "id": "COL"
+    "id": "COL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
    },
+   "teams": [
+    {
+     "name": "Pittsburgh Penguins",
+     "id": "PIT",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
+    },
+    {
+     "name": "Colorado Avalanche",
+     "id": "COL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -3402,12 +5742,30 @@
    "status": "scheduled",
    "home": {
     "name": "Washington Capitals",
-    "id": "WSH"
+    "id": "WSH",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
    },
    "away": {
     "name": "Vegas Golden Knights",
-    "id": "VGK"
+    "id": "VGK",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
    },
+   "teams": [
+    {
+     "name": "Washington Capitals",
+     "id": "WSH",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
+    },
+    {
+     "name": "Vegas Golden Knights",
+     "id": "VGK",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -3417,12 +5775,30 @@
    "status": "scheduled",
    "home": {
     "name": "Chicago Blackhawks",
-    "id": "CHI"
+    "id": "CHI",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
    },
    "away": {
     "name": "Utah Mammoth",
-    "id": "UTA"
+    "id": "UTA",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
    },
+   "teams": [
+    {
+     "name": "Chicago Blackhawks",
+     "id": "CHI",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
+    },
+    {
+     "name": "Utah Mammoth",
+     "id": "UTA",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -3432,12 +5808,30 @@
    "status": "scheduled",
    "home": {
     "name": "Nashville Predators",
-    "id": "NSH"
+    "id": "NSH",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
    },
    "away": {
     "name": "Philadelphia Flyers",
-    "id": "PHI"
+    "id": "PHI",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
    },
+   "teams": [
+    {
+     "name": "Nashville Predators",
+     "id": "NSH",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
+    },
+    {
+     "name": "Philadelphia Flyers",
+     "id": "PHI",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -3447,12 +5841,30 @@
    "status": "scheduled",
    "home": {
     "name": "Dallas Stars",
-    "id": "DAL"
+    "id": "DAL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
    },
    "away": {
     "name": "Ottawa Senators",
-    "id": "OTT"
+    "id": "OTT",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
    },
+   "teams": [
+    {
+     "name": "Dallas Stars",
+     "id": "DAL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
+    },
+    {
+     "name": "Ottawa Senators",
+     "id": "OTT",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA RDS"
@@ -3487,12 +5899,30 @@
    "status": "scheduled",
    "home": {
     "name": "Calgary Flames",
-    "id": "CGY"
+    "id": "CGY",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
    },
    "away": {
     "name": "Columbus Blue Jackets",
-    "id": "CBJ"
+    "id": "CBJ",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
    },
+   "teams": [
+    {
+     "name": "Calgary Flames",
+     "id": "CGY",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
+    },
+    {
+     "name": "Columbus Blue Jackets",
+     "id": "CBJ",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET WEST"
@@ -3512,12 +5942,30 @@
    "status": "scheduled",
    "home": {
     "name": "Seattle Kraken",
-    "id": "SEA"
+    "id": "SEA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
    },
    "away": {
     "name": "Florida Panthers",
-    "id": "FLA"
+    "id": "FLA",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
    },
+   "teams": [
+    {
+     "name": "Seattle Kraken",
+     "id": "SEA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
+    },
+    {
+     "name": "Florida Panthers",
+     "id": "FLA",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -3546,12 +5994,30 @@
    "status": "scheduled",
    "home": {
     "name": "Anaheim Ducks",
-    "id": "ANA"
+    "id": "ANA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
    },
    "away": {
     "name": "New York Rangers",
-    "id": "NYR"
+    "id": "NYR",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
    },
+   "teams": [
+    {
+     "name": "Anaheim Ducks",
+     "id": "ANA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
+    },
+    {
+     "name": "New York Rangers",
+     "id": "NYR",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US MSG"
@@ -3571,12 +6037,30 @@
    "status": "scheduled",
    "home": {
     "name": "Montreal Canadiens",
-    "id": "MTL"
+    "id": "MTL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
    },
    "away": {
     "name": "New Jersey Devils",
-    "id": "NJD"
+    "id": "NJD",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
    },
+   "teams": [
+    {
+     "name": "Montreal Canadiens",
+     "id": "MTL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
+    },
+    {
+     "name": "New Jersey Devils",
+     "id": "NJD",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "MSGSN ᴴᴰ"
@@ -3596,12 +6080,30 @@
    "status": "scheduled",
    "home": {
     "name": "New York Islanders",
-    "id": "NYI"
+    "id": "NYI",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
    },
    "away": {
     "name": "Pittsburgh Penguins",
-    "id": "PIT"
+    "id": "PIT",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
    },
+   "teams": [
+    {
+     "name": "New York Islanders",
+     "id": "NYI",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
+    },
+    {
+     "name": "Pittsburgh Penguins",
+     "id": "PIT",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -3611,12 +6113,30 @@
    "status": "scheduled",
    "home": {
     "name": "Utah Mammoth",
-    "id": "UTA"
+    "id": "UTA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
    },
    "away": {
     "name": "Detroit Red Wings",
-    "id": "DET"
+    "id": "DET",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
    },
+   "teams": [
+    {
+     "name": "Utah Mammoth",
+     "id": "UTA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png"
+    },
+    {
+     "name": "Detroit Red Wings",
+     "id": "DET",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -3626,12 +6146,30 @@
    "status": "scheduled",
    "home": {
     "name": "Edmonton Oilers",
-    "id": "EDM"
+    "id": "EDM",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
    },
    "away": {
     "name": "San Jose Sharks",
-    "id": "SJS"
+    "id": "SJS",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
    },
+   "teams": [
+    {
+     "name": "Edmonton Oilers",
+     "id": "EDM",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
+    },
+    {
+     "name": "San Jose Sharks",
+     "id": "SJS",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET WEST"
@@ -3651,12 +6189,30 @@
    "status": "scheduled",
    "home": {
     "name": "Los Angeles Kings",
-    "id": "LAK"
+    "id": "LAK",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
    },
    "away": {
     "name": "St. Louis Blues",
-    "id": "STL"
+    "id": "STL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
    },
+   "teams": [
+    {
+     "name": "Los Angeles Kings",
+     "id": "LAK",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
+    },
+    {
+     "name": "St. Louis Blues",
+     "id": "STL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -3666,12 +6222,30 @@
    "status": "scheduled",
    "home": {
     "name": "Boston Bruins",
-    "id": "BOS"
+    "id": "BOS",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
    },
    "away": {
     "name": "Dallas Stars",
-    "id": "DAL"
+    "id": "DAL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
    },
+   "teams": [
+    {
+     "name": "Boston Bruins",
+     "id": "BOS",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
+    },
+    {
+     "name": "Dallas Stars",
+     "id": "DAL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -3712,12 +6286,30 @@
    "status": "scheduled",
    "home": {
     "name": "Toronto Maple Leafs",
-    "id": "TOR"
+    "id": "TOR",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
    },
    "away": {
     "name": "Chicago Blackhawks",
-    "id": "CHI"
+    "id": "CHI",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
    },
+   "teams": [
+    {
+     "name": "Toronto Maple Leafs",
+     "id": "TOR",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
+    },
+    {
+     "name": "Chicago Blackhawks",
+     "id": "CHI",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA EN TSN 4"
@@ -3740,12 +6332,30 @@
    "status": "scheduled",
    "home": {
     "name": "Ottawa Senators",
-    "id": "OTT"
+    "id": "OTT",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
    },
    "away": {
     "name": "Winnipeg Jets",
-    "id": "WPG"
+    "id": "WPG",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
    },
+   "teams": [
+    {
+     "name": "Ottawa Senators",
+     "id": "OTT",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
+    },
+    {
+     "name": "Winnipeg Jets",
+     "id": "WPG",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA RDS 2"
@@ -3792,12 +6402,30 @@
    "status": "scheduled",
    "home": {
     "name": "Tampa Bay Lightning",
-    "id": "TBL"
+    "id": "TBL",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
    },
    "away": {
     "name": "Vegas Golden Knights",
-    "id": "VGK"
+    "id": "VGK",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
    },
+   "teams": [
+    {
+     "name": "Tampa Bay Lightning",
+     "id": "TBL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
+    },
+    {
+     "name": "Vegas Golden Knights",
+     "id": "VGK",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -3807,12 +6435,30 @@
    "status": "scheduled",
    "home": {
     "name": "Washington Capitals",
-    "id": "WSH"
+    "id": "WSH",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
    },
    "away": {
     "name": "Carolina Hurricanes",
-    "id": "CAR"
+    "id": "CAR",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
    },
+   "teams": [
+    {
+     "name": "Washington Capitals",
+     "id": "WSH",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
+    },
+    {
+     "name": "Carolina Hurricanes",
+     "id": "CAR",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
+    }
+   ],
    "broadcasters": []
   },
   {
@@ -3822,12 +6468,30 @@
    "status": "scheduled",
    "home": {
     "name": "Buffalo Sabres",
-    "id": "BUF"
+    "id": "BUF",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
    },
    "away": {
     "name": "Colorado Avalanche",
-    "id": "COL"
+    "id": "COL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
    },
+   "teams": [
+    {
+     "name": "Buffalo Sabres",
+     "id": "BUF",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
+    },
+    {
+     "name": "Colorado Avalanche",
+     "id": "COL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "US MSG"
@@ -3844,12 +6508,30 @@
    "status": "scheduled",
    "home": {
     "name": "Nashville Predators",
-    "id": "NSH"
+    "id": "NSH",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
    },
    "away": {
     "name": "Montreal Canadiens",
-    "id": "MTL"
+    "id": "MTL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
    },
+   "teams": [
+    {
+     "name": "Nashville Predators",
+     "id": "NSH",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
+    },
+    {
+     "name": "Montreal Canadiens",
+     "id": "MTL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA RDS"
@@ -3884,12 +6566,30 @@
    "status": "scheduled",
    "home": {
     "name": "Calgary Flames",
-    "id": "CGY"
+    "id": "CGY",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
    },
    "away": {
     "name": "San Jose Sharks",
-    "id": "SJS"
+    "id": "SJS",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
    },
+   "teams": [
+    {
+     "name": "Calgary Flames",
+     "id": "CGY",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
+    },
+    {
+     "name": "San Jose Sharks",
+     "id": "SJS",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET WEST"
@@ -3909,12 +6609,30 @@
    "status": "scheduled",
    "home": {
     "name": "Vancouver Canucks",
-    "id": "VAN"
+    "id": "VAN",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
    },
    "away": {
     "name": "Seattle Kraken",
-    "id": "SEA"
+    "id": "SEA",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
    },
+   "teams": [
+    {
+     "name": "Vancouver Canucks",
+     "id": "VAN",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
+    },
+    {
+     "name": "Seattle Kraken",
+     "id": "SEA",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET PACIFIC"
@@ -3934,12 +6652,30 @@
    "status": "scheduled",
    "home": {
     "name": "Minnesota Wild",
-    "id": "MIN"
+    "id": "MIN",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
    },
    "away": {
     "name": "Florida Panthers",
-    "id": "FLA"
+    "id": "FLA",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
    },
+   "teams": [
+    {
+     "name": "Minnesota Wild",
+     "id": "MIN",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
+    },
+    {
+     "name": "Florida Panthers",
+     "id": "FLA",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "TVA SPORTS"
@@ -3959,12 +6695,30 @@
    "status": "scheduled",
    "home": {
     "name": "Anaheim Ducks",
-    "id": "ANA"
+    "id": "ANA",
+    "role": "home",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
    },
    "away": {
     "name": "St. Louis Blues",
-    "id": "STL"
+    "id": "STL",
+    "role": "away",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
    },
+   "teams": [
+    {
+     "name": "Anaheim Ducks",
+     "id": "ANA",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
+    },
+    {
+     "name": "St. Louis Blues",
+     "id": "STL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
+    }
+   ],
    "broadcasters": [
     {
      "name": "CA SPORTSNET EAST"
