@@ -11,6 +11,7 @@ import sys
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from autres_sports import matchs_espn, matchs_iihf
 
@@ -25,6 +26,12 @@ LOGOS = "https://a.espncdn.com/i/teamlogos/nhl/500/"
 ABREGES_ESPN = {"TBL": "tb", "NJD": "nj", "SJS": "sj", "LAK": "la", "UTA": "utah"}
 # Sans statut « final », StreamVault montre un match « En direct » pendant six heures.
 DUREE_MAX = timedelta(hours=3, minutes=30)
+# Les listes IPTV créent chaque jour une chaîne par match, souvent la meilleure image :
+# « NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 09 ». Le numéro change,
+# alors on les propose tous : StreamVault ignore ceux qui n'existent pas.
+NUMEROS_SN_PLUS = 30
+JOURS_SN_PLUS = timedelta(days=2)
+MOIS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 REPORTES = {"PPD": "postponed", "SUSP": "postponed", "CNCL": "cancelled"}
 
 
@@ -74,9 +81,21 @@ def chaines_du_match(match, table, inconnus):
     return [{"name": nom} for nom in noms[:MAX_CHAINES]]
 
 
+def chaines_sn_plus(match, maintenant):
+    debut = datetime.fromisoformat(match["startTimeUTC"].replace("Z", "+00:00"))
+    if not timedelta(hours=-8) < debut - maintenant < JOURS_SN_PLUS:
+        return []
+    h = debut.astimezone(ZoneInfo("America/Toronto"))
+    villes = [match[e]["placeName"]["default"].replace("é", "e") for e in ("awayTeam", "homeTeam")]
+    heure = f"{h.hour % 12 or 12} {h.minute:02d} {'AM' if h.hour < 12 else 'PM'}"
+    base = f"NHL {villes[0]} vs {villes[1]} @ {MOIS[h.month - 1]} {h.day} {heure} Sportsnet + "
+    return [{"name": f"{base}{n:02d}"} for n in range(1, NUMEROS_SN_PLUS + 1)]
+
+
 def main():
     table = json.loads((DOSSIER / "chaines.json").read_text(encoding="utf-8"))
     matchs, inconnus = {}, set()
+    maintenant = datetime.now(timezone.utc)
     jour = (date.today() - timedelta(days=1)).isoformat()
     for _ in range(SEMAINES):
         semaine = lire_semaine(jour)
@@ -93,7 +112,7 @@ def main():
                     "status": "final" if m.get("gameState") in ("FINAL", "OFF")
                     else REPORTES.get(m.get("gameScheduleState"), "scheduled"),
                     "teams": [domicile, visiteur],
-                    "broadcasters": chaines_du_match(m, table, inconnus),
+                    "broadcasters": chaines_sn_plus(m, maintenant) + chaines_du_match(m, table, inconnus),
                 }
         jour = semaine.get("nextStartDate")
         if not jour:
