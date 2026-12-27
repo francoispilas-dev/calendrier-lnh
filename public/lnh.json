@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T01:13:14Z",
+ "updatedAt": "2026-12-27T02:40:47Z",
  "events": [
   {
    "id": "2026020601",
@@ -7,7 +7,7 @@
    "league": "NHL",
    "title": "Tampa Bay Lightning vs Florida Panthers",
    "start": "2026-12-26T23:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Florida Panthers",
@@ -121,7 +121,7 @@
    "league": "NHL",
    "title": "New York Islanders vs Boston Bruins",
    "start": "2026-12-27T00:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Boston Bruins",
@@ -253,7 +253,7 @@
    "league": "NHL",
    "title": "New Jersey Devils vs Buffalo Sabres",
    "start": "2026-12-27T00:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Buffalo Sabres",
@@ -511,7 +511,7 @@
    "league": "NHL",
    "title": "Pittsburgh Penguins vs Carolina Hurricanes",
    "start": "2026-12-27T00:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Carolina Hurricanes",
@@ -625,7 +625,7 @@
    "league": "NHL",
    "title": "Detroit Red Wings vs Nashville Predators",
    "start": "2026-12-27T00:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Nashville Predators",
@@ -2977,7 +2977,98 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
     }
    ],
-   "broadcasters": []
+   "broadcasters": [
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL Los Angeles vs Vancouver @ Dec 28 9 30 PM Sportsnet + 30"
+    }
+   ]
   },
   {
    "id": "2026020626",
