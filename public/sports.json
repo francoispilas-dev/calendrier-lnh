@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T17:26:20Z",
+ "updatedAt": "2026-12-27T22:27:21Z",
  "events": [
   {
    "id": "espn-401878737",
@@ -1141,7 +1141,7 @@
    "league": "Premier League",
    "title": "Nottingham Forest vs Manchester United",
    "start": "2026-12-27T16:30:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Manchester United",
@@ -1164,7 +1164,7 @@
    "league": "NFL",
    "title": "Carolina Panthers vs Pittsburgh Steelers",
    "start": "2026-12-27T18:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Pittsburgh Steelers",
@@ -1187,7 +1187,7 @@
    "league": "NFL",
    "title": "Tampa Bay Buccaneers vs Atlanta Falcons",
    "start": "2026-12-27T18:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Atlanta Falcons",
@@ -1210,7 +1210,7 @@
    "league": "NFL",
    "title": "Arizona Cardinals vs New Orleans Saints",
    "start": "2026-12-27T18:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "New Orleans Saints",
@@ -1233,7 +1233,7 @@
    "league": "NFL",
    "title": "Cleveland Browns vs Baltimore Ravens",
    "start": "2026-12-27T18:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Baltimore Ravens",
@@ -1256,7 +1256,7 @@
    "league": "NFL",
    "title": "Los Angeles Chargers vs Miami Dolphins",
    "start": "2026-12-27T18:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Miami Dolphins",
@@ -1279,7 +1279,7 @@
    "league": "NFL",
    "title": "New England Patriots vs New York Jets",
    "start": "2026-12-27T18:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "New York Jets",
@@ -1302,7 +1302,7 @@
    "league": "Mondial junior",
    "title": "Latvia vs Czechia",
    "start": "2026-12-27T18:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Latvia",
@@ -1362,7 +1362,7 @@
    "league": "Premier League",
    "title": "Arsenal vs Crystal Palace",
    "start": "2026-12-27T19:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Crystal Palace",
