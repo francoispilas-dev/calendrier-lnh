@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T02:40:47Z",
+ "updatedAt": "2026-12-27T10:29:52Z",
  "events": [
   {
    "id": "2026020601",
@@ -22,98 +22,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
     }
    ],
-   "broadcasters": [
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL Tampa Bay vs Florida @ Dec 26 6 00 PM Sportsnet + 30"
-    }
-   ]
+   "broadcasters": []
   },
   {
    "id": "2026020602",
@@ -137,96 +46,6 @@
     }
    ],
    "broadcasters": [
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL New York vs Boston @ Dec 26 7 00 PM Sportsnet + 30"
-    },
     {
      "name": "US NESN"
     },
@@ -270,96 +89,6 @@
    ],
    "broadcasters": [
     {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL New Jersey vs Buffalo @ Dec 26 7 00 PM Sportsnet + 30"
-    },
-    {
      "name": "US MSG"
     },
     {
@@ -376,7 +105,7 @@
    "league": "NHL",
    "title": "Toronto Maple Leafs vs Montreal Canadiens",
    "start": "2026-12-27T00:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Montreal Canadiens",
@@ -392,96 +121,6 @@
     }
    ],
    "broadcasters": [
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL Toronto vs Montreal @ Dec 26 7 00 PM Sportsnet + 30"
-    },
     {
      "name": "TVA SPORTS"
     },
@@ -526,98 +165,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
     }
    ],
-   "broadcasters": [
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL Pittsburgh vs Carolina @ Dec 26 7 00 PM Sportsnet + 30"
-    }
-   ]
+   "broadcasters": []
   },
   {
    "id": "2026020607",
@@ -640,98 +188,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
     }
    ],
-   "broadcasters": [
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL Detroit vs Nashville @ Dec 26 7 00 PM Sportsnet + 30"
-    }
-   ]
+   "broadcasters": []
   },
   {
    "id": "2026020608",
@@ -739,7 +196,7 @@
    "league": "NHL",
    "title": "Winnipeg Jets vs Minnesota Wild",
    "start": "2026-12-27T00:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Minnesota Wild",
@@ -755,96 +212,6 @@
     }
    ],
    "broadcasters": [
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL Winnipeg vs Minnesota @ Dec 26 7 00 PM Sportsnet + 30"
-    },
     {
      "name": "CA SPORTSNET WEST"
     },
@@ -862,7 +229,7 @@
    "league": "NHL",
    "title": "Columbus Blue Jackets vs Washington Capitals",
    "start": "2026-12-27T01:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Washington Capitals",
@@ -877,98 +244,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
     }
    ],
-   "broadcasters": [
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL Columbus vs Washington @ Dec 26 8 00 PM Sportsnet + 30"
-    }
-   ]
+   "broadcasters": []
   },
   {
    "id": "2026020609",
@@ -976,7 +252,7 @@
    "league": "NHL",
    "title": "Vancouver Canucks vs Calgary Flames",
    "start": "2026-12-27T03:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Calgary Flames",
@@ -1102,7 +378,7 @@
    "league": "NHL",
    "title": "Utah Mammoth vs Los Angeles Kings",
    "start": "2026-12-27T03:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Los Angeles Kings",
@@ -1216,7 +492,7 @@
    "league": "NHL",
    "title": "Vegas Golden Knights vs San Jose Sharks",
    "start": "2026-12-27T03:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "San Jose Sharks",
