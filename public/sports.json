@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T11:51:02Z",
+ "updatedAt": "2026-12-28T22:41:50Z",
  "events": [
   {
    "id": "espn-401878736",
@@ -231,37 +231,13 @@
    ],
    "broadcasters": [
     {
-     "name": "CA RDS"
-    },
-    {
-     "name": "CA EN TSN 1"
-    },
-    {
      "name": "CA EN TSN 4"
-    },
-    {
-     "name": "CA FR RDS"
-    },
-    {
-     "name": "CA TSN 1"
     },
     {
      "name": "CA TSN 4"
     },
     {
-     "name": "RDS"
-    },
-    {
-     "name": "TSN 1 ᴿᴬᵂ"
-    },
-    {
      "name": "TSN 4 ᴿᴬᵂ"
-    },
-    {
-     "name": "PRIME RDS ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN WEST CA"
     },
     {
      "name": "TSN LEAFS CA"
@@ -358,72 +334,6 @@
     }
    ],
    "broadcasters": []
-  },
-  {
-   "id": "iihf-202612272030-skse",
-   "sport": "Ice hockey",
-   "league": "Mondial junior",
-   "title": "Slovakia vs Sweden",
-   "start": "2026-12-27T20:30:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Slovakia",
-     "id": "IIHF-sk",
-     "role": "home",
-     "logo": "https://flagcdn.com/w160/sk.png"
-    },
-    {
-     "name": "Sweden",
-     "id": "IIHF-se",
-     "role": "away",
-     "logo": "https://flagcdn.com/w160/se.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "CA RDS"
-    },
-    {
-     "name": "CA EN TSN 1"
-    },
-    {
-     "name": "CA EN TSN 4"
-    },
-    {
-     "name": "CA EN TSN 5"
-    },
-    {
-     "name": "CA FR RDS"
-    },
-    {
-     "name": "CA TSN 1"
-    },
-    {
-     "name": "CA TSN 4"
-    },
-    {
-     "name": "CA TSN 5"
-    },
-    {
-     "name": "RDS"
-    },
-    {
-     "name": "TSN 1 ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN 4 ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN 5 ᴿᴬᵂ"
-    },
-    {
-     "name": "PRIME RDS ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN WEST CA"
-    }
-   ]
   },
   {
    "id": "espn-401873152",
@@ -678,19 +588,10 @@
    ],
    "broadcasters": [
     {
-     "name": "CA RDS INFO"
-    },
-    {
      "name": "CA EN TSN 4"
     },
     {
-     "name": "CA FR RDS INFO"
-    },
-    {
      "name": "CA TSN 4"
-    },
-    {
-     "name": "RDS INFO"
     },
     {
      "name": "TSN 4 ᴿᴬᵂ"
@@ -975,63 +876,6 @@
    "broadcasters": []
   },
   {
-   "id": "iihf-202612280130-defi",
-   "sport": "Ice hockey",
-   "league": "Mondial junior",
-   "title": "Germany vs Finland",
-   "start": "2026-12-28T01:30:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Germany",
-     "id": "IIHF-de",
-     "role": "home",
-     "logo": "https://flagcdn.com/w160/de.png"
-    },
-    {
-     "name": "Finland",
-     "id": "IIHF-fi",
-     "role": "away",
-     "logo": "https://flagcdn.com/w160/fi.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "CA RDS INFO"
-    },
-    {
-     "name": "CA EN TSN 1"
-    },
-    {
-     "name": "CA EN TSN 4"
-    },
-    {
-     "name": "CA FR RDS INFO"
-    },
-    {
-     "name": "CA TSN 1"
-    },
-    {
-     "name": "CA TSN 4"
-    },
-    {
-     "name": "RDS INFO"
-    },
-    {
-     "name": "TSN 1 ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN 4 ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN WEST CA"
-    },
-    {
-     "name": "TSN LEAFS CA"
-    }
-   ]
-  },
-  {
    "id": "espn-401910205",
    "sport": "Basketball",
    "league": "NBA",
@@ -1083,7 +927,7 @@
    "league": "Primeira Liga",
    "title": "Braga vs Maritimo",
    "start": "2026-12-28T18:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Maritimo",
@@ -1106,7 +950,7 @@
    "league": "Primeira Liga",
    "title": "Arouca vs Gil Vicente",
    "start": "2026-12-28T18:45:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Gil Vicente",
@@ -1129,7 +973,7 @@
    "league": "NHL",
    "title": "Vegas Golden Knights vs Minnesota Wild",
    "start": "2026-12-28T19:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Minnesota Wild",
@@ -1259,60 +1103,12 @@
    ]
   },
   {
-   "id": "iihf-202612282030-skus",
-   "sport": "Ice hockey",
-   "league": "Mondial junior",
-   "title": "Slovakia vs United States",
-   "start": "2026-12-28T20:30:00Z",
-   "status": "scheduled",
-   "teams": [
-    {
-     "name": "Slovakia",
-     "id": "IIHF-sk",
-     "role": "home",
-     "logo": "https://flagcdn.com/w160/sk.png"
-    },
-    {
-     "name": "United States",
-     "id": "IIHF-us",
-     "role": "away",
-     "logo": "https://flagcdn.com/w160/us.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "CA RDS 2"
-    },
-    {
-     "name": "CA EN TSN 5"
-    },
-    {
-     "name": "CA FR RDS 2"
-    },
-    {
-     "name": "CA TSN 5"
-    },
-    {
-     "name": "RDS 2"
-    },
-    {
-     "name": "TSN 5 ᴿᴬᵂ"
-    },
-    {
-     "name": "PRIME RDS 2 ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN SENATORS CA"
-    }
-   ]
-  },
-  {
    "id": "espn-401885352",
    "sport": "Soccer",
    "league": "Primeira Liga",
    "title": "C.D. Nacional vs FC Porto",
    "start": "2026-12-28T20:45:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "FC Porto",
@@ -4498,6 +4294,96 @@
     }
    ],
    "broadcasters": [
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL Washington vs New York @ Dec 30 4 00 PM Sportsnet + 30"
+    },
     {
      "name": "MSGSN ᴴᴰ"
     },
