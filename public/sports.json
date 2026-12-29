@@ -1,213 +1,6 @@
 {
- "updatedAt": "2026-12-28T22:41:50Z",
+ "updatedAt": "2026-12-29T04:42:18Z",
  "events": [
-  {
-   "id": "espn-401878736",
-   "sport": "Soccer",
-   "league": "Premier League",
-   "title": "Chelsea vs Coventry City",
-   "start": "2026-12-27T14:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Coventry City",
-     "id": "Premier League-388",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
-    },
-    {
-     "name": "Chelsea",
-     "id": "Premier League-363",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401885351",
-   "sport": "Soccer",
-   "league": "Primeira Liga",
-   "title": "Estrela vs Santa Clara",
-   "start": "2026-12-27T15:30:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Santa Clara",
-     "id": "Primeira Liga-12215",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png"
-    },
-    {
-     "name": "Estrela",
-     "id": "Primeira Liga-21610",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401879195",
-   "sport": "Soccer",
-   "league": "Premier League",
-   "title": "Nottingham Forest vs Manchester United",
-   "start": "2026-12-27T16:30:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Manchester United",
-     "id": "Premier League-360",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
-    },
-    {
-     "name": "Nottingham Forest",
-     "id": "Premier League-393",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401873144",
-   "sport": "American football",
-   "league": "NFL",
-   "title": "Carolina Panthers vs Pittsburgh Steelers",
-   "start": "2026-12-27T18:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Pittsburgh Steelers",
-     "id": "NFL-23",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png"
-    },
-    {
-     "name": "Carolina Panthers",
-     "id": "NFL-29",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401873146",
-   "sport": "American football",
-   "league": "NFL",
-   "title": "Tampa Bay Buccaneers vs Atlanta Falcons",
-   "start": "2026-12-27T18:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Atlanta Falcons",
-     "id": "NFL-1",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
-    },
-    {
-     "name": "Tampa Bay Buccaneers",
-     "id": "NFL-27",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401873148",
-   "sport": "American football",
-   "league": "NFL",
-   "title": "Arizona Cardinals vs New Orleans Saints",
-   "start": "2026-12-27T18:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "New Orleans Saints",
-     "id": "NFL-18",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
-    },
-    {
-     "name": "Arizona Cardinals",
-     "id": "NFL-22",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401873149",
-   "sport": "American football",
-   "league": "NFL",
-   "title": "Cleveland Browns vs Baltimore Ravens",
-   "start": "2026-12-27T18:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Baltimore Ravens",
-     "id": "NFL-33",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
-    },
-    {
-     "name": "Cleveland Browns",
-     "id": "NFL-5",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401873150",
-   "sport": "American football",
-   "league": "NFL",
-   "title": "Los Angeles Chargers vs Miami Dolphins",
-   "start": "2026-12-27T18:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Miami Dolphins",
-     "id": "NFL-15",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png"
-    },
-    {
-     "name": "Los Angeles Chargers",
-     "id": "NFL-24",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401873151",
-   "sport": "American football",
-   "league": "NFL",
-   "title": "New England Patriots vs New York Jets",
-   "start": "2026-12-27T18:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "New York Jets",
-     "id": "NFL-20",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png"
-    },
-    {
-     "name": "New England Patriots",
-     "id": "NFL-17",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
-    }
-   ],
-   "broadcasters": []
-  },
   {
    "id": "iihf-202612271800-lvcz",
    "sport": "Ice hockey",
@@ -245,327 +38,6 @@
    ]
   },
   {
-   "id": "espn-401878735",
-   "sport": "Soccer",
-   "league": "Premier League",
-   "title": "Arsenal vs Crystal Palace",
-   "start": "2026-12-27T19:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Crystal Palace",
-     "id": "Premier League-384",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
-    },
-    {
-     "name": "Arsenal",
-     "id": "Premier League-359",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "2026020612",
-   "sport": "Ice hockey",
-   "league": "NHL",
-   "title": "Philadelphia Flyers vs Chicago Blackhawks",
-   "start": "2026-12-27T20:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Chicago Blackhawks",
-     "id": "CHI",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
-    },
-    {
-     "name": "Philadelphia Flyers",
-     "id": "PHI",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "TVA SPORTS"
-    },
-    {
-     "name": "PRIME SPORTSNET EAST ᴿᴬᵂ"
-    },
-    {
-     "name": "CA TVA SPORTS"
-    },
-    {
-     "name": "PRIME SPORTSNET ONTARIO ᴿᴬᵂ"
-    },
-    {
-     "name": "CA FR TVA SPORTS"
-    },
-    {
-     "name": "CA SPORTSNET EAST"
-    },
-    {
-     "name": "CA SPORTSNET ONTARIO"
-    }
-   ]
-  },
-  {
-   "id": "espn-401910195",
-   "sport": "Basketball",
-   "league": "NBA",
-   "title": "Oklahoma City Thunder vs Houston Rockets",
-   "start": "2026-12-27T20:30:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Houston Rockets",
-     "id": "NBA-10",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
-    },
-    {
-     "name": "Oklahoma City Thunder",
-     "id": "NBA-25",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401873152",
-   "sport": "American football",
-   "league": "NFL",
-   "title": "Tennessee Titans vs Las Vegas Raiders",
-   "start": "2026-12-27T21:05:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Las Vegas Raiders",
-     "id": "NFL-13",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png"
-    },
-    {
-     "name": "Tennessee Titans",
-     "id": "NFL-10",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401873153",
-   "sport": "American football",
-   "league": "NFL",
-   "title": "San Francisco 49ers vs Kansas City Chiefs",
-   "start": "2026-12-27T21:25:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Kansas City Chiefs",
-     "id": "NFL-12",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
-    },
-    {
-     "name": "San Francisco 49ers",
-     "id": "NFL-25",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "2026020614",
-   "sport": "Ice hockey",
-   "league": "NHL",
-   "title": "New York Rangers vs St. Louis Blues",
-   "start": "2026-12-27T22:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "St. Louis Blues",
-     "id": "STL",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
-    },
-    {
-     "name": "New York Rangers",
-     "id": "NYR",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "US MSG 2"
-    },
-    {
-     "name": "MSG 2 ᴿᴬᵂ"
-    },
-    {
-     "name": "TV MSG 2 ᴿᴬᵂ"
-    }
-   ]
-  },
-  {
-   "id": "2026020613",
-   "sport": "Ice hockey",
-   "league": "NHL",
-   "title": "Edmonton Oilers vs Columbus Blue Jackets",
-   "start": "2026-12-27T23:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Columbus Blue Jackets",
-     "id": "CBJ",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
-    },
-    {
-     "name": "Edmonton Oilers",
-     "id": "EDM",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "PRIME SPORTSNET EAST ᴿᴬᵂ"
-    },
-    {
-     "name": "PRIME SPORTSNET ONTARIO ᴿᴬᵂ"
-    },
-    {
-     "name": "CA SPORTSNET EAST"
-    },
-    {
-     "name": "CA SPORTSNET ONTARIO"
-    }
-   ]
-  },
-  {
-   "id": "espn-401910196",
-   "sport": "Basketball",
-   "league": "NBA",
-   "title": "Washington Wizards vs Cleveland Cavaliers",
-   "start": "2026-12-27T23:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Cleveland Cavaliers",
-     "id": "NBA-5",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
-    },
-    {
-     "name": "Washington Wizards",
-     "id": "NBA-27",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401910197",
-   "sport": "Basketball",
-   "league": "NBA",
-   "title": "Charlotte Hornets vs Miami Heat",
-   "start": "2026-12-27T23:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Miami Heat",
-     "id": "NBA-14",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
-    },
-    {
-     "name": "Charlotte Hornets",
-     "id": "NBA-30",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401910198",
-   "sport": "Basketball",
-   "league": "NBA",
-   "title": "Brooklyn Nets vs New York Knicks",
-   "start": "2026-12-27T23:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "New York Knicks",
-     "id": "NBA-18",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
-    },
-    {
-     "name": "Brooklyn Nets",
-     "id": "NBA-17",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401910199",
-   "sport": "Basketball",
-   "league": "NBA",
-   "title": "Milwaukee Bucks vs Orlando Magic",
-   "start": "2026-12-27T23:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Orlando Magic",
-     "id": "NBA-19",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
-    },
-    {
-     "name": "Milwaukee Bucks",
-     "id": "NBA-15",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401910200",
-   "sport": "Basketball",
-   "league": "NBA",
-   "title": "Utah Jazz vs Sacramento Kings",
-   "start": "2026-12-27T23:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Sacramento Kings",
-     "id": "NBA-23",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
-    },
-    {
-     "name": "Utah Jazz",
-     "id": "NBA-26",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
    "id": "iihf-202612272300-chno",
    "sport": "Ice hockey",
    "league": "Mondial junior",
@@ -600,326 +72,6 @@
      "name": "TSN LEAFS CA"
     }
    ]
-  },
-  {
-   "id": "2026020615",
-   "sport": "Ice hockey",
-   "league": "NHL",
-   "title": "Dallas Stars vs Montreal Canadiens",
-   "start": "2026-12-28T00:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Montreal Canadiens",
-     "id": "MTL",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
-    },
-    {
-     "name": "Dallas Stars",
-     "id": "DAL",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "CA RDS"
-    },
-    {
-     "name": "CA EN TSN 2"
-    },
-    {
-     "name": "CA FR RDS"
-    },
-    {
-     "name": "CA TSN 2"
-    },
-    {
-     "name": "RDS"
-    },
-    {
-     "name": "TSN 2 ᴿᴬᵂ"
-    },
-    {
-     "name": "PRIME RDS ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN 2 CA"
-    }
-   ]
-  },
-  {
-   "id": "2026020616",
-   "sport": "Ice hockey",
-   "league": "NHL",
-   "title": "Boston Bruins vs New Jersey Devils",
-   "start": "2026-12-28T00:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "New Jersey Devils",
-     "id": "NJD",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
-    },
-    {
-     "name": "Boston Bruins",
-     "id": "BOS",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "US NESN"
-    },
-    {
-     "name": "MSGSN ᴴᴰ"
-    },
-    {
-     "name": "NESN"
-    },
-    {
-     "name": "MSG SPORTSNET ᴿᴬᵂ"
-    },
-    {
-     "name": "NESN BOSTON"
-    },
-    {
-     "name": "TV MSG SPORTSNET ᴿᴬᵂ"
-    }
-   ]
-  },
-  {
-   "id": "2026020617",
-   "sport": "Ice hockey",
-   "league": "NHL",
-   "title": "Ottawa Senators vs New York Islanders",
-   "start": "2026-12-28T00:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "New York Islanders",
-     "id": "NYI",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
-    },
-    {
-     "name": "Ottawa Senators",
-     "id": "OTT",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "CA EN TSN 5"
-    },
-    {
-     "name": "CA TSN 5"
-    },
-    {
-     "name": "TSN 5 ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN SENATORS CA"
-    }
-   ]
-  },
-  {
-   "id": "espn-401910201",
-   "sport": "Basketball",
-   "league": "NBA",
-   "title": "Portland Trail Blazers vs Detroit Pistons",
-   "start": "2026-12-28T00:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Detroit Pistons",
-     "id": "NBA-8",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
-    },
-    {
-     "name": "Portland Trail Blazers",
-     "id": "NBA-22",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401910202",
-   "sport": "Basketball",
-   "league": "NBA",
-   "title": "Atlanta Hawks vs San Antonio Spurs",
-   "start": "2026-12-28T00:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "San Antonio Spurs",
-     "id": "NBA-24",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
-    },
-    {
-     "name": "Atlanta Hawks",
-     "id": "NBA-1",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "2026020618",
-   "sport": "Ice hockey",
-   "league": "NHL",
-   "title": "Colorado Avalanche vs Anaheim Ducks",
-   "start": "2026-12-28T01:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Anaheim Ducks",
-     "id": "ANA",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png"
-    },
-    {
-     "name": "Colorado Avalanche",
-     "id": "COL",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "CA SPORTSNET ONE"
-    },
-    {
-     "name": "CA EN SPORTSNET ONE"
-    },
-    {
-     "name": "PRIME SPORTSNET ONE ᴿᴬᵂ"
-    }
-   ]
-  },
-  {
-   "id": "espn-401910203",
-   "sport": "Basketball",
-   "league": "NBA",
-   "title": "Indiana Pacers vs Denver Nuggets",
-   "start": "2026-12-28T01:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Denver Nuggets",
-     "id": "NBA-7",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
-    },
-    {
-     "name": "Indiana Pacers",
-     "id": "NBA-11",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401873154",
-   "sport": "American football",
-   "league": "NFL",
-   "title": "Jacksonville Jaguars vs Dallas Cowboys",
-   "start": "2026-12-28T01:20:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Dallas Cowboys",
-     "id": "NFL-6",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png"
-    },
-    {
-     "name": "Jacksonville Jaguars",
-     "id": "NFL-30",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401910204",
-   "sport": "Basketball",
-   "league": "NBA",
-   "title": "Minnesota Timberwolves vs Golden State Warriors",
-   "start": "2026-12-28T01:30:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Golden State Warriors",
-     "id": "NBA-9",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
-    },
-    {
-     "name": "Minnesota Timberwolves",
-     "id": "NBA-16",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401910205",
-   "sport": "Basketball",
-   "league": "NBA",
-   "title": "Philadelphia 76ers vs LA Clippers",
-   "start": "2026-12-28T02:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "LA Clippers",
-     "id": "NBA-12",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
-    },
-    {
-     "name": "Philadelphia 76ers",
-     "id": "NBA-20",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401910206",
-   "sport": "Basketball",
-   "league": "NBA",
-   "title": "Memphis Grizzlies vs Los Angeles Lakers",
-   "start": "2026-12-28T02:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Los Angeles Lakers",
-     "id": "NBA-13",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
-    },
-    {
-     "name": "Memphis Grizzlies",
-     "id": "NBA-29",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
-    }
-   ],
-   "broadcasters": []
   },
   {
    "id": "espn-401885354",
@@ -990,96 +142,6 @@
    ],
    "broadcasters": [
     {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL Vegas vs Minnesota @ Dec 28 2 00 PM Sportsnet + 30"
-    },
-    {
      "name": "TVA SPORTS"
     },
     {
@@ -1131,7 +193,7 @@
    "league": "Mondial junior",
    "title": "Canada vs Latvia",
    "start": "2026-12-28T23:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Canada",
@@ -1197,7 +259,7 @@
    "league": "NHL",
    "title": "Detroit Red Wings vs Buffalo Sabres",
    "start": "2026-12-29T00:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Buffalo Sabres",
@@ -1317,7 +379,7 @@
    "league": "NHL",
    "title": "Nashville Predators vs Florida Panthers",
    "start": "2026-12-29T00:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Florida Panthers",
@@ -1431,7 +493,7 @@
    "league": "NHL",
    "title": "Edmonton Oilers vs Washington Capitals",
    "start": "2026-12-29T00:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Washington Capitals",
@@ -1554,7 +616,7 @@
    "league": "NHL",
    "title": "Tampa Bay Lightning vs Carolina Hurricanes",
    "start": "2026-12-29T00:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Carolina Hurricanes",
@@ -1668,7 +730,7 @@
    "league": "NHL",
    "title": "San Jose Sharks vs Winnipeg Jets",
    "start": "2026-12-29T00:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Winnipeg Jets",
@@ -1782,7 +844,7 @@
    "league": "NBA",
    "title": "New Orleans Pelicans vs Toronto Raptors",
    "start": "2026-12-29T00:30:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Toronto Raptors",
@@ -1805,7 +867,7 @@
    "league": "NBA",
    "title": "Cleveland Cavaliers vs Boston Celtics",
    "start": "2026-12-29T01:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Boston Celtics",
@@ -1828,7 +890,7 @@
    "league": "NFL",
    "title": "New York Giants vs Detroit Lions",
    "start": "2026-12-29T01:15:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Detroit Lions",
@@ -1851,7 +913,7 @@
    "league": "NBA",
    "title": "Golden State Warriors vs Phoenix Suns",
    "start": "2026-12-29T02:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Phoenix Suns",
@@ -4418,6 +3480,96 @@
    ],
    "broadcasters": [
     {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL Buffalo vs Florida @ Dec 30 7 00 PM Sportsnet + 30"
+    },
+    {
      "name": "US MSG"
     },
     {
@@ -4470,6 +3622,96 @@
     }
    ],
    "broadcasters": [
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL Edmonton vs Boston @ Dec 30 7 30 PM Sportsnet + 30"
+    },
     {
      "name": "US NESN"
     },
@@ -4596,6 +3838,96 @@
    ],
    "broadcasters": [
     {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL Seattle vs Vancouver @ Dec 30 9 30 PM Sportsnet + 30"
+    },
+    {
      "name": "CA SPORTSNET PACIFIC"
     },
     {
@@ -4628,6 +3960,96 @@
     }
    ],
    "broadcasters": [
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL Toronto vs Los Angeles @ Dec 30 10 00 PM Sportsnet + 30"
+    },
     {
      "name": "CA SPORTSNET ONTARIO"
     },
@@ -8124,6 +7546,98 @@
    "broadcasters": []
   },
   {
+   "id": "espn-401882756",
+   "sport": "Soccer",
+   "league": "La Liga",
+   "title": "Alavés vs Real Betis",
+   "start": "2027-01-04T20:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Real Betis",
+     "id": "La Liga-244",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
+    },
+    {
+     "name": "Alavés",
+     "id": "La Liga-96",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
+   "id": "espn-401885400",
+   "sport": "Soccer",
+   "league": "Primeira Liga",
+   "title": "Maritimo vs Estoril",
+   "start": "2027-01-04T20:15:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Estoril",
+     "id": "Primeira Liga-12216",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png"
+    },
+    {
+     "name": "Maritimo",
+     "id": "Primeira Liga-552",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
+   "id": "espn-401910259",
+   "sport": "Basketball",
+   "league": "NBA",
+   "title": "Chicago Bulls vs Indiana Pacers",
+   "start": "2027-01-05T00:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Indiana Pacers",
+     "id": "NBA-11",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+    },
+    {
+     "name": "Chicago Bulls",
+     "id": "NBA-4",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
+   "id": "espn-401910260",
+   "sport": "Basketball",
+   "league": "NBA",
+   "title": "Atlanta Hawks vs Philadelphia 76ers",
+   "start": "2027-01-05T00:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Philadelphia 76ers",
+     "id": "NBA-20",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+    },
+    {
+     "name": "Atlanta Hawks",
+     "id": "NBA-1",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
    "id": "2026020674",
    "sport": "Ice hockey",
    "league": "NHL",
@@ -8233,6 +7747,52 @@
    "broadcasters": []
   },
   {
+   "id": "espn-401910261",
+   "sport": "Basketball",
+   "league": "NBA",
+   "title": "Dallas Mavericks vs New Orleans Pelicans",
+   "start": "2027-01-05T01:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "New Orleans Pelicans",
+     "id": "NBA-3",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+    },
+    {
+     "name": "Dallas Mavericks",
+     "id": "NBA-6",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
+   "id": "espn-401873171",
+   "sport": "American football",
+   "league": "NFL",
+   "title": "Houston Texans vs Green Bay Packers",
+   "start": "2027-01-05T01:15:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Green Bay Packers",
+     "id": "NFL-9",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
+    },
+    {
+     "name": "Houston Texans",
+     "id": "NFL-34",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
    "id": "2026020678",
    "sport": "Ice hockey",
    "league": "NHL",
@@ -8251,6 +7811,52 @@
      "id": "VGK",
      "role": "away",
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
+   "id": "espn-401910262",
+   "sport": "Basketball",
+   "league": "NBA",
+   "title": "Boston Celtics vs Phoenix Suns",
+   "start": "2027-01-05T02:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Phoenix Suns",
+     "id": "NBA-21",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+    },
+    {
+     "name": "Boston Celtics",
+     "id": "NBA-2",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
+   "id": "espn-401910263",
+   "sport": "Basketball",
+   "league": "NBA",
+   "title": "Brooklyn Nets vs Utah Jazz",
+   "start": "2027-01-05T02:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Utah Jazz",
+     "id": "NBA-26",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+    },
+    {
+     "name": "Brooklyn Nets",
+     "id": "NBA-17",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
     }
    ],
    "broadcasters": []
@@ -8310,6 +7916,29 @@
      "name": "TV MSG SPORTSNET ᴿᴬᵂ"
     }
    ]
+  },
+  {
+   "id": "espn-401910264",
+   "sport": "Basketball",
+   "league": "NBA",
+   "title": "New York Knicks vs Portland Trail Blazers",
+   "start": "2027-01-05T03:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Portland Trail Blazers",
+     "id": "NBA-22",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+    },
+    {
+     "name": "New York Knicks",
+     "id": "NBA-18",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+    }
+   ],
+   "broadcasters": []
   },
   {
    "id": "2026020681",
@@ -11445,6 +11074,180 @@
     }
    ],
    "broadcasters": []
+  },
+  {
+   "id": "2026020772",
+   "sport": "Ice hockey",
+   "league": "NHL",
+   "title": "Minnesota Wild vs Detroit Red Wings",
+   "start": "2027-01-17T22:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Detroit Red Wings",
+     "id": "DET",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
+    },
+    {
+     "name": "Minnesota Wild",
+     "id": "MIN",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
+    }
+   ],
+   "broadcasters": [
+    {
+     "name": "TVA SPORTS"
+    },
+    {
+     "name": "CA TVA SPORTS"
+    },
+    {
+     "name": "CA FR TVA SPORTS"
+    }
+   ]
+  },
+  {
+   "id": "2026020773",
+   "sport": "Ice hockey",
+   "league": "NHL",
+   "title": "Dallas Stars vs New York Rangers",
+   "start": "2027-01-17T23:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "New York Rangers",
+     "id": "NYR",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
+    },
+    {
+     "name": "Dallas Stars",
+     "id": "DAL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
+    }
+   ],
+   "broadcasters": [
+    {
+     "name": "US MSG"
+    },
+    {
+     "name": "MSG"
+    },
+    {
+     "name": "TV MSG 1 ᴿᴬᵂ"
+    }
+   ]
+  },
+  {
+   "id": "2026020774",
+   "sport": "Ice hockey",
+   "league": "NHL",
+   "title": "Vegas Golden Knights vs Carolina Hurricanes",
+   "start": "2027-01-17T23:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Carolina Hurricanes",
+     "id": "CAR",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
+    },
+    {
+     "name": "Vegas Golden Knights",
+     "id": "VGK",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
+    }
+   ],
+   "broadcasters": [
+    {
+     "name": "PRIME SPORTSNET EAST ᴿᴬᵂ"
+    },
+    {
+     "name": "CA SPORTSNET 360"
+    },
+    {
+     "name": "US NHL NETWORK"
+    },
+    {
+     "name": "PRIME SPORTSNET ONTARIO ᴿᴬᵂ"
+    },
+    {
+     "name": "CA EN SPORTSNET 360"
+    },
+    {
+     "name": "NHL NETWORK ᴿᴬᵂ"
+    },
+    {
+     "name": "CA SPORTSNET EAST"
+    },
+    {
+     "name": "PRIME SPORTSNET 360 ᴿᴬᵂ"
+    },
+    {
+     "name": "TV NHL NETWORK ᴿᴬᵂ"
+    },
+    {
+     "name": "CA SPORTSNET ONTARIO"
+    }
+   ]
+  },
+  {
+   "id": "2026020775",
+   "sport": "Ice hockey",
+   "league": "NHL",
+   "title": "Winnipeg Jets vs Edmonton Oilers",
+   "start": "2027-01-18T00:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Edmonton Oilers",
+     "id": "EDM",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
+    },
+    {
+     "name": "Winnipeg Jets",
+     "id": "WPG",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
+    }
+   ],
+   "broadcasters": [
+    {
+     "name": "TVA SPORTS"
+    },
+    {
+     "name": "CA SPORTSNET WEST"
+    },
+    {
+     "name": "CA EN TSN 3"
+    },
+    {
+     "name": "CA TVA SPORTS"
+    },
+    {
+     "name": "CA EN SPORTSNET WEST"
+    },
+    {
+     "name": "CA TSN 3"
+    },
+    {
+     "name": "CA FR TVA SPORTS"
+    },
+    {
+     "name": "PRIME SPORTSNET WEST ᴿᴬᵂ"
+    },
+    {
+     "name": "TSN 3 ᴿᴬᵂ"
+    },
+    {
+     "name": "TSN JETS CA"
+    }
+   ]
   }
  ]
 }
