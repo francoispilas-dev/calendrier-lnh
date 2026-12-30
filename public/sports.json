@@ -1,66 +1,6 @@
 {
- "updatedAt": "2026-12-30T02:46:39Z",
+ "updatedAt": "2026-12-30T10:56:02Z",
  "events": [
-  {
-   "id": "iihf-202612282300-calv",
-   "sport": "Ice hockey",
-   "league": "Mondial junior",
-   "title": "Canada vs Latvia",
-   "start": "2026-12-28T23:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Canada",
-     "id": "IIHF-ca",
-     "role": "home",
-     "logo": "https://flagcdn.com/w160/ca.png"
-    },
-    {
-     "name": "Latvia",
-     "id": "IIHF-lv",
-     "role": "away",
-     "logo": "https://flagcdn.com/w160/lv.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "CA EN TSN 1"
-    },
-    {
-     "name": "CA EN TSN 4"
-    },
-    {
-     "name": "CA EN TSN 5"
-    },
-    {
-     "name": "CA TSN 1"
-    },
-    {
-     "name": "CA TSN 4"
-    },
-    {
-     "name": "CA TSN 5"
-    },
-    {
-     "name": "TSN 1 ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN 4 ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN 5 ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN WEST CA"
-    },
-    {
-     "name": "TSN LEAFS CA"
-    },
-    {
-     "name": "TSN SENATORS CA"
-    }
-   ]
-  },
   {
    "id": "espn-401879666",
    "sport": "Soccer",
@@ -661,96 +601,6 @@
    ],
    "broadcasters": [
     {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL Columbus vs Montreal @ Dec 29 7 00 PM Sportsnet + 30"
-    },
-    {
      "name": "CA RDS"
     },
     {
@@ -799,96 +649,6 @@
    ],
    "broadcasters": [
     {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL Dallas vs Ottawa @ Dec 29 7 00 PM Sportsnet + 30"
-    },
-    {
      "name": "CA RDS INFO"
     },
     {
@@ -917,7 +677,7 @@
    "league": "NHL",
    "title": "Nashville Predators vs Tampa Bay Lightning",
    "start": "2026-12-30T00:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Tampa Bay Lightning",
@@ -932,98 +692,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
     }
    ],
-   "broadcasters": [
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL Nashville vs Tampa Bay @ Dec 29 7 00 PM Sportsnet + 30"
-    }
-   ]
+   "broadcasters": []
   },
   {
    "id": "2026020629",
@@ -1031,7 +700,7 @@
    "league": "NHL",
    "title": "Detroit Red Wings vs New York Rangers",
    "start": "2026-12-30T00:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "New York Rangers",
@@ -1047,96 +716,6 @@
     }
    ],
    "broadcasters": [
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL Detroit vs New York @ Dec 29 7 00 PM Sportsnet + 30"
-    },
     {
      "name": "US MSG"
     },
@@ -1170,96 +749,6 @@
     }
    ],
    "broadcasters": [
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL Carolina vs Pittsburgh @ Dec 29 7 00 PM Sportsnet + 30"
-    },
     {
      "name": "PRIME SPORTSNET EAST ᴿᴬᵂ"
     },
@@ -1349,7 +838,7 @@
    "league": "NHL",
    "title": "Vegas Golden Knights vs Chicago Blackhawks",
    "start": "2026-12-30T01:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Chicago Blackhawks",
@@ -1364,98 +853,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
     }
    ],
-   "broadcasters": [
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL Vegas vs Chicago @ Dec 29 8 00 PM Sportsnet + 30"
-    }
-   ]
+   "broadcasters": []
   },
   {
    "id": "2026020632",
@@ -1463,7 +861,7 @@
    "league": "NHL",
    "title": "San Jose Sharks vs Calgary Flames",
    "start": "2026-12-30T01:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Calgary Flames",
@@ -1479,96 +877,6 @@
     }
    ],
    "broadcasters": [
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL San Jose vs Calgary @ Dec 29 8 00 PM Sportsnet + 30"
-    },
     {
      "name": "CA SPORTSNET WEST"
     },
@@ -1586,7 +894,7 @@
    "league": "NBA",
    "title": "Miami Heat vs Dallas Mavericks",
    "start": "2026-12-30T01:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Dallas Mavericks",
@@ -1609,7 +917,7 @@
    "league": "NBA",
    "title": "San Antonio Spurs vs Memphis Grizzlies",
    "start": "2026-12-30T01:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Memphis Grizzlies",
@@ -1632,7 +940,7 @@
    "league": "NBA",
    "title": "Milwaukee Bucks vs Oklahoma City Thunder",
    "start": "2026-12-30T01:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Oklahoma City Thunder",
@@ -1650,72 +958,12 @@
    "broadcasters": []
   },
   {
-   "id": "iihf-202612300130-sede",
-   "sport": "Ice hockey",
-   "league": "Mondial junior",
-   "title": "Sweden vs Germany",
-   "start": "2026-12-30T01:30:00Z",
-   "status": "scheduled",
-   "teams": [
-    {
-     "name": "Sweden",
-     "id": "IIHF-se",
-     "role": "home",
-     "logo": "https://flagcdn.com/w160/se.png"
-    },
-    {
-     "name": "Germany",
-     "id": "IIHF-de",
-     "role": "away",
-     "logo": "https://flagcdn.com/w160/de.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "CA RDS 2"
-    },
-    {
-     "name": "CA EN TSN 3"
-    },
-    {
-     "name": "CA EN TSN 4"
-    },
-    {
-     "name": "CA FR RDS 2"
-    },
-    {
-     "name": "CA TSN 3"
-    },
-    {
-     "name": "CA TSN 4"
-    },
-    {
-     "name": "RDS 2"
-    },
-    {
-     "name": "TSN 3 ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN 4 ᴿᴬᵂ"
-    },
-    {
-     "name": "PRIME RDS 2 ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN JETS CA"
-    },
-    {
-     "name": "TSN LEAFS CA"
-    }
-   ]
-  },
-  {
    "id": "2026020633",
    "sport": "Ice hockey",
    "league": "NHL",
    "title": "St. Louis Blues vs Colorado Avalanche",
    "start": "2026-12-30T02:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Colorado Avalanche",
@@ -1730,98 +978,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
     }
    ],
-   "broadcasters": [
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL St. Louis vs Colorado @ Dec 29 9 00 PM Sportsnet + 30"
-    }
-   ]
+   "broadcasters": []
   },
   {
    "id": "2026020634",
@@ -1829,7 +986,7 @@
    "league": "NHL",
    "title": "New Jersey Devils vs Utah Mammoth",
    "start": "2026-12-30T02:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Utah Mammoth",
@@ -1845,96 +1002,6 @@
     }
    ],
    "broadcasters": [
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL New Jersey vs Utah @ Dec 29 9 00 PM Sportsnet + 30"
-    },
     {
      "name": "MSGSN ᴴᴰ"
     },
@@ -1952,7 +1019,7 @@
    "league": "Mondial junior",
    "title": "Sweden vs Germany",
    "start": "2026-12-30T02:30:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Sweden",
@@ -2012,7 +1079,7 @@
    "league": "NHL",
    "title": "Philadelphia Flyers vs Seattle Kraken",
    "start": "2026-12-30T02:40:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Seattle Kraken",
@@ -2027,98 +1094,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
     }
    ],
-   "broadcasters": [
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL Philadelphia vs Seattle @ Dec 29 9 40 PM Sportsnet + 30"
-    }
-   ]
+   "broadcasters": []
   },
   {
    "id": "2026020636",
@@ -2126,7 +1102,7 @@
    "league": "NHL",
    "title": "Toronto Maple Leafs vs Anaheim Ducks",
    "start": "2026-12-30T03:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Anaheim Ducks",
@@ -2261,7 +1237,7 @@
    "league": "NBA",
    "title": "Brooklyn Nets vs Portland Trail Blazers",
    "start": "2026-12-30T03:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Portland Trail Blazers",
@@ -2284,7 +1260,7 @@
    "league": "NBA",
    "title": "Philadelphia 76ers vs Sacramento Kings",
    "start": "2026-12-30T03:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Sacramento Kings",
@@ -2307,7 +1283,7 @@
    "league": "NBA",
    "title": "Houston Rockets vs Los Angeles Lakers",
    "start": "2026-12-30T03:30:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Los Angeles Lakers",
