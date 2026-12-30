@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T10:56:02Z",
+ "updatedAt": "2026-12-30T18:32:51Z",
  "events": [
   {
    "id": "espn-401879666",
@@ -47,46 +47,16 @@
    ],
    "broadcasters": [
     {
-     "name": "CA RDS"
-    },
-    {
-     "name": "CA EN TSN 1"
-    },
-    {
-     "name": "CA EN TSN 3"
-    },
-    {
      "name": "CA EN TSN 4"
-    },
-    {
-     "name": "CA FR RDS"
-    },
-    {
-     "name": "CA TSN 1"
-    },
-    {
-     "name": "CA TSN 3"
     },
     {
      "name": "CA TSN 4"
     },
     {
-     "name": "RDS"
-    },
-    {
-     "name": "TSN 1 ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN 3 ᴿᴬᵂ"
-    },
-    {
      "name": "TSN 4 ᴿᴬᵂ"
     },
     {
-     "name": "PRIME RDS ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN WEST CA"
+     "name": "TSN LEAFS CA"
     }
    ]
   },
@@ -434,66 +404,6 @@
     }
    ],
    "broadcasters": []
-  },
-  {
-   "id": "iihf-202612292030-fius",
-   "sport": "Ice hockey",
-   "league": "Mondial junior",
-   "title": "Finland vs United States",
-   "start": "2026-12-29T20:30:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Finland",
-     "id": "IIHF-fi",
-     "role": "home",
-     "logo": "https://flagcdn.com/w160/fi.png"
-    },
-    {
-     "name": "United States",
-     "id": "IIHF-us",
-     "role": "away",
-     "logo": "https://flagcdn.com/w160/us.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "CA RDS"
-    },
-    {
-     "name": "CA EN TSN 3"
-    },
-    {
-     "name": "CA EN TSN 5"
-    },
-    {
-     "name": "CA FR RDS"
-    },
-    {
-     "name": "CA TSN 3"
-    },
-    {
-     "name": "CA TSN 5"
-    },
-    {
-     "name": "RDS"
-    },
-    {
-     "name": "TSN 3 ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN 5 ᴿᴬᵂ"
-    },
-    {
-     "name": "PRIME RDS ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN JETS CA"
-    },
-    {
-     "name": "TSN SENATORS CA"
-    }
-   ]
   },
   {
    "id": "espn-401885350",
@@ -1014,66 +924,6 @@
    ]
   },
   {
-   "id": "iihf-202612300230-sede",
-   "sport": "Ice hockey",
-   "league": "Mondial junior",
-   "title": "Sweden vs Germany",
-   "start": "2026-12-30T02:30:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Sweden",
-     "id": "IIHF-se",
-     "role": "home",
-     "logo": "https://flagcdn.com/w160/se.png"
-    },
-    {
-     "name": "Germany",
-     "id": "IIHF-de",
-     "role": "away",
-     "logo": "https://flagcdn.com/w160/de.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "CA EN TSN 1"
-    },
-    {
-     "name": "CA EN TSN 4"
-    },
-    {
-     "name": "CA EN TSN 5"
-    },
-    {
-     "name": "CA TSN 1"
-    },
-    {
-     "name": "CA TSN 4"
-    },
-    {
-     "name": "CA TSN 5"
-    },
-    {
-     "name": "TSN 1 ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN 4 ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN 5 ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN WEST CA"
-    },
-    {
-     "name": "TSN LEAFS CA"
-    },
-    {
-     "name": "TSN SENATORS CA"
-    }
-   ]
-  },
-  {
    "id": "2026020635",
    "sport": "Ice hockey",
    "league": "NHL",
@@ -1118,96 +968,6 @@
     }
    ],
    "broadcasters": [
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL Toronto vs Anaheim @ Dec 29 10 00 PM Sportsnet + 30"
-    },
     {
      "name": "TVA SPORTS"
     },
@@ -3146,6 +2906,51 @@
    "broadcasters": []
   },
   {
+   "id": "iihf-202612312030-fisk",
+   "sport": "Ice hockey",
+   "league": "Mondial junior",
+   "title": "Finland vs Slovakia",
+   "start": "2026-12-31T20:30:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Finland",
+     "id": "IIHF-fi",
+     "role": "home",
+     "logo": "https://flagcdn.com/w160/fi.png"
+    },
+    {
+     "name": "Slovakia",
+     "id": "IIHF-sk",
+     "role": "away",
+     "logo": "https://flagcdn.com/w160/sk.png"
+    }
+   ],
+   "broadcasters": [
+    {
+     "name": "CA RDS INFO"
+    },
+    {
+     "name": "CA EN TSN 3"
+    },
+    {
+     "name": "CA FR RDS INFO"
+    },
+    {
+     "name": "CA TSN 3"
+    },
+    {
+     "name": "RDS INFO"
+    },
+    {
+     "name": "TSN 3 ᴿᴬᵂ"
+    },
+    {
+     "name": "TSN JETS CA"
+    }
+   ]
+  },
+  {
    "id": "espn-401910230",
    "sport": "Basketball",
    "league": "NBA",
@@ -3167,6 +2972,42 @@
     }
    ],
    "broadcasters": []
+  },
+  {
+   "id": "iihf-202612312130-fisk",
+   "sport": "Ice hockey",
+   "league": "Mondial junior",
+   "title": "Finland vs Slovakia",
+   "start": "2026-12-31T21:30:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Finland",
+     "id": "IIHF-fi",
+     "role": "home",
+     "logo": "https://flagcdn.com/w160/fi.png"
+    },
+    {
+     "name": "Slovakia",
+     "id": "IIHF-sk",
+     "role": "away",
+     "logo": "https://flagcdn.com/w160/sk.png"
+    }
+   ],
+   "broadcasters": [
+    {
+     "name": "CA EN TSN 5"
+    },
+    {
+     "name": "CA TSN 5"
+    },
+    {
+     "name": "TSN 5 ᴿᴬᵂ"
+    },
+    {
+     "name": "TSN SENATORS CA"
+    }
+   ]
   },
   {
    "id": "2026020647",
@@ -3589,6 +3430,54 @@
     }
    ],
    "broadcasters": []
+  },
+  {
+   "id": "iihf-202701010130-usse",
+   "sport": "Ice hockey",
+   "league": "Mondial junior",
+   "title": "United States vs Sweden",
+   "start": "2027-01-01T01:30:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "United States",
+     "id": "IIHF-us",
+     "role": "home",
+     "logo": "https://flagcdn.com/w160/us.png"
+    },
+    {
+     "name": "Sweden",
+     "id": "IIHF-se",
+     "role": "away",
+     "logo": "https://flagcdn.com/w160/se.png"
+    }
+   ],
+   "broadcasters": [
+    {
+     "name": "CA RDS"
+    },
+    {
+     "name": "CA EN TSN 2"
+    },
+    {
+     "name": "CA FR RDS"
+    },
+    {
+     "name": "CA TSN 2"
+    },
+    {
+     "name": "RDS"
+    },
+    {
+     "name": "TSN 2 ᴿᴬᵂ"
+    },
+    {
+     "name": "PRIME RDS ᴿᴬᵂ"
+    },
+    {
+     "name": "TSN 2 CA"
+    }
+   ]
   },
   {
    "id": "2026020649",
