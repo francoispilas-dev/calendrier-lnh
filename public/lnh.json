@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T16:30:32Z",
+ "updatedAt": "2026-12-31T22:42:46Z",
  "events": [
   {
    "id": "2026020637",
@@ -169,7 +169,7 @@
    "league": "NHL",
    "title": "Pittsburgh Penguins vs Ottawa Senators",
    "start": "2026-12-31T19:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Ottawa Senators",
@@ -307,7 +307,7 @@
    "league": "NHL",
    "title": "Carolina Hurricanes vs Detroit Red Wings",
    "start": "2026-12-31T19:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Detroit Red Wings",
@@ -421,7 +421,7 @@
    "league": "NHL",
    "title": "Montreal Canadiens vs Tampa Bay Lightning",
    "start": "2026-12-31T19:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Tampa Bay Lightning",
@@ -559,7 +559,7 @@
    "league": "NHL",
    "title": "Washington Capitals vs Columbus Blue Jackets",
    "start": "2026-12-31T19:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Columbus Blue Jackets",
@@ -673,7 +673,7 @@
    "league": "NHL",
    "title": "St. Louis Blues vs Vegas Golden Knights",
    "start": "2026-12-31T20:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Vegas Golden Knights",
@@ -1860,6 +1860,96 @@
    ],
    "broadcasters": [
     {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL Montreal vs Florida @ Jan 2 1 00 PM Sportsnet + 30"
+    },
+    {
      "name": "TVA SPORTS"
     },
     {
@@ -1904,6 +1994,96 @@
     }
    ],
    "broadcasters": [
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL Edmonton vs Detroit @ Jan 2 3 30 PM Sportsnet + 30"
+    },
     {
      "name": "PRIME SPORTSNET EAST ᴿᴬᵂ"
     },
