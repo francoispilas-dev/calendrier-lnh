@@ -1,490 +1,6 @@
 {
- "updatedAt": "2026-12-31T22:42:46Z",
+ "updatedAt": "2027-01-01T03:51:13Z",
  "events": [
-  {
-   "id": "espn-401878730",
-   "sport": "Soccer",
-   "league": "Premier League",
-   "title": "Brentford vs Coventry City",
-   "start": "2026-12-30T19:30:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Coventry City",
-     "id": "Premier League-388",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
-    },
-    {
-     "name": "Brentford",
-     "id": "Premier League-337",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401879187",
-   "sport": "Soccer",
-   "league": "Premier League",
-   "title": "Nottingham Forest vs Newcastle United",
-   "start": "2026-12-30T19:30:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Newcastle United",
-     "id": "Premier League-361",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
-    },
-    {
-     "name": "Nottingham Forest",
-     "id": "Premier League-393",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401879188",
-   "sport": "Soccer",
-   "league": "Premier League",
-   "title": "Sunderland vs Manchester United",
-   "start": "2026-12-30T19:30:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Manchester United",
-     "id": "Premier League-360",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
-    },
-    {
-     "name": "Sunderland",
-     "id": "Premier League-366",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401879191",
-   "sport": "Soccer",
-   "league": "Premier League",
-   "title": "Arsenal vs Fulham",
-   "start": "2026-12-30T19:30:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Fulham",
-     "id": "Premier League-370",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
-    },
-    {
-     "name": "Arsenal",
-     "id": "Premier League-359",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401879193",
-   "sport": "Soccer",
-   "league": "Premier League",
-   "title": "AFC Bournemouth vs Crystal Palace",
-   "start": "2026-12-30T19:30:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Crystal Palace",
-     "id": "Premier League-384",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
-    },
-    {
-     "name": "AFC Bournemouth",
-     "id": "Premier League-349",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401879189",
-   "sport": "Soccer",
-   "league": "Premier League",
-   "title": "Chelsea vs Ipswich Town",
-   "start": "2026-12-30T20:15:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Ipswich Town",
-     "id": "Premier League-373",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
-    },
-    {
-     "name": "Chelsea",
-     "id": "Premier League-363",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401879194",
-   "sport": "Soccer",
-   "league": "Premier League",
-   "title": "Liverpool vs Aston Villa",
-   "start": "2026-12-30T20:15:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Aston Villa",
-     "id": "Premier League-362",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
-    },
-    {
-     "name": "Liverpool",
-     "id": "Premier League-364",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401885356",
-   "sport": "Soccer",
-   "league": "Primeira Liga",
-   "title": "Alverca vs Estoril",
-   "start": "2026-12-30T20:15:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Estoril",
-     "id": "Primeira Liga-12216",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png"
-    },
-    {
-     "name": "Alverca",
-     "id": "Primeira Liga-21613",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "2026020637",
-   "sport": "Ice hockey",
-   "league": "NHL",
-   "title": "Washington Capitals vs New York Islanders",
-   "start": "2026-12-30T21:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "New York Islanders",
-     "id": "NYI",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
-    },
-    {
-     "name": "Washington Capitals",
-     "id": "WSH",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "MSGSN ᴴᴰ"
-    },
-    {
-     "name": "MSG SPORTSNET ᴿᴬᵂ"
-    },
-    {
-     "name": "TV MSG SPORTSNET ᴿᴬᵂ"
-    }
-   ]
-  },
-  {
-   "id": "2026020638",
-   "sport": "Ice hockey",
-   "league": "NHL",
-   "title": "Buffalo Sabres vs Florida Panthers",
-   "start": "2026-12-31T00:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Florida Panthers",
-     "id": "FLA",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
-    },
-    {
-     "name": "Buffalo Sabres",
-     "id": "BUF",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "US MSG"
-    },
-    {
-     "name": "MSG"
-    }
-   ]
-  },
-  {
-   "id": "espn-401910220",
-   "sport": "Basketball",
-   "league": "NBA",
-   "title": "New Orleans Pelicans vs Detroit Pistons",
-   "start": "2026-12-31T00:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Detroit Pistons",
-     "id": "NBA-8",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
-    },
-    {
-     "name": "New Orleans Pelicans",
-     "id": "NBA-3",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "2026020639",
-   "sport": "Ice hockey",
-   "league": "NHL",
-   "title": "Edmonton Oilers vs Boston Bruins",
-   "start": "2026-12-31T00:30:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Boston Bruins",
-     "id": "BOS",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
-    },
-    {
-     "name": "Edmonton Oilers",
-     "id": "EDM",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "US NESN"
-    },
-    {
-     "name": "NESN"
-    },
-    {
-     "name": "NESN BOSTON"
-    }
-   ]
-  },
-  {
-   "id": "espn-401910221",
-   "sport": "Basketball",
-   "league": "NBA",
-   "title": "Washington Wizards vs Toronto Raptors",
-   "start": "2026-12-31T00:30:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Toronto Raptors",
-     "id": "NBA-28",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
-    },
-    {
-     "name": "Washington Wizards",
-     "id": "NBA-27",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401910222",
-   "sport": "Basketball",
-   "league": "NBA",
-   "title": "Boston Celtics vs Chicago Bulls",
-   "start": "2026-12-31T01:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Chicago Bulls",
-     "id": "NBA-4",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
-    },
-    {
-     "name": "Boston Celtics",
-     "id": "NBA-2",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401910223",
-   "sport": "Basketball",
-   "league": "NBA",
-   "title": "Philadelphia 76ers vs Phoenix Suns",
-   "start": "2026-12-31T02:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Phoenix Suns",
-     "id": "NBA-21",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
-    },
-    {
-     "name": "Philadelphia 76ers",
-     "id": "NBA-20",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "espn-401910224",
-   "sport": "Basketball",
-   "league": "NBA",
-   "title": "New York Knicks vs Utah Jazz",
-   "start": "2026-12-31T02:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Utah Jazz",
-     "id": "NBA-26",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
-    },
-    {
-     "name": "New York Knicks",
-     "id": "NBA-18",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
-    }
-   ],
-   "broadcasters": []
-  },
-  {
-   "id": "2026020640",
-   "sport": "Ice hockey",
-   "league": "NHL",
-   "title": "Seattle Kraken vs Vancouver Canucks",
-   "start": "2026-12-31T02:30:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Vancouver Canucks",
-     "id": "VAN",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
-    },
-    {
-     "name": "Seattle Kraken",
-     "id": "SEA",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "CA SPORTSNET PACIFIC"
-    },
-    {
-     "name": "CA EN SPORTSNET PACIFIC"
-    },
-    {
-     "name": "PRIME SPORTSNET PACIFIC ᴿᴬᵂ"
-    }
-   ]
-  },
-  {
-   "id": "2026020641",
-   "sport": "Ice hockey",
-   "league": "NHL",
-   "title": "Toronto Maple Leafs vs Los Angeles Kings",
-   "start": "2026-12-31T03:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Los Angeles Kings",
-     "id": "LAK",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
-    },
-    {
-     "name": "Toronto Maple Leafs",
-     "id": "TOR",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "CA SPORTSNET ONTARIO"
-    },
-    {
-     "name": "CA EN SPORTSNET ONTARIO"
-    },
-    {
-     "name": "PRIME SPORTSNET ONTARIO ᴿᴬᵂ"
-    }
-   ]
-  },
-  {
-   "id": "espn-401910225",
-   "sport": "Basketball",
-   "league": "NBA",
-   "title": "Houston Rockets vs Golden State Warriors",
-   "start": "2026-12-31T03:00:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Golden State Warriors",
-     "id": "NBA-9",
-     "role": "home",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
-    },
-    {
-     "name": "Houston Rockets",
-     "id": "NBA-10",
-     "role": "away",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
-    }
-   ],
-   "broadcasters": []
-  },
   {
    "id": "espn-401910226",
    "sport": "Basketball",
@@ -588,96 +104,6 @@
    ],
    "broadcasters": [
     {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL Pittsburgh vs Ottawa @ Dec 31 2 00 PM Sportsnet + 30"
-    },
-    {
      "name": "CA RDS 2"
     },
     {
@@ -724,98 +150,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
     }
    ],
-   "broadcasters": [
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL Carolina vs Detroit @ Dec 31 2 00 PM Sportsnet + 30"
-    }
-   ]
+   "broadcasters": []
   },
   {
    "id": "2026020644",
@@ -839,96 +174,6 @@
     }
    ],
    "broadcasters": [
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL Montreal vs Tampa Bay @ Dec 31 2 00 PM Sportsnet + 30"
-    },
     {
      "name": "CA RDS"
     },
@@ -976,98 +221,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
     }
    ],
-   "broadcasters": [
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 01"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 02"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 03"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 04"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 05"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 06"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 07"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 08"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 09"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 10"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 11"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 12"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 13"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 14"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 15"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 16"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 17"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 18"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 19"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 20"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 21"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 22"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 23"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 24"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 25"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 26"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 27"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 28"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 29"
-    },
-    {
-     "name": "NHL Washington vs Columbus @ Dec 31 2 00 PM Sportsnet + 30"
-    }
-   ]
+   "broadcasters": []
   },
   {
    "id": "2026020646",
@@ -1270,7 +424,7 @@
    "league": "Mondial junior",
    "title": "Finland vs Slovakia",
    "start": "2026-12-31T20:30:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Finland",
@@ -1315,7 +469,7 @@
    "league": "NBA",
    "title": "Denver Nuggets vs Minnesota Timberwolves",
    "start": "2026-12-31T21:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
@@ -1338,7 +492,7 @@
    "league": "Mondial junior",
    "title": "Finland vs Slovakia",
    "start": "2026-12-31T21:30:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Finland",
@@ -1374,7 +528,7 @@
    "league": "NHL",
    "title": "Colorado Avalanche vs Utah Mammoth",
    "start": "2026-12-31T23:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Utah Mammoth",
@@ -1509,7 +663,7 @@
    "league": "NBA",
    "title": "Brooklyn Nets vs Sacramento Kings",
    "start": "2026-12-31T23:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Sacramento Kings",
@@ -1532,7 +686,7 @@
    "league": "Mondial junior",
    "title": "Czechia vs Canada",
    "start": "2026-12-31T23:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Czechia",
@@ -1592,7 +746,7 @@
    "league": "NHL",
    "title": "Winnipeg Jets vs Calgary Flames",
    "start": "2027-01-01T01:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Calgary Flames",
@@ -1727,7 +881,7 @@
    "league": "NBA",
    "title": "Los Angeles Lakers vs New Orleans Pelicans",
    "start": "2027-01-01T01:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "New Orleans Pelicans",
@@ -1750,7 +904,7 @@
    "league": "NBA",
    "title": "Miami Heat vs Oklahoma City Thunder",
    "start": "2027-01-01T01:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Oklahoma City Thunder",
@@ -3931,6 +3085,96 @@
    ],
    "broadcasters": [
     {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL Buffalo vs Tampa Bay @ Jan 2 7 00 PM Sportsnet + 30"
+    },
+    {
      "name": "US MSG"
     },
     {
@@ -3960,6 +3204,96 @@
     }
    ],
    "broadcasters": [
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL Ottawa vs Washington @ Jan 2 7 00 PM Sportsnet + 30"
+    },
     {
      "name": "TVA SPORTS"
     },
@@ -4001,7 +3335,98 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
     }
    ],
-   "broadcasters": []
+   "broadcasters": [
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL Nashville vs Carolina @ Jan 2 7 00 PM Sportsnet + 30"
+    }
+   ]
   },
   {
    "id": "2026020660",
@@ -4025,6 +3450,96 @@
     }
    ],
    "broadcasters": [
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL Boston vs Columbus @ Jan 2 7 00 PM Sportsnet + 30"
+    },
     {
      "name": "US NESN"
     },
@@ -4057,7 +3572,98 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
     }
    ],
-   "broadcasters": []
+   "broadcasters": [
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL St. Louis vs Minnesota @ Jan 2 7 00 PM Sportsnet + 30"
+    }
+   ]
   },
   {
    "id": "2026020662",
@@ -4081,6 +3687,96 @@
     }
    ],
    "broadcasters": [
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL Calgary vs Winnipeg @ Jan 2 7 00 PM Sportsnet + 30"
+    },
     {
      "name": "CA SPORTSNET WEST"
     },
@@ -4114,6 +3810,96 @@
     }
    ],
    "broadcasters": [
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL Toronto vs San Jose @ Jan 2 7 00 PM Sportsnet + 30"
+    },
     {
      "name": "PRIME SPORTSNET EAST ᴿᴬᵂ"
     },
@@ -4218,7 +4004,98 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
     }
    ],
-   "broadcasters": []
+   "broadcasters": [
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL Chicago vs Dallas @ Jan 2 8 00 PM Sportsnet + 30"
+    }
+   ]
   },
   {
    "id": "espn-401873158",
@@ -4335,6 +4212,96 @@
    ],
    "broadcasters": [
     {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL New Jersey vs Los Angeles @ Jan 2 9 00 PM Sportsnet + 30"
+    },
+    {
      "name": "US MSG"
     },
     {
@@ -4391,6 +4358,96 @@
    ],
    "broadcasters": [
     {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL Vancouver vs Utah @ Jan 2 10 00 PM Sportsnet + 30"
+    },
+    {
      "name": "PRIME SPORTSNET EAST ᴿᴬᵂ"
     },
     {
@@ -4427,6 +4484,96 @@
    ],
    "broadcasters": [
     {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL Colorado vs Vegas @ Jan 2 10 00 PM Sportsnet + 30"
+    },
+    {
      "name": "TVA SPORTS"
     },
     {
@@ -4459,6 +4606,96 @@
     }
    ],
    "broadcasters": [
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL New York vs Seattle @ Jan 2 10 00 PM Sportsnet + 30"
+    },
     {
      "name": "MSGSN ᴴᴰ"
     },
@@ -7095,6 +7332,75 @@
    "broadcasters": []
   },
   {
+   "id": "espn-401874999",
+   "sport": "Soccer",
+   "league": "Serie A",
+   "title": "Udinese vs Sassuolo",
+   "start": "2027-01-07T17:30:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Sassuolo",
+     "id": "Serie A-3997",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png"
+    },
+    {
+     "name": "Udinese",
+     "id": "Serie A-118",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
+   "id": "espn-401874787",
+   "sport": "Soccer",
+   "league": "Serie A",
+   "title": "Cagliari vs Napoli",
+   "start": "2027-01-07T19:45:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Napoli",
+     "id": "Serie A-114",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
+    },
+    {
+     "name": "Cagliari",
+     "id": "Serie A-2925",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
+   "id": "espn-401879170",
+   "sport": "Soccer",
+   "league": "Premier League",
+   "title": "Newcastle United vs Manchester United",
+   "start": "2027-01-07T20:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Manchester United",
+     "id": "Premier League-360",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+    },
+    {
+     "name": "Newcastle United",
+     "id": "Premier League-361",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
    "id": "2026020694",
    "sport": "Ice hockey",
    "league": "NHL",
@@ -7279,6 +7585,144 @@
    ]
   },
   {
+   "id": "espn-401910279",
+   "sport": "Basketball",
+   "league": "NBA",
+   "title": "Indiana Pacers vs Atlanta Hawks",
+   "start": "2027-01-08T00:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Atlanta Hawks",
+     "id": "NBA-1",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+    },
+    {
+     "name": "Indiana Pacers",
+     "id": "NBA-11",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
+   "id": "espn-401910280",
+   "sport": "Basketball",
+   "league": "NBA",
+   "title": "Denver Nuggets vs Charlotte Hornets",
+   "start": "2027-01-08T00:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Charlotte Hornets",
+     "id": "NBA-30",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+    },
+    {
+     "name": "Denver Nuggets",
+     "id": "NBA-7",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
+   "id": "espn-401910281",
+   "sport": "Basketball",
+   "league": "NBA",
+   "title": "Cleveland Cavaliers vs Orlando Magic",
+   "start": "2027-01-08T00:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Orlando Magic",
+     "id": "NBA-19",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+    },
+    {
+     "name": "Cleveland Cavaliers",
+     "id": "NBA-5",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
+   "id": "espn-401910282",
+   "sport": "Basketball",
+   "league": "NBA",
+   "title": "Oklahoma City Thunder vs Washington Wizards",
+   "start": "2027-01-08T00:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Washington Wizards",
+     "id": "NBA-27",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+    },
+    {
+     "name": "Oklahoma City Thunder",
+     "id": "NBA-25",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
+   "id": "espn-401910283",
+   "sport": "Basketball",
+   "league": "NBA",
+   "title": "Miami Heat vs Brooklyn Nets",
+   "start": "2027-01-08T00:30:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Brooklyn Nets",
+     "id": "NBA-17",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+    },
+    {
+     "name": "Miami Heat",
+     "id": "NBA-14",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
+   "id": "espn-401910284",
+   "sport": "Basketball",
+   "league": "NBA",
+   "title": "Minnesota Timberwolves vs Toronto Raptors",
+   "start": "2027-01-08T00:30:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Toronto Raptors",
+     "id": "NBA-28",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+    },
+    {
+     "name": "Minnesota Timberwolves",
+     "id": "NBA-16",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
    "id": "2026020700",
    "sport": "Ice hockey",
    "league": "NHL",
@@ -7363,6 +7807,75 @@
    ]
   },
   {
+   "id": "espn-401910285",
+   "sport": "Basketball",
+   "league": "NBA",
+   "title": "Portland Trail Blazers vs Dallas Mavericks",
+   "start": "2027-01-08T01:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Dallas Mavericks",
+     "id": "NBA-6",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+    },
+    {
+     "name": "Portland Trail Blazers",
+     "id": "NBA-22",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
+   "id": "espn-401910286",
+   "sport": "Basketball",
+   "league": "NBA",
+   "title": "LA Clippers vs Milwaukee Bucks",
+   "start": "2027-01-08T01:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Milwaukee Bucks",
+     "id": "NBA-15",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+    },
+    {
+     "name": "LA Clippers",
+     "id": "NBA-12",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
+   "id": "espn-401910287",
+   "sport": "Basketball",
+   "league": "NBA",
+   "title": "Memphis Grizzlies vs Houston Rockets",
+   "start": "2027-01-08T01:30:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Houston Rockets",
+     "id": "NBA-10",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+    },
+    {
+     "name": "Memphis Grizzlies",
+     "id": "NBA-29",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
    "id": "2026020702",
    "sport": "Ice hockey",
    "league": "NHL",
@@ -7427,6 +7940,75 @@
      "name": "CA FR TVA SPORTS"
     }
    ]
+  },
+  {
+   "id": "espn-401910288",
+   "sport": "Basketball",
+   "league": "NBA",
+   "title": "Detroit Pistons vs Golden State Warriors",
+   "start": "2027-01-08T03:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Golden State Warriors",
+     "id": "NBA-9",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+    },
+    {
+     "name": "Detroit Pistons",
+     "id": "NBA-8",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
+   "id": "espn-401910289",
+   "sport": "Basketball",
+   "league": "NBA",
+   "title": "Boston Celtics vs Los Angeles Lakers",
+   "start": "2027-01-08T03:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Los Angeles Lakers",
+     "id": "NBA-13",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+    },
+    {
+     "name": "Boston Celtics",
+     "id": "NBA-2",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
+   "id": "espn-401910290",
+   "sport": "Basketball",
+   "league": "NBA",
+   "title": "Chicago Bulls vs Sacramento Kings",
+   "start": "2027-01-08T03:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Sacramento Kings",
+     "id": "NBA-23",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+    },
+    {
+     "name": "Chicago Bulls",
+     "id": "NBA-4",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+    }
+   ],
+   "broadcasters": []
   },
   {
    "id": "2026020704",
@@ -10447,6 +11029,199 @@
     },
     {
      "name": "PRIME SPORTSNET 360 ᴿᴬᵂ"
+    }
+   ]
+  },
+  {
+   "id": "2026020792",
+   "sport": "Ice hockey",
+   "league": "NHL",
+   "title": "Vancouver Canucks vs Nashville Predators",
+   "start": "2027-01-20T19:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Nashville Predators",
+     "id": "NSH",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
+    },
+    {
+     "name": "Vancouver Canucks",
+     "id": "VAN",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
+    }
+   ],
+   "broadcasters": [
+    {
+     "name": "CA SPORTSNET PACIFIC"
+    },
+    {
+     "name": "US NHL NETWORK"
+    },
+    {
+     "name": "CA EN SPORTSNET PACIFIC"
+    },
+    {
+     "name": "NHL NETWORK ᴿᴬᵂ"
+    },
+    {
+     "name": "PRIME SPORTSNET PACIFIC ᴿᴬᵂ"
+    },
+    {
+     "name": "TV NHL NETWORK ᴿᴬᵂ"
+    }
+   ]
+  },
+  {
+   "id": "2026020793",
+   "sport": "Ice hockey",
+   "league": "NHL",
+   "title": "Buffalo Sabres vs New York Islanders",
+   "start": "2027-01-21T00:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "New York Islanders",
+     "id": "NYI",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
+    },
+    {
+     "name": "Buffalo Sabres",
+     "id": "BUF",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
+    }
+   ],
+   "broadcasters": [
+    {
+     "name": "US MSG"
+    },
+    {
+     "name": "MSGSN ᴴᴰ"
+    },
+    {
+     "name": "MSG"
+    },
+    {
+     "name": "MSG SPORTSNET ᴿᴬᵂ"
+    },
+    {
+     "name": "TV MSG SPORTSNET ᴿᴬᵂ"
+    }
+   ]
+  },
+  {
+   "id": "2026020794",
+   "sport": "Ice hockey",
+   "league": "NHL",
+   "title": "Toronto Maple Leafs vs Ottawa Senators",
+   "start": "2027-01-21T00:30:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Ottawa Senators",
+     "id": "OTT",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
+    },
+    {
+     "name": "Toronto Maple Leafs",
+     "id": "TOR",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
+   "id": "2026020796",
+   "sport": "Ice hockey",
+   "league": "NHL",
+   "title": "Dallas Stars vs Chicago Blackhawks",
+   "start": "2027-01-21T00:30:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Chicago Blackhawks",
+     "id": "CHI",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
+    },
+    {
+     "name": "Dallas Stars",
+     "id": "DAL",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
+    }
+   ],
+   "broadcasters": []
+  },
+  {
+   "id": "2026020795",
+   "sport": "Ice hockey",
+   "league": "NHL",
+   "title": "Boston Bruins vs Colorado Avalanche",
+   "start": "2027-01-21T02:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Colorado Avalanche",
+     "id": "COL",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
+    },
+    {
+     "name": "Boston Bruins",
+     "id": "BOS",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
+    }
+   ],
+   "broadcasters": [
+    {
+     "name": "US NESN"
+    },
+    {
+     "name": "NESN"
+    },
+    {
+     "name": "NESN BOSTON"
+    }
+   ]
+  },
+  {
+   "id": "2026020797",
+   "sport": "Ice hockey",
+   "league": "NHL",
+   "title": "Edmonton Oilers vs Vegas Golden Knights",
+   "start": "2027-01-21T03:00:00Z",
+   "status": "scheduled",
+   "teams": [
+    {
+     "name": "Vegas Golden Knights",
+     "id": "VGK",
+     "role": "home",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
+    },
+    {
+     "name": "Edmonton Oilers",
+     "id": "EDM",
+     "role": "away",
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
+    }
+   ],
+   "broadcasters": [
+    {
+     "name": "CA SPORTSNET WEST"
+    },
+    {
+     "name": "CA EN SPORTSNET WEST"
+    },
+    {
+     "name": "PRIME SPORTSNET WEST ᴿᴬᵂ"
     }
    ]
   }
