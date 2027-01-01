@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T12:56:39Z",
+ "updatedAt": "2027-01-01T20:55:17Z",
  "events": [
   {
    "id": "espn-401910226",
@@ -47,34 +47,13 @@
    ],
    "broadcasters": [
     {
-     "name": "CA RDS INFO"
-    },
-    {
-     "name": "CA EN TSN 1"
-    },
-    {
      "name": "CA EN TSN 4"
-    },
-    {
-     "name": "CA FR RDS INFO"
-    },
-    {
-     "name": "CA TSN 1"
     },
     {
      "name": "CA TSN 4"
     },
     {
-     "name": "RDS INFO"
-    },
-    {
-     "name": "TSN 1 ᴿᴬᵂ"
-    },
-    {
      "name": "TSN 4 ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN WEST CA"
     },
     {
      "name": "TSN LEAFS CA"
@@ -329,51 +308,6 @@
    "broadcasters": []
   },
   {
-   "id": "iihf-202612312030-fisk",
-   "sport": "Ice hockey",
-   "league": "Mondial junior",
-   "title": "Finland vs Slovakia",
-   "start": "2026-12-31T20:30:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "Finland",
-     "id": "IIHF-fi",
-     "role": "home",
-     "logo": "https://flagcdn.com/w160/fi.png"
-    },
-    {
-     "name": "Slovakia",
-     "id": "IIHF-sk",
-     "role": "away",
-     "logo": "https://flagcdn.com/w160/sk.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "CA RDS INFO"
-    },
-    {
-     "name": "CA EN TSN 3"
-    },
-    {
-     "name": "CA FR RDS INFO"
-    },
-    {
-     "name": "CA TSN 3"
-    },
-    {
-     "name": "RDS INFO"
-    },
-    {
-     "name": "TSN 3 ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN JETS CA"
-    }
-   ]
-  },
-  {
    "id": "espn-401910230",
    "sport": "Basketball",
    "league": "NBA",
@@ -487,16 +421,10 @@
    ],
    "broadcasters": [
     {
-     "name": "CA RDS"
-    },
-    {
      "name": "CA EN TSN 1"
     },
     {
      "name": "CA EN TSN 4"
-    },
-    {
-     "name": "CA FR RDS"
     },
     {
      "name": "CA TSN 1"
@@ -505,16 +433,10 @@
      "name": "CA TSN 4"
     },
     {
-     "name": "RDS"
-    },
-    {
      "name": "TSN 1 ᴿᴬᵂ"
     },
     {
      "name": "TSN 4 ᴿᴬᵂ"
-    },
-    {
-     "name": "PRIME RDS ᴿᴬᵂ"
     },
     {
      "name": "TSN WEST CA"
@@ -639,54 +561,6 @@
    "broadcasters": []
   },
   {
-   "id": "iihf-202701010130-usse",
-   "sport": "Ice hockey",
-   "league": "Mondial junior",
-   "title": "United States vs Sweden",
-   "start": "2027-01-01T01:30:00Z",
-   "status": "final",
-   "teams": [
-    {
-     "name": "United States",
-     "id": "IIHF-us",
-     "role": "home",
-     "logo": "https://flagcdn.com/w160/us.png"
-    },
-    {
-     "name": "Sweden",
-     "id": "IIHF-se",
-     "role": "away",
-     "logo": "https://flagcdn.com/w160/se.png"
-    }
-   ],
-   "broadcasters": [
-    {
-     "name": "CA RDS"
-    },
-    {
-     "name": "CA EN TSN 2"
-    },
-    {
-     "name": "CA FR RDS"
-    },
-    {
-     "name": "CA TSN 2"
-    },
-    {
-     "name": "RDS"
-    },
-    {
-     "name": "TSN 2 ᴿᴬᵂ"
-    },
-    {
-     "name": "PRIME RDS ᴿᴬᵂ"
-    },
-    {
-     "name": "TSN 2 CA"
-    }
-   ]
-  },
-  {
    "id": "2026020649",
    "sport": "Ice hockey",
    "league": "NHL",
@@ -760,7 +634,7 @@
    "league": "EFL Championship",
    "title": "Wolverhampton Wanderers vs Millwall",
    "start": "2027-01-01T12:30:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Millwall",
@@ -783,7 +657,7 @@
    "league": "EFL Championship",
    "title": "Charlton Athletic vs Swansea City",
    "start": "2027-01-01T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Swansea City",
@@ -806,7 +680,7 @@
    "league": "EFL Championship",
    "title": "Cardiff City vs Southampton",
    "start": "2027-01-01T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Southampton",
@@ -829,7 +703,7 @@
    "league": "EFL Championship",
    "title": "Lincoln City vs Norwich City",
    "start": "2027-01-01T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Norwich City",
@@ -852,7 +726,7 @@
    "league": "EFL Championship",
    "title": "Preston North End vs Middlesbrough",
    "start": "2027-01-01T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Middlesbrough",
@@ -875,7 +749,7 @@
    "league": "EFL Championship",
    "title": "Blackburn Rovers vs Derby County",
    "start": "2027-01-01T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Derby County",
@@ -898,7 +772,7 @@
    "league": "EFL Championship",
    "title": "West Ham United vs Bristol City",
    "start": "2027-01-01T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Bristol City",
@@ -921,7 +795,7 @@
    "league": "EFL Championship",
    "title": "Portsmouth vs Birmingham City",
    "start": "2027-01-01T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Birmingham City",
@@ -944,7 +818,7 @@
    "league": "EFL Championship",
    "title": "Queens Park Rangers vs Watford",
    "start": "2027-01-01T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Watford",
@@ -967,7 +841,7 @@
    "league": "EFL Championship",
    "title": "Stoke City vs West Bromwich Albion",
    "start": "2027-01-01T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "West Bromwich Albion",
@@ -990,7 +864,7 @@
    "league": "EFL Championship",
    "title": "Bolton Wanderers vs Wrexham",
    "start": "2027-01-01T15:00:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Wrexham",
@@ -1013,7 +887,7 @@
    "league": "EFL Championship",
    "title": "Sheffield United vs Burnley",
    "start": "2027-01-01T17:30:00Z",
-   "status": "scheduled",
+   "status": "final",
    "teams": [
     {
      "name": "Burnley",
@@ -4908,6 +4782,96 @@
     }
    ],
    "broadcasters": [
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 01"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 02"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 03"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 04"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 05"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 06"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 07"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 08"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 09"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 10"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 11"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 12"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 13"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 14"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 15"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 16"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 17"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 18"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 19"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 20"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 21"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 22"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 23"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 24"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 25"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 26"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 27"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 28"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 29"
+    },
+    {
+     "name": "NHL Edmonton vs Pittsburgh @ Jan 3 3 00 PM Sportsnet + 30"
+    },
     {
      "name": "TVA SPORTS"
     },
